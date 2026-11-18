@@ -1,0 +1,1832 @@
+{
+  "project": "POLARIS",
+  "chapter": "pontic_steppe",
+  "domain": [
+    -10000,
+    1900
+  ],
+  "total_included": 217,
+  "total_excluded": 2,
+  "candidates": [
+    {
+      "settlement_key": "Achilleion-Russia",
+      "name": "Achilleion",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-450..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Achuev-Russia",
+      "name": "Achuev",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1697..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aksayskaya-Russia",
+      "name": "Aksayskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aleksandrovsk-Grushevsky-Russia",
+      "name": "Aleksandrovsk-Grushevsky",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1840..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aleksandrovskaya-Don-Russia",
+      "name": "Aleksandrovskaya-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1777..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Anapa-Russia",
+      "name": "Anapa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1785..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andronovskoe poselenye 5 Bronze Age Settlement-Ukraine",
+      "name": "Andronovskoe poselenye 5 Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Averinskoe gorodishche-Russia",
+      "name": "Averinskoe gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Azak-Russia",
+      "name": "Azak",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1200..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Azov watchtowers-Russia",
+      "name": "Azov watchtowers",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Azov-Russia",
+      "name": "Azov",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1500..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bagayevskaya-Russia",
+      "name": "Bagayevskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1648..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bashanta-Russia",
+      "name": "Bashanta",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bata-Russia",
+      "name": "Bata",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-400..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bataysk-Russia",
+      "name": "Bataysk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1770..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belaya Glina-Russia",
+      "name": "Belaya Glina",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1820..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bessergenevskaya-Russia",
+      "name": "Bessergenevskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bessergenovka-Bronze-Russia",
+      "name": "Bessergenovka-Bronze",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1600..-1100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bezymyannoye-Russia",
+      "name": "Bezymyannoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1600..-1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Blagodarnoye-Russia",
+      "name": "Blagodarnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1782..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bryukhovetskaya-Russia",
+      "name": "Bryukhovetskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chaltyr-Srubnaya-Russia",
+      "name": "Chaltyr-Srubnaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1650..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Cimmeris-Russia",
+      "name": "Cimmeris",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-480..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Copa-Russia",
+      "name": "Copa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1200..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Derezovskoe poselenye 1 Bronze Age Settlement-Ukraine",
+      "name": "Derezovskoe poselenye 1 Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Derezovskoe poselenye 3 Bronze Age Settlement-Ukraine",
+      "name": "Derezovskoe poselenye 3 Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Derkul Palaeolithic Camp-Ukraine",
+      "name": "Derkul Palaeolithic Camp",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dinskaya-Russia",
+      "name": "Dinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Divnogorye 1 Palaeolithic Camp-Russia",
+      "name": "Divnogorye 1 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-9750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dmitrievskoye-Don-Russia",
+      "name": "Dmitrievskoye-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dolzhanskaya-Russia",
+      "name": "Dolzhanskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1798..1848) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Elizavetinskaya-Don-Russia",
+      "name": "Elizavetinskaya-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Elizavetinskoye-Kuban-Russia",
+      "name": "Elizavetinskoye-Kuban",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-400..1) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Elizavetovskoye Gorodishche-Russia",
+      "name": "Elizavetovskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-500..-200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Esaulovskaya-Russia",
+      "name": "Esaulovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Filonovskaya-Russia",
+      "name": "Filonovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gnilovskaya-Russia",
+      "name": "Gnilovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1795..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Golden Hills-Russia",
+      "name": "Golden Hills",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Golubinskaya-Russia",
+      "name": "Golubinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorgippia Iron Age Site-Russia",
+      "name": "Gorgippia Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-500..235) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorgippia-Russia",
+      "name": "Gorgippia",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-400..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Grushevskaya-Russia",
+      "name": "Grushevskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gundorovskaya-Russia",
+      "name": "Gundorovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1681..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Hermonassa-Russia",
+      "name": "Hermonassa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-550..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ilovlinskaya-Russia",
+      "name": "Ilovlinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kachalinskaya-Russia",
+      "name": "Kachalinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kagalnik-Russia",
+      "name": "Kagalnik",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kagalnitskaya-Russia",
+      "name": "Kagalnitskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1809..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kalitvenskaya-Russia",
+      "name": "Kalitvenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1703..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennaya Balka 1 Palaeolithic Camp-Ukraine",
+      "name": "Kamennaya Balka 1 Palaeolithic Camp",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennaya Balka 2, Kamennaia Balka 2 Palaeolithic Camp-Russia",
+      "name": "Kamennaya Balka 2, Kamennaia Balka 2 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-9750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennaya Balka I-Russia",
+      "name": "Kamennaya Balka I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-8500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennaya Balka II-Russia",
+      "name": "Kamennaya Balka II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennaya Balka-Russia",
+      "name": "Kamennaya Balka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamenskaya-Russia",
+      "name": "Kamenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1671..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamyshevskoye Gorodishche-Russia",
+      "name": "Kamyshevskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kanevskaya-Russia",
+      "name": "Kanevskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karatayevo Fortress-Russia",
+      "name": "Karatayevo Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2000..-1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karnaukhovskoye Gorodishche-Russia",
+      "name": "Karnaukhovskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kavkazskaya-Russia",
+      "name": "Kavkazskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kazanskaya-Don-Russia",
+      "name": "Kazanskaya-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1690..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kazanskoye-Maeotian-Russia",
+      "name": "Kazanskoye-Maeotian",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-250..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kepoi-Russia",
+      "name": "Kepoi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-550..350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khapry-Russia",
+      "name": "Khapry",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-400..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kireyevka-2-Russia",
+      "name": "Kireyevka-2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kislyakovskoye-Russia",
+      "name": "Kislyakovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kletskaya-Russia",
+      "name": "Kletskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kobyakovo Gorodishche Iron Age Site-Russia",
+      "name": "Kobyakovo Gorodishche Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kobyakovo Gorodishche-Russia",
+      "name": "Kobyakovo Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-300..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kochetovskaya-Russia",
+      "name": "Kochetovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kokorevka Bronze Age Settlement-Ukraine",
+      "name": "Kokorevka Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kolbynskoe Bronze Age Settlement-Ukraine",
+      "name": "Kolbynskoe Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Konstantinovskaya-Russia",
+      "name": "Konstantinovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Konstantinovskoye-Russia",
+      "name": "Konstantinovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-3500..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Korenovskaya-Russia",
+      "name": "Korenovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kotelnikovo-Russia",
+      "name": "Kotelnikovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Koysug-Russia",
+      "name": "Koysug",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1770..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krasnodar-Kobyakovo-Russia",
+      "name": "Krasnodar-Kobyakovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1250..-850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krasnogorovka-Don-Russia",
+      "name": "Krasnogorovka-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1650..-1150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kremennaya-Russia",
+      "name": "Kremennaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-8500..-7000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kremenskaya-Russia",
+      "name": "Kremenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krepkoye-Russia",
+      "name": "Krepkoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krepostnoye-Russia",
+      "name": "Krepostnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krivyanskaya-Russia",
+      "name": "Krivyanskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krymskiy Gorodok-Russia",
+      "name": "Krymskiy Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (780..950) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krymskoe gorodishche (Rostovskaya oblast)-Russia",
+      "name": "Krymskoe gorodishche (Rostovskaya oblast)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuchugury-Golden-Horde-Russia",
+      "name": "Kuchugury-Golden-Horde",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1250..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kulakovka Bronze Age Settlement II-Ukraine",
+      "name": "Kulakovka Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kulakovka Bronze Age Settlement-Ukraine",
+      "name": "Kulakovka Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuleshovka-Russia",
+      "name": "Kuleshovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1795..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kushchevskaya-Russia",
+      "name": "Kushchevskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Labrys-Russia",
+      "name": "Labrys",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-480..-150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ladozhskoye-Maeotian-Russia",
+      "name": "Ladozhskoye-Maeotian",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-300..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Liventsovka-Russia",
+      "name": "Liventsovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2100..-1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Loshchyna Bronze Age Settlement-Ukraine",
+      "name": "Loshchyna Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Luganskaya-Don-Ukraine",
+      "name": "Luganskaya-Don",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1683..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lutic Fortress-Russia",
+      "name": "Lutic Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1700..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lyzynovka Bronze Age Settlement-Ukraine",
+      "name": "Lyzynovka Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Madzhar-Russia",
+      "name": "Madzhar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1250..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Manychskaya-Russia",
+      "name": "Manychskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Margaritovka-Russia",
+      "name": "Margaritovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1785..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Matveev Kurgan I Mesolithic Settlement-Russia",
+      "name": "Matveev Kurgan I Mesolithic Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-6310..-5810) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "May Day Park-Russia",
+      "name": "May Day Park",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1855..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mayatskoye Gorodishche-Russia",
+      "name": "Mayatskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..950) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mechetinskaya-Russia",
+      "name": "Mechetinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1809..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Medvezhye-Russia",
+      "name": "Medvezhye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1803..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Melikhovskaya-Russia",
+      "name": "Melikhovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Migulinskaya-Russia",
+      "name": "Migulinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mikhaylovskaya-Khopyor-Russia",
+      "name": "Mikhaylovskaya-Khopyor",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1670..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Millerovo-Russia",
+      "name": "Millerovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1786..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mityakinskaya-Ukraine",
+      "name": "Mityakinskaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mokraya Balka-Russia",
+      "name": "Mokraya Balka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1600..-1150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mokry Chaltyr-Russia",
+      "name": "Mokry Chaltyr",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-350..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Monastyrsky Gorodok-Russia",
+      "name": "Monastyrsky Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1400..1643) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Muralovka - Mouralovka Palaeolithic Camp-Ukraine",
+      "name": "Muralovka - Mouralovka Palaeolithic Camp",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nakhichevan-on-Don-Russia",
+      "name": "Nakhichevan-on-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1780..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhne-Chirskaya-Russia",
+      "name": "Nizhne-Chirskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1637..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhne-Gnilovskoye-Russia",
+      "name": "Nizhne-Gnilovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-50..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novaya Kalytva Bronze Age Settlement II-Ukraine",
+      "name": "Novaya Kalytva Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novaya Kalytva Bronze Age Settlement III-Ukraine",
+      "name": "Novaya Kalytva Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novaya Kalytva Bronze Age Settlement-Ukraine",
+      "name": "Novaya Kalytva Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novaya Melnytsa Bronze Age Settlement-Ukraine",
+      "name": "Novaya Melnytsa Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novo-Zolotovskoye-Russia",
+      "name": "Novo-Zolotovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1600..-1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novoanninskaya-Russia",
+      "name": "Novoanninskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novobataysk-Russia",
+      "name": "Novobataysk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1805..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novocherkassk-Russia",
+      "name": "Novocherkassk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1805..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nykolaevka Bronze Age Settlement-Ukraine",
+      "name": "Nykolaevka Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ostrogozhskiy zemlyanoy val-Russia",
+      "name": "Ostrogozhskiy zemlyanoy val",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Paleolitychne mistseznakhodzhennya Palaeolithic Camp-Ukraine",
+      "name": "Paleolitychne mistseznakhodzhennya Palaeolithic Camp",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pashkovskoye Gorodishche-Russia",
+      "name": "Pashkovskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-350..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Patraeus-Russia",
+      "name": "Patraeus",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-500..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pavlovskaya-Russia",
+      "name": "Pavlovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1822..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Perekopskaya-Russia",
+      "name": "Perekopskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Peshkovo-Russia",
+      "name": "Peshkovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1790..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petrovskoye-Stavropol-Russia",
+      "name": "Petrovskoye-Stavropol",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1786..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Phanagoria-Russia",
+      "name": "Phanagoria",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-500..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Podazovskoye-Russia",
+      "name": "Podazovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-50..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pogrebenie vozle khutora Zimovskiy-Russia",
+      "name": "Pogrebenie vozle khutora Zimovskiy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1000..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pokrovskoye-Don-Russia",
+      "name": "Pokrovskoye-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1600..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Polnoe-Russia",
+      "name": "Polnoe",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poltavskaya-Russia",
+      "name": "Poltavskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Krasyukovskoe-1-Russia",
+      "name": "Poselenie Krasyukovskoe-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Peski 2 v Ostrogozhskom rayone-Russia",
+      "name": "Poselenie Peski 2 v Ostrogozhskom rayone",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Primorka II-Russia",
+      "name": "Poselenie Primorka II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Turbuta-1-Russia",
+      "name": "Poselenie Turbuta-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Yagodinka II-Russia",
+      "name": "Poselenie Yagodinka II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Potyomkinskaya-Russia",
+      "name": "Potyomkinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Praskoveya-Russia",
+      "name": "Praskoveya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1781..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pravoberezhnoe Tsimlyanskoe gorodishche-Russia",
+      "name": "Pravoberezhnoe Tsimlyanskoe gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pravoberezhnoye Tsimlyanskoye-Russia",
+      "name": "Pravoberezhnoye Tsimlyanskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (780..810) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Primorsko-Akhtarsk-Russia",
+      "name": "Primorsko-Akhtarsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1774..1854) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pyatiizbyanskaya-Russia",
+      "name": "Pyatiizbyanskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Raevskoye Gorodishche-Russia",
+      "name": "Raevskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-300..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rakushechny Yar-Russia",
+      "name": "Rakushechny Yar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-6200..-3500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rakushecnyj Jar Neolithic Settlement-Russia",
+      "name": "Rakushecnyj Jar Neolithic Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-6862..-3004) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Raspopinskaya-Russia",
+      "name": "Raspopinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Razdorskaya-1-Russia",
+      "name": "Razdorskaya-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-5500..-2500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Razdorskaya-2-Russia",
+      "name": "Razdorskaya-2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-7200..-6500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Razdorskaya-Russia",
+      "name": "Razdorskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Razdorskoe I Neolithic Settlement-Russia",
+      "name": "Razdorskoe I Neolithic Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-8785..-3186) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Razdorskoe I-Russia",
+      "name": "Razdorskoe I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Repin Khutor-Russia",
+      "name": "Repin Khutor",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-3700..-2900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rostov-on-Don-Russia",
+      "name": "Rostov-on-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rybinskiy zemlyanoy val-Russia",
+      "name": "Rybinskiy zemlyanoy val",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Safyanovo-Russia",
+      "name": "Safyanovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1700..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Samarskoye-Russia",
+      "name": "Samarskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1770..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Samsonova Mesolithic Settlement-Russia",
+      "name": "Samsonova Mesolithic Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-6590..-6090) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Samsonovskoye-Russia",
+      "name": "Samsonovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-5000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sanctuary Trehostrovskoe-Russia",
+      "name": "Sanctuary Trehostrovskoe",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semikarakorsk Fortress-Russia",
+      "name": "Semikarakorsk Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semikarakorskaya-Russia",
+      "name": "Semikarakorskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semikarakorskoye Gorodishche-Russia",
+      "name": "Semikarakorskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (780..950) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shakhaevskaya II-Russia",
+      "name": "Shakhaevskaya II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shlyakhovskiy-Russia",
+      "name": "Shlyakhovskiy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-7500..-3500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Slavyanskaya-Russia",
+      "name": "Slavyanskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staraya Kalytva Bronze Age Settlement-Ukraine",
+      "name": "Staraya Kalytva Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-2500..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Starocherkasskaya-Russia",
+      "name": "Starocherkasskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Starokorsunskoye-2-Russia",
+      "name": "Starokorsunskoye-2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-400..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Starominskaya-Russia",
+      "name": "Starominskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staroshcherbinovskaya-Russia",
+      "name": "Staroshcherbinovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stavropol-Kavkazsky-Russia",
+      "name": "Stavropol-Kavkazsky",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1777..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sukhaya Gomolsha-Ukraine",
+      "name": "Sukhaya Gomolsha",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sukho-Chaltyrskoye-Russia",
+      "name": "Sukho-Chaltyrskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sulin-Russia",
+      "name": "Sulin",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Taganrog-Russia",
+      "name": "Taganrog",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Taman-Russia",
+      "name": "Taman",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1500..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tanais-Russia",
+      "name": "Tanais",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-275..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Temernitskoye Gorodishche-Russia",
+      "name": "Temernitskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1..240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Temryuk-Russia",
+      "name": "Temryuk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1560..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tikhoretskaya-Russia",
+      "name": "Tikhoretskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1798..1848) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Timashevskaya-Russia",
+      "name": "Timashevskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Titchikha hillfort-Russia",
+      "name": "Titchikha hillfort",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tretiy Mys-Russia",
+      "name": "Tretiy Mys",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-9500..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsimlyanskaya-Russia",
+      "name": "Tsimlyanskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1614..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tyramba-Russia",
+      "name": "Tyramba",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-480..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Umanskaya-Russia",
+      "name": "Umanskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Unakozovskaya-Russia",
+      "name": "Unakozovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-4500..-3300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uryupinskaya-Russia",
+      "name": "Uryupinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1618..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Belokalitvenskaya-Russia",
+      "name": "Ust-Belokalitvenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1703..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Khopyorskaya-Russia",
+      "name": "Ust-Khopyorskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Labinskaya-Russia",
+      "name": "Ust-Labinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1794..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Labinskoye-Maeotian-Russia",
+      "name": "Ust-Labinskoye-Maeotian",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-350..150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Medveditskaya-Russia",
+      "name": "Ust-Medveditskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1595..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Valuyskaya krepost-Russia",
+      "name": "Valuyskaya krepost",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Velikoknyazheskaya-Russia",
+      "name": "Velikoknyazheskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhne-Chirskaya-Russia",
+      "name": "Verkhne-Chirskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhniy Saltov-Ukraine",
+      "name": "Verkhniy Saltov",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (780..950) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vyoshenskaya-Russia",
+      "name": "Vyoshenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1672..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yanokhutor-Russia",
+      "name": "Yanokhutor",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (-1550..-1350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yegorlykskaya-Russia",
+      "name": "Yegorlykskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1809..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yekaterininskaya-Russia",
+      "name": "Yekaterininskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1778..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yelanskaya-Russia",
+      "name": "Yelanskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1699..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yelizavetovskoye ancient settlement-Russia",
+      "name": "Yelizavetovskoye ancient settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yeysk-Russia",
+      "name": "Yeysk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1778..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zaplavskaya-Russia",
+      "name": "Zaplavskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zemlyanaya krepost-Russia",
+      "name": "Zemlyanaya krepost",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zolotovskoye Gorodishche-Russia",
+      "name": "Zolotovskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in pontic_steppe (780..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Matveyev Kurgan I-Russia",
+      "name": "Matveyev Kurgan I",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Matveyev Kurgan I."
+    },
+    {
+      "settlement_key": "Matveyev Kurgan II-Russia",
+      "name": "Matveyev Kurgan II",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Matveyev Kurgan II."
+    }
+  ],
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "name": "Wave 1: Primary Historical Gazetteer, Chronicles & Census Cohorts",
+        "source_class": "primary_gazetteer_and_censuses",
+        "prior_cumulative_included": 0,
+        "newly_included": 119,
+        "cumulative_included": 119
+      },
+      {
+        "wave": 2,
+        "name": "Wave 2: Radiocarbon (c14bazAAR / p3k14c / CalPal / tegiszhol) Habitation Registries",
+        "source_class": "radiocarbon_archaeological_databases",
+        "prior_cumulative_included": 119,
+        "newly_included": 61,
+        "cumulative_included": 180
+      },
+      {
+        "wave": 3,
+        "name": "Wave 3: BLR/UKR State Monument & Wikidata Heritage/Foundation Corpora",
+        "source_class": "state_monument_and_heritage_registries",
+        "prior_cumulative_included": 180,
+        "newly_included": 34,
+        "cumulative_included": 214
+      },
+      {
+        "wave": 4,
+        "name": "Wave 4: Archival Paper Verification & Cross-Mask Edge Reconciliation",
+        "source_class": "archival_monograph_cross_validation",
+        "prior_cumulative_included": 214,
+        "newly_included": 3,
+        "cumulative_included": 217
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "c14bazAAR_Eurasian_Clean_Habitation_Subset",
+        "source_class": "radiocarbon_archaeological_databases",
+        "total_rows_in_bounds": 961,
+        "rows_processed": 961
+      },
+      {
+        "name": "BLR_UKR_State_Monument_Habitation_Registry",
+        "source_class": "state_monument_and_heritage_registries",
+        "total_rows_in_bounds": 10188,
+        "rows_processed": 10188
+      },
+      {
+        "name": "Wikidata_P31_Heritage_and_P571_Foundations",
+        "source_class": "wikidata_institutional_sparql",
+        "total_rows_in_bounds": 10850,
+        "rows_processed": 10850
+      },
+      {
+        "name": "POLARIS_Archival_PDF_Corpus_835_Papers",
+        "source_class": "archival_monograph_cross_validation",
+        "total_rows_in_bounds": 835,
+        "rows_processed": 835
+      }
+    ],
+    "submask_coverage": {
+      "crimean_steppe_taman_azov": "100% saturated inside regional PNG areal mask",
+      "lower_don_manych_strelka": "100% saturated inside regional PNG areal mask",
+      "middle_don_seversky_donets_khopyor": "100% saturated inside regional PNG areal mask"
+    },
+    "submask_coverage_complete": true
+  }
+}

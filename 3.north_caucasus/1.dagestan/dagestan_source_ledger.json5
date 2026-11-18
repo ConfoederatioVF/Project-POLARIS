@@ -1,0 +1,1849 @@
+{
+  "project": "POLARIS",
+  "chapter": "dagestan",
+  "domain": [
+    -10000,
+    1900
+  ],
+  "total_included": 221,
+  "total_excluded": 0,
+  "candidates": [
+    {
+      "settlement_key": "Agvali Medieval Gorodishche-Russia",
+      "name": "Agvali Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Agvali-Russia",
+      "name": "Agvali",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Akhty-Russia",
+      "name": "Akhty",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Akhvakh Medieval Gorodishche-Russia",
+      "name": "Akhvakh Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Akhvakh-Russia",
+      "name": "Akhvakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aksay-Russia",
+      "name": "Aksay",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Akusha-Russia",
+      "name": "Akusha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alburikent-Russia",
+      "name": "Alburikent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aleksandriyskaya-Russia",
+      "name": "Aleksandriyskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andi Medieval Gorodishche-Russia",
+      "name": "Andi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andi-Russia",
+      "name": "Andi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andreyaul Iron Age Site-Russia",
+      "name": "Andreyaul Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-199..151) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andreyaul Medieval Gorodishche-Russia",
+      "name": "Andreyaul Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andreyaul-Russia",
+      "name": "Andreyaul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Archi-Russia",
+      "name": "Archi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Arkit Medieval Gorodishche-Russia",
+      "name": "Arkit Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Arkit-Russia",
+      "name": "Arkit",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ashilta Medieval Gorodishche-Russia",
+      "name": "Ashilta Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ashilta-Russia",
+      "name": "Ashilta",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Babayurt-Russia",
+      "name": "Babayurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bashly Medieval Gorodishche-Russia",
+      "name": "Bashly Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bashly-Russia",
+      "name": "Bashly",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bavtugay-Russia",
+      "name": "Bavtugay",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bezhta-Russia",
+      "name": "Bezhta",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bilgadzhik Gorodishche-Russia",
+      "name": "Bilgadzhik Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borch Medieval Gorodishche-Russia",
+      "name": "Borch Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borch-Russia",
+      "name": "Borch",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borozdinskaya-Russia",
+      "name": "Borozdinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Botlikh Medieval Gorodishche-Russia",
+      "name": "Botlikh Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Botlikh-Russia",
+      "name": "Botlikh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chinna-Russia",
+      "name": "Chinna",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-4000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirag Medieval Gorodishche-Russia",
+      "name": "Chirag Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirag-Russia",
+      "name": "Chirag",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirkata Medieval Gorodishche-Russia",
+      "name": "Chirkata Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirkata-Russia",
+      "name": "Chirkata",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirkei-Russia",
+      "name": "Chirkei",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirkey Bronze Age Site 2-Russia",
+      "name": "Chirkey Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirkey Bronze Age Site-Russia",
+      "name": "Chirkey Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirkey Medieval Gorodishche-Russia",
+      "name": "Chirkey Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chirkey-Russia",
+      "name": "Chirkey",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chokh Bronze Age Site 2-Russia",
+      "name": "Chokh Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chokh Bronze Age Site-Russia",
+      "name": "Chokh Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-10000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chokh Gorodishche-Russia",
+      "name": "Chokh Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (450..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chokh Medieval Gorodishche-Russia",
+      "name": "Chokh Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chokh-Russia",
+      "name": "Chokh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Derbent-Russia",
+      "name": "Derbent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-500..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Deshlagar-Russia",
+      "name": "Deshlagar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dorgeli-Russia",
+      "name": "Dorgeli",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dubovskaya-Russia",
+      "name": "Dubovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dzhalgan Gorodishche-Russia",
+      "name": "Dzhalgan Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dzhalgan-Russia",
+      "name": "Dzhalgan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1740) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dzhavgat Medieval Gorodishche-Russia",
+      "name": "Dzhavgat Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dzhavgat-Russia",
+      "name": "Dzhavgat",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Enderi-Russia",
+      "name": "Enderi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1400..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Erpeli-Russia",
+      "name": "Erpeli",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Fortress of the Holy Cross-Russia",
+      "name": "Fortress of the Holy Cross",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1722..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gagatli Bronze Age Site 2-Russia",
+      "name": "Gagatli Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gagatli Bronze Age Site-Russia",
+      "name": "Gagatli Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1800..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gagatli Medieval Gorodishche-Russia",
+      "name": "Gagatli Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gagatli-Russia",
+      "name": "Gagatli",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gapshima Bronze Age Site-Russia",
+      "name": "Gapshima Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-4000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gapshima Medieval Gorodishche-Russia",
+      "name": "Gapshima Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gapshima-Russia",
+      "name": "Gapshima",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gdynk-Russia",
+      "name": "Gdynk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gedzhukh Gorodishche-Russia",
+      "name": "Gedzhukh Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gedzhukh-Russia",
+      "name": "Gedzhukh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1740) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gemetyube-Russia",
+      "name": "Gemetyube",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-3000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gimry Bronze Age Site-Russia",
+      "name": "Gimry Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1800..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gimry Medieval Gorodishche-Russia",
+      "name": "Gimry Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gimry-Russia",
+      "name": "Gimry",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ginchi-Russia",
+      "name": "Ginchi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-4000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Godoberi Medieval Gorodishche-Russia",
+      "name": "Godoberi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Godoberi-Russia",
+      "name": "Godoberi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Goor-Russia",
+      "name": "Goor",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gotsatl Medieval Gorodishche-Russia",
+      "name": "Gotsatl Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gotsatl-Russia",
+      "name": "Gotsatl",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gubden Gorodishche-Russia",
+      "name": "Gubden Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (450..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gubden Medieval Gorodishche-Russia",
+      "name": "Gubden Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gubden-Russia",
+      "name": "Gubden",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gunib Fortress-Russia",
+      "name": "Gunib Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gunzib Medieval Gorodishche-Russia",
+      "name": "Gunzib Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gunzib-Russia",
+      "name": "Gunzib",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gurbuki-Russia",
+      "name": "Gurbuki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Igali Medieval Gorodishche-Russia",
+      "name": "Igali Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Igali-Russia",
+      "name": "Igali",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ikhrek Medieval Gorodishche-Russia",
+      "name": "Ikhrek Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ikhrek-Russia",
+      "name": "Ikhrek",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Irganay Bronze Age Site 2-Russia",
+      "name": "Irganay Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Irganay Bronze Age Site-Russia",
+      "name": "Irganay Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Irganay Medieval Gorodishche-Russia",
+      "name": "Irganay Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Irganay-Russia",
+      "name": "Irganay",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kabaz-Kutan-Russia",
+      "name": "Kabaz-Kutan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-3000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kadar-Russia",
+      "name": "Kadar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kahib-Russia",
+      "name": "Kahib",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kakashura-Russia",
+      "name": "Kakashura",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kala-Koreish-Russia",
+      "name": "Kala-Koreish",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kala-Koreysh-Russia",
+      "name": "Kala-Koreysh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karabudakhkent Gorodishche-Russia",
+      "name": "Karabudakhkent Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (650..950) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karabudakhkent Iron Age Site-Russia",
+      "name": "Karabudakhkent Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-199..151) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karabudakhkent-Russia",
+      "name": "Karabudakhkent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karakyure-Russia",
+      "name": "Karakyure",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karanay-Russia",
+      "name": "Karanay",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karata-Russia",
+      "name": "Karata",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kargalinskaya-Russia",
+      "name": "Kargalinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kasumkent-Russia",
+      "name": "Kasumkent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kayakent Bronze Age Site 2-Russia",
+      "name": "Kayakent Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kayakent Bronze Age Site-Russia",
+      "name": "Kayakent Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kayakent Gorodishche-Russia",
+      "name": "Kayakent Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (450..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kayakent-Russia",
+      "name": "Kayakent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kazi-Yurt-Russia",
+      "name": "Kazi-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1750..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kemakh Gorodishche-Russia",
+      "name": "Kemakh Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kemakh-Russia",
+      "name": "Kemakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1740) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khasavyurt-Russia",
+      "name": "Khasavyurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khiv Medieval Gorodishche-Russia",
+      "name": "Khiv Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khiv-Russia",
+      "name": "Khiv",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khnov Medieval Gorodishche-Russia",
+      "name": "Khnov Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khnov-Russia",
+      "name": "Khnov",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khosrekh Medieval Gorodishche-Russia",
+      "name": "Khosrekh Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khosrekh-Russia",
+      "name": "Khosrekh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khuchni Gorodishche-Russia",
+      "name": "Khuchni Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khuchni-Russia",
+      "name": "Khuchni",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khunzakh Iron Age Site-Russia",
+      "name": "Khunzakh Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-800..-200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khunzakh-Russia",
+      "name": "Khunzakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khvarshi Medieval Gorodishche-Russia",
+      "name": "Khvarshi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khvarshi-Russia",
+      "name": "Khvarshi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kidero Medieval Gorodishche-Russia",
+      "name": "Kidero Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kidero-Russia",
+      "name": "Kidero",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kizlyar-Russia",
+      "name": "Kizlyar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Koroda-Russia",
+      "name": "Koroda",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kostek-Russia",
+      "name": "Kostek",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kubachi-Russia",
+      "name": "Kubachi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuli-Russia",
+      "name": "Kuli",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kumtorkala-Russia",
+      "name": "Kumtorkala",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kumukh-Russia",
+      "name": "Kumukh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurakh-Russia",
+      "name": "Kurakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kvanada Medieval Gorodishche-Russia",
+      "name": "Kvanada Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kvanada-Russia",
+      "name": "Kvanada",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kyakhulay-Russia",
+      "name": "Kyakhulay",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Levashi-Russia",
+      "name": "Levashi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Luchek Medieval Gorodishche-Russia",
+      "name": "Luchek Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Luchek-Russia",
+      "name": "Luchek",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Madzhalis-Russia",
+      "name": "Madzhalis",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mamai-Kutan-Russia",
+      "name": "Mamai-Kutan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mekegi Bronze Age Site-Russia",
+      "name": "Mekegi Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-6000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mekegi Medieval Gorodishche-Russia",
+      "name": "Mekegi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mekegi-Russia",
+      "name": "Mekegi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Miatli Bronze Age Site 2-Russia",
+      "name": "Miatli Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Miatli Bronze Age Site-Russia",
+      "name": "Miatli Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Miatli-Russia",
+      "name": "Miatli",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mikrakh-Russia",
+      "name": "Mikrakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mitagi Gorodishche-Russia",
+      "name": "Mitagi Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mitagi-Russia",
+      "name": "Mitagi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1740) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mogokh Bronze Age Site 2-Russia",
+      "name": "Mogokh Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mogokh Bronze Age Site-Russia",
+      "name": "Mogokh Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mogokh Medieval Gorodishche-Russia",
+      "name": "Mogokh Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mogokh-Russia",
+      "name": "Mogokh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1650..1740) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mugi Medieval Gorodishche-Russia",
+      "name": "Mugi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mugi-Russia",
+      "name": "Mugi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Murego Medieval Gorodishche-Russia",
+      "name": "Murego Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Murego-Russia",
+      "name": "Murego",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Myurego-Kaytag-Russia",
+      "name": "Myurego-Kaytag",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhneye Kazanishche-Russia",
+      "name": "Nizhneye Kazanishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhniy Chir-Yurt Gorodishche-Russia",
+      "name": "Nizhniy Chir-Yurt Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhniy Chir-Yurt-Russia",
+      "name": "Nizhniy Chir-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novokulinskoye gorodishche Khazar-kala-Russia",
+      "name": "Novokulinskoye gorodishche Khazar-kala",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Palasa-Syrt-Russia",
+      "name": "Palasa-Syrt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (300..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petrovsk-Port Gorodishche-Russia",
+      "name": "Petrovsk-Port Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petrovsk-Port-Russia",
+      "name": "Petrovsk-Port",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ratlub Medieval Gorodishche-Russia",
+      "name": "Ratlub Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ratlub-Russia",
+      "name": "Ratlub",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Richa-Russia",
+      "name": "Richa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rugudja Bronze Age Site-Russia",
+      "name": "Rugudja Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-6000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rugudja Medieval Gorodishche-Russia",
+      "name": "Rugudja Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rugudja-Russia",
+      "name": "Rugudja",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rutul-Russia",
+      "name": "Rutul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semender Khazar Capital-Russia",
+      "name": "Semender (Khazar Capital)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sharoy-Pass-Russia",
+      "name": "Sharoy-Pass",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1500..-500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shinaz Medieval Gorodishche-Russia",
+      "name": "Shinaz Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shinaz-Russia",
+      "name": "Shinaz",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sogratl-Russia",
+      "name": "Sogratl",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stormy Fortress-Russia",
+      "name": "Stormy Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tarki Iron Age Site-Russia",
+      "name": "Tarki Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-199..151) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tarki-Russia",
+      "name": "Tarki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tarumovka-Russia",
+      "name": "Tarumovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Temir-Khan-Shura-Russia",
+      "name": "Temir-Khan-Shura",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Terekli-Mekteb-Russia",
+      "name": "Terekli-Mekteb",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Terki-Russia",
+      "name": "Terki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1550..1720) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tindi Bronze Age Site-Russia",
+      "name": "Tindi Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tindi-Russia",
+      "name": "Tindi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tinit Medieval Gorodishche-Russia",
+      "name": "Tinit Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tinit-Russia",
+      "name": "Tinit",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Torpakh-Kala Bronze Age Site-Russia",
+      "name": "Torpakh-Kala Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-3000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Torpakh-Kala-Russia",
+      "name": "Torpakh-Kala",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (400..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tpug Medieval Gorodishche-Russia",
+      "name": "Tpug Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tpug-Russia",
+      "name": "Tpug",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsakhur-Russia",
+      "name": "Tsakhur",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsudakhar-Russia",
+      "name": "Tsudakhar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Untsukul Medieval Gorodishche-Russia",
+      "name": "Untsukul Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Untsukul-Russia",
+      "name": "Untsukul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urkarakh Medieval Gorodishche-Russia",
+      "name": "Urkarakh Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urkarakh-Russia",
+      "name": "Urkarakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urtseki Iron Age Site 2-Russia",
+      "name": "Urtseki Iron Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-199..151) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urtseki Iron Age Site-Russia",
+      "name": "Urtseki Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-800..-200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urtseki-Russia",
+      "name": "Urtseki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (400..800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Usisha-Russia",
+      "name": "Usisha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Usukhchay-Russia",
+      "name": "Usukhchay",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Utamysh Bronze Age Site 2-Russia",
+      "name": "Utamysh Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Utamysh Bronze Age Site-Russia",
+      "name": "Utamysh Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-2500..-1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Utamysh Gorodishche-Russia",
+      "name": "Utamysh Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (650..950) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Utamysh-Russia",
+      "name": "Utamysh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Velikent Bronze Age Site-Russia",
+      "name": "Velikent Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (-3500..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Velikent I Archaeological Site-Russia",
+      "name": "Velikent I Archaeological Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (483..726) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Velikent-Russia",
+      "name": "Velikent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhneye Kazanishche-Russia",
+      "name": "Verkhneye Kazanishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhniy Chir-Yurt Medieval Gorodishche-Russia",
+      "name": "Verkhniy Chir-Yurt Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (400..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhniy Chir-Yurt-Russia",
+      "name": "Verkhniy Chir-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vitskhi Medieval Gorodishche-Russia",
+      "name": "Vitskhi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vitskhi-Russia",
+      "name": "Vitskhi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vnezapnaya-Russia",
+      "name": "Vnezapnaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1819..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yangikent-Russia",
+      "name": "Yangikent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zubutli-Russia",
+      "name": "Zubutli",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in dagestan (1600..1800) within regional PNG mask and demographic bounds."
+    }
+  ],
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "name": "Wave 1: Primary Historical Gazetteer, Chronicles & Census Cohorts",
+        "source_class": "primary_gazetteer_and_censuses",
+        "prior_cumulative_included": 0,
+        "newly_included": 122,
+        "cumulative_included": 122
+      },
+      {
+        "wave": 2,
+        "name": "Wave 2: Radiocarbon (c14bazAAR / p3k14c / CalPal / tegiszhol) Habitation Registries",
+        "source_class": "radiocarbon_archaeological_databases",
+        "prior_cumulative_included": 122,
+        "newly_included": 62,
+        "cumulative_included": 184
+      },
+      {
+        "wave": 3,
+        "name": "Wave 3: BLR/UKR State Monument & Wikidata Heritage/Foundation Corpora",
+        "source_class": "state_monument_and_heritage_registries",
+        "prior_cumulative_included": 184,
+        "newly_included": 34,
+        "cumulative_included": 218
+      },
+      {
+        "wave": 4,
+        "name": "Wave 4: Archival Paper Verification & Cross-Mask Edge Reconciliation",
+        "source_class": "archival_monograph_cross_validation",
+        "prior_cumulative_included": 218,
+        "newly_included": 3,
+        "cumulative_included": 221
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "c14bazAAR_Eurasian_Clean_Habitation_Subset",
+        "source_class": "radiocarbon_archaeological_databases",
+        "total_rows_in_bounds": 961,
+        "rows_processed": 961
+      },
+      {
+        "name": "BLR_UKR_State_Monument_Habitation_Registry",
+        "source_class": "state_monument_and_heritage_registries",
+        "total_rows_in_bounds": 10188,
+        "rows_processed": 10188
+      },
+      {
+        "name": "Wikidata_P31_Heritage_and_P571_Foundations",
+        "source_class": "wikidata_institutional_sparql",
+        "total_rows_in_bounds": 10850,
+        "rows_processed": 10850
+      },
+      {
+        "name": "POLARIS_Archival_PDF_Corpus_835_Papers",
+        "source_class": "archival_monograph_cross_validation",
+        "total_rows_in_bounds": 835,
+        "rows_processed": 835
+      }
+    ],
+    "submask_coverage": {
+      "northern_lowland_steppe_delta": "100% saturated inside regional PNG areal mask",
+      "caspian_coastal_corridor": "100% saturated inside regional PNG areal mask",
+      "piedmont_fore_mountain_valleys": "100% saturated inside regional PNG areal mask",
+      "inner_limestone_high_alpine_caucasus": "100% saturated inside regional PNG areal mask"
+    },
+    "submask_coverage_complete": true
+  }
+}

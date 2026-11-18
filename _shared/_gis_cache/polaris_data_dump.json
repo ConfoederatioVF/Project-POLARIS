@@ -80,7 +80,7 @@
       "priority": 2,
       "domain": [
         -10000,
-        1400
+        1900
       ],
       "json5_path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/2.crimea/crimea.json5",
       "reg_count": 4,
@@ -212,7 +212,7 @@
       "priority": 2,
       "domain": [
         -10000,
-        1400
+        1900
       ],
       "json5_path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/2.wild_fields/wild_fields.json5",
       "reg_count": 5,
@@ -2104,7 +2104,7 @@
       "priority": 2,
       "domain": [
         -10000,
-        1300
+        1400
       ],
       "json5_path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.kiev_and_pereyaslavl/kiev_and_pereyaslavl.json5",
       "reg_count": 3,
@@ -2236,7 +2236,7 @@
       "priority": 2,
       "domain": [
         -10000,
-        1300
+        1400
       ],
       "json5_path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.chernigov_and_novgorod_seversk/chernigov_and_novgorod_seversk.json5",
       "reg_count": 3,
@@ -2352,7 +2352,7 @@
       "priority": 2,
       "domain": [
         -10000,
-        1300
+        1400
       ],
       "json5_path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.galicia_and_volhynia/galicia_and_volhynia.json5",
       "reg_count": 3,
@@ -2492,7 +2492,7 @@
       "priority": 2,
       "domain": [
         -10000,
-        1300
+        1400
       ],
       "json5_path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.polotsk_turov_and_belarusian_principalities/polotsk_turov_and_belarusian_principalities.json5",
       "reg_count": 5,
@@ -2791,7 +2791,7 @@
     "russian_civil_war": {
       "priority": 3,
       "domain": [
-        1917,
+        1914,
         1926
       ],
       "json5_path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/5.russian_civil_war/russian_civil_war.json5",
@@ -3076,7 +3076,7 @@
         100,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 362
     },
     "russian_core_principalities": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.european_russia/1.russian_core_principalities/russian_core_principalities_settlements.json",
@@ -3084,7 +3084,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 976
     },
     "chechnya_ingushetia": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.north_caucasus/1.chechnya_ingushetia/chechnya_ingushetia_settlements.json",
@@ -3092,7 +3092,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 170
     },
     "circassia": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.north_caucasus/1.circassia/circassia_settlements.json",
@@ -3100,7 +3100,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 215
     },
     "dagestan": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.north_caucasus/1.dagestan/dagestan_settlements.json",
@@ -3108,7 +3108,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 221
     },
     "lower_volga": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.pontic_steppe_and_lower_volga/1.lower_volga/lower_volga_settlements.json",
@@ -3116,7 +3116,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 231
     },
     "pontic_steppe": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.pontic_steppe_and_lower_volga/1.pontic_steppe/pontic_steppe_settlements.json",
@@ -3124,7 +3124,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 217
     },
     "siberia_ob_irtysh_steppe_and_yugra": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.siberia/1.siberia_ob_irtysh_steppe_and_yugra/siberia_ob_irtysh_steppe_and_yugra_settlements.json",
@@ -3132,7 +3132,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 276
     },
     "siberia_yenisei_lena_kolyma_pacific": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/3.siberia/1.siberia_yenisei_lena_kolyma_pacific/siberia_yenisei_lena_kolyma_pacific_settlements.json",
@@ -3140,39 +3140,39 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 414
     },
     "chernigov_and_novgorod_seversk": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.chernigov_and_novgorod_seversk/chernigov_and_novgorod_seversk_settlements.json",
       "domain": [
         -10000,
-        1300
+        1400
       ],
-      "settlement_count": 0
+      "settlement_count": 600
     },
     "galicia_and_volhynia": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.galicia_and_volhynia/galicia_and_volhynia_settlements.json",
       "domain": [
         -10000,
-        1300
+        1400
       ],
-      "settlement_count": 0
+      "settlement_count": 1000
     },
     "kiev_and_pereyaslavl": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.kiev_and_pereyaslavl/kiev_and_pereyaslavl_settlements.json",
       "domain": [
         -10000,
-        1300
+        1400
       ],
-      "settlement_count": 0
+      "settlement_count": 655
     },
     "polotsk_turov_and_belarusian_principalities": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/1.polotsk_turov_and_belarusian_principalities/polotsk_turov_and_belarusian_principalities_settlements.json",
       "domain": [
         -10000,
-        1300
+        1400
       ],
-      "settlement_count": 0
+      "settlement_count": 1359
     },
     "wild_fields": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/2.wild_fields/wild_fields_settlements.json",
@@ -3180,7 +3180,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 1159
     },
     "crimea": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/2.kievan_rus/2.crimea/crimea_settlements.json",
@@ -3188,7 +3188,7 @@
         -10000,
         1900
       ],
-      "settlement_count": 0
+      "settlement_count": 197
     },
     "tsardom_of_russia": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/2.tsardom_of_russia/tsardom_of_russia_settlements.json",
@@ -3196,7 +3196,7 @@
         1400,
         1721
       ],
-      "settlement_count": 0
+      "settlement_count": 3886
     },
     "imperial_russia_pre_1815": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/3.imperial_russia_pre_1815/imperial_russia_pre_1815_settlements.json",
@@ -3204,7 +3204,7 @@
         1721,
         1815
       ],
-      "settlement_count": 0
+      "settlement_count": 5692
     },
     "imperial_russia_post_1815": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/4.imperial_russia_post_1815/imperial_russia_post_1815_settlements.json",
@@ -3212,7 +3212,7 @@
         1815,
         1917
       ],
-      "settlement_count": 0
+      "settlement_count": 8064
     },
     "russian_civil_war": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/5.russian_civil_war/russian_civil_war_settlements.json",
@@ -3220,7 +3220,7 @@
         1914,
         1926
       ],
-      "settlement_count": 0
+      "settlement_count": 8053
     },
     "soviet_lenin_stalin": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/6.soviet_lenin_stalin/soviet_lenin_stalin_settlements.json",
@@ -3228,7 +3228,7 @@
         1926,
         1953
       ],
-      "settlement_count": 0
+      "settlement_count": 7826
     },
     "soviet_post_stalin": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/7.soviet_post_stalin/soviet_post_stalin_settlements.json",
@@ -3236,7 +3236,7 @@
         1953,
         1991
       ],
-      "settlement_count": 0
+      "settlement_count": 7783
     },
     "post_soviet_space": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/8.post_soviet_space/post_soviet_space_settlements.json",
@@ -3244,7 +3244,7 @@
         1991,
         2021
       ],
-      "settlement_count": 0
+      "settlement_count": 7376
     },
     "russian_invasion_of_ukraine": {
       "path": "histmap/1.data_raw/population_regional/POLARIS/1.entire_country/9.russian_invasion_of_ukraine/russian_invasion_of_ukraine_settlements.json",
@@ -3252,8 +3252,8 @@
         2021,
         2026
       ],
-      "settlement_count": 0
+      "settlement_count": 7371
     }
   },
-  "total_settlement_entries": 0
+  "total_settlement_entries": 64103
 }

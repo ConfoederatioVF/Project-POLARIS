@@ -59,11 +59,11 @@ polaris_table <- function (df, caption, col.names, align = NULL, label = NULL) {
 
 Reconstructing long-run human settlement across Eastern Europe and Northern Asia means harmonising prehistoric archaeological site registries, mediaeval chronicles, early modern fiscal cadastres and modern statistical censuses. Global databases such as HYDE disaggregate national historical estimates onto 5-arcminute grids through environmental suitability weights and fractional allocation [@KleinGoldewijk2010; @KleinGoldewijk2011; @KleinGoldewijk2017]. For Northern Eurasia, where historical settlement centres shifted repeatedly between forest, steppe and river basins, this approach benefits from regional bottom-up demographic reconstruction. POLARIS provides such a reconstruction across the East European Plain, the Pontic-Caspian Steppe, the North Caucasus, the Urals, Siberia and the Russian Far East (16,56M to 18,61M km²) from 10000BC to 2026AD.
 
-POLARIS comprises 46 constituent research papers (23 regional demographic reviews and 23 coordinate-anchored settlement gazetteers), integrating 110.642 archaeological site-epoch observations across 2.360 domestic second-level administrative districts (raions) in Russia, Belarus and Ukraine alongside 5.099 historical settlement trajectories at 3.242 coordinates. To eliminate boundary artefacts between the archaeological registry of the Russian Academy of Sciences (67.205 sites across 1.765 raions) and the combined Belarusian and Ukrainian state monument registries (43.437 sites across 595 raions), POLARIS solves a non-stationary Matérn ($\nu = 3/2$) kriging mosaic coupled through a 250 km cross-frontier conditioning belt (294 Belarusian and Ukrainian, 322 Russian and Crimean raions) and $C^1$ raised-cosine seam feathering [@PaciorekSchervish2006; @Makarov2016].
+POLARIS comprises 46 constituent research papers (23 regional demographic reviews and 23 coordinate-anchored settlement gazetteers), integrating 110.642 archaeological site-epoch observations across 2.360 domestic second-level administrative districts (raions) in Russia, Belarus and Ukraine alongside 64.103 historical settlement trajectories across 16.140 discrete coordinates (14.844 deduplicated settlements). To eliminate boundary artefacts between the archaeological registry of the Russian Academy of Sciences (67.205 sites across 1.765 raions) and the combined Belarusian and Ukrainian state monument registries (43.437 sites across 595 raions), POLARIS solves a non-stationary Matérn ($\nu = 3/2$) kriging mosaic coupled through a 250 km cross-frontier conditioning belt (294 Belarusian and Ukrainian, 322 Russian and Crimean raions) and $C^1$ raised-cosine seam feathering [@PaciorekSchervish2006; @Makarov2016].
 
 Across the Holocene, population within the pre-modern 14-division domain (17,92M km²) grew from 87,82k in 10000BC (0,005/km²) to 1,14M during the Trypillia-Yamnaya horizon (3000BC), 3,63M at 1AD, and 4,21M at the Chernyakhov peak (300AD), before contracting to 3,86M during the Migration Period trough (500AD). Mediaeval Slavic, Bulgar and Alanian agrarian clearance lifted the total to 7,74M in 1000AD and 11,84M in 1200AD (4,88M in the Belarusian-Ukrainian Rus lands and 4,67M in the Russian forest core), before the Mongol conquests reduced domain numbers to 10,06M in 1300AD.
 
-Across the post-1400AD national series, population rose from 11,36M in 1400AD to 22,83M in 1720AD, 51,17M in 1815AD (57,87M including Congress Poland), and 167,95M on the eve of the First World War in 1914AD. Four catastrophic twentieth-century shocks (1914-1922AD, 1932-1933AD, 1941-1945AD, and post-1991AD) interrupted this trajectory. Population peaked at 224,55M in 1991AD (212,26M across Russia, Ukraine and Belarus), before post-Soviet fertility decline and the full-scale Russian invasion of Ukraine reduced the post-Soviet total (Russia, Ukraine and Belarus) to 188,56M by 2026AD.
+Across the post-1400AD national series, population rose from 11,36M in 1400AD to 22,83M in 1720AD, 51,17M in 1815AD (57,87M including Congress Poland), and 167,95M on the eve of the First World War in 1914AD. Four catastrophic twentieth-century shocks (1914-1922AD, 1932-1933AD, 1941-1945AD and post-1991AD) interrupted this trajectory. Population peaked at 224,55M in 1991AD (212,26M across Russia, Ukraine and Belarus), before post-Soviet fertility decline and the full-scale Russian invasion of Ukraine reduced the post-Soviet total (Russia, Ukraine and Belarus) to 188,56M by 2026AD.
 
 ```{r fig1-md-only, results='asis'}
 if (!knitr::is_latex_output()) {
@@ -90,7 +90,7 @@ Second, administrative and sovereign boundaries changed continually between 1000
 
 Third, evidence for Northern Eurasian population is divided across distinct evidentiary traditions. Pre-documentary settlement patterns survive in national archaeological heritage registers, notably the automated database of the Institute of Archaeology of the Russian Academy of Sciences and the state monument lists of Belarus and Ukraine, each shaped by uneven regional survey intensity [@Makarov2016]. Early modern and imperial numbers are preserved in Muscovite land-cadastre (*pistsovye*) and household-census (*perepisnye*) books (1500-1710AD), ten imperial poll-tax revisions (*revizii*, 1719-1858AD), Polish-Lithuanian hearth registers (*podymne*), Siberian fur-tribute (*yasak*) ledgers, and the 1897 All-Russian Imperial Census [@Vodarsky1973; @Kabuzan1963; @Dolgikh1960; @Troinitsky1905]. Soviet figures require reconciling census enumerations (1926, 1937, 1939, 1959, 1970, 1979 and 1989AD) with vital registers, famine mortality records, and forced-settlement tallies [@AndreevDarskyKharkova1993; @Zhiromskaya2000; @Wheatcroft2004].
 
-POLARIS harmonises these sources through 22 regional polygon masks, 110.642 archaeological site records across Russia, Belarus and Ukraine, and 5.099 settlement trajectories from 10000BC to 2026AD. This paper presents the underlying data, the geostatistical method, and the reconstructed regional population series.
+POLARIS harmonises these sources through 22 regional polygon masks, 110.642 archaeological site records across Russia, Belarus and Ukraine, and 64.103 settlement trajectories (14.844 deduplicated settlements) from 10000BC to 2026AD. This paper presents the underlying data, the geostatistical method, and the reconstructed regional population series.
 
 # Methodology
 
@@ -141,20 +141,20 @@ df_modules <- data.frame(
     "2021AD-2026AD"
   ),
   Polygons_Gaz = c(
-    "11 zones (t=168)",
-    "4 princ. (t=463)",
-    "1 core (t=248)",
-    "4 zones (t=382)",
-    "3 zones (t=241)",
-    "2 zones (t=312)",
-    "38 reg. (t=412)",
-    "40 reg. (t=438)",
-    "48 reg. (t=524)",
-    "48 reg. (t=486)",
-    "45 reg. (t=492)",
-    "41 reg. (t=468)",
-    "35 reg. (t=245)",
-    "123 div. (t=220)"
+    "11 zones (t=362)",
+    "4 princ. (t=3.614)",
+    "1 core (t=976)",
+    "4 zones (t=1.804)",
+    "3 zones (t=606)",
+    "2 zones (t=690)",
+    "38 reg. (t=3.886)",
+    "40 reg. (t=5.692)",
+    "48 reg. (t=8.064)",
+    "48 reg. (t=8.053)",
+    "45 reg. (t=7.826)",
+    "41 reg. (t=7.783)",
+    "35 reg. (t=7.376)",
+    "123 div. (t=7.371)"
   ),
   Area_km2 = c(
     "17,92M",
@@ -242,7 +242,7 @@ render_figure_template(
 
 ## Historical Settlement Gazetteers and Dasymetric Allocation
 
-Disaggregating regional populations solely through rural archaeological densities risks dispersing concentrated urban populations across surrounding countryside. To prevent this, each constituent POLARIS module incorporates a coordinate-anchored historical settlement gazetteer. In total, POLARIS traces 5.099 settlement trajectories across 3.242 discrete geographic coordinates.
+Disaggregating regional populations solely through rural archaeological densities risks dispersing concentrated urban populations across surrounding countryside. To prevent this, each constituent POLARIS module incorporates a coordinate-anchored historical settlement gazetteer. In total, POLARIS traces 58.803 settlement trajectories across 11.230 discrete geographic coordinates (10.290 deduplicated settlements).
 
 Every settlement entry records time-indexed population figures from 10000BC to 2026AD alongside settlement classification and primary historical documentation, following distinct evidentiary standards across three major epochs.
 

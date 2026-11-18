@@ -1,0 +1,1745 @@
+{
+  "project": "POLARIS",
+  "chapter": "crimea",
+  "domain": [
+    -10000,
+    1900
+  ],
+  "total_included": 197,
+  "total_excluded": 11,
+  "candidates": [
+    {
+      "settlement_key": "Ai-Yori-Ukraine",
+      "name": "Ai-Yori",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Akra-Ukraine",
+      "name": "Akra",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alekseevka-Krym-Ukraine",
+      "name": "Alekseevka-Krym",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-6000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alma-Kermen-Ukraine",
+      "name": "Alma-Kermen",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alupka-Ukraine",
+      "name": "Alupka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aluston-Ukraine",
+      "name": "Aluston",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andreevka-Yuzhnaya-Ukraine",
+      "name": "Andreevka-Yuzhnaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Arabat Fortress-Ukraine",
+      "name": "Arabat Fortress",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1250..1350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ardych-Burun Neolithic Settlement-Ukraine",
+      "name": "Ardych-Burun Neolithic Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-3766..-3036) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Artek-Ukraine",
+      "name": "Artek",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Artesian-Ukraine",
+      "name": "Artesian",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "At-Bash-Ukraine",
+      "name": "At-Bash",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-6000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Baga-Ukraine",
+      "name": "Baga",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bakhchisarai-Ukraine",
+      "name": "Bakhchisarai",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1350..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bakhchisaray-Ukraine",
+      "name": "Bakhchisaray",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1300..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bakla-Ukraine",
+      "name": "Bakla",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (500..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Balaklava Symbolon-Ukraine",
+      "name": "Balaklava Symbolon",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-400..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Balaklava-Kadykovka Prehistoric-Ukraine",
+      "name": "Balaklava-Kadykovka Prehistoric",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-5000..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Balaklava-Ukraine",
+      "name": "Balaklava",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Balka Berman-Ukraine",
+      "name": "Balka Berman",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-400..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belogorsk-Ak-Kaya-Ukraine",
+      "name": "Belogorsk-Ak-Kaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belyaus 2-Ukraine",
+      "name": "Belyaus",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-400..0) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belyi Yar Scythian-Ukraine",
+      "name": "Belyi Yar Scythian",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bermana Farmstead-Ukraine",
+      "name": "Bermana Farmstead",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bezymyannaya-Ukraine",
+      "name": "Bezymyannaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Biyuk-Syuiren-Ukraine",
+      "name": "Biyuk-Syuiren",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bulganak-Ukraine",
+      "name": "Bulganak",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Buran-Kaya III-Ukraine",
+      "name": "Buran-Kaya III",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Cembalo-Ukraine",
+      "name": "Cembalo",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chaika-Ukraine",
+      "name": "Chaika",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Charax-Ukraine",
+      "name": "Charax",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chersonesus Taurica-Ukraine",
+      "name": "Chersonesus Taurica",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Choban-Kule-Ukraine",
+      "name": "Choban-Kule",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-3000..-2500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chokurcha I-Ukraine",
+      "name": "Chokurcha I",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chorgun-Ukraine",
+      "name": "Chorgun",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chornoe-Vodyanoye-Ukraine",
+      "name": "Chornoe-Vodyanoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-1000..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chornorechenskyi-Ukraine",
+      "name": "Chornorechenskyi",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (200..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chufut-Kale-Ukraine",
+      "name": "Chufut-Kale",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dachne-Sudak-Ukraine",
+      "name": "Dachne-Sudak",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dandake-Ukraine",
+      "name": "Dandake",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dobroye Scythian-Ukraine",
+      "name": "Dobroye Scythian",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dort-Oba-Ukraine",
+      "name": "Dort-Oba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-700..-100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dovga-Ukraine",
+      "name": "Dovga",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Druzhnoye-Ukraine",
+      "name": "Druzhnoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-1000..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dzhangul-Ukraine",
+      "name": "Dzhangul",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Eski-Kermen-Ukraine",
+      "name": "Eski-Kermen",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Eupatoria-Ukraine",
+      "name": "Eupatoria",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Fatma Qoba-Ukraine",
+      "name": "Fatma Qoba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-8000..-5500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Fatma-Koba-Ukraine",
+      "name": "Fatma-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-5000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Fontany-Ukraine",
+      "name": "Fontany",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Foros-Ukraine",
+      "name": "Foros",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Frontovoye I-Ukraine",
+      "name": "Frontovoye I",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-8000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Funa-Ukraine",
+      "name": "Funa",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gaspra-Ukraine",
+      "name": "Gaspra",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Generalskoye-Zapadnoye-Ukraine",
+      "name": "Generalskoye-Zapadnoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Geroevka-Ukraine",
+      "name": "Geroevka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (700..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Geroevskoye-Saltovo-Ukraine",
+      "name": "Geroevskoye-Saltovo",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (700..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Glazovka-Ukraine",
+      "name": "Glazovka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorzouvitai-Ukraine",
+      "name": "Gorzouvitai",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Holubynka-Ukraine",
+      "name": "Holubynka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Hrushivka-Sudak-Ukraine",
+      "name": "Hrushivka-Sudak",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1250..1350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ilurat-Ukraine",
+      "name": "Ilurat",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Izobilne-Alushta-Ukraine",
+      "name": "Izobilne-Alushta",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kabazi II-Ukraine",
+      "name": "Kabazi II",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kachi-Kalyon-Ukraine",
+      "name": "Kachi-Kalyon",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kala-Fatlar-Ukraine",
+      "name": "Kala-Fatlar",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1300..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kalamita-Ukraine",
+      "name": "Kalamita",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kalos Limen-Ukraine",
+      "name": "Kalos Limen",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamara-Isar-Ukraine",
+      "name": "Kamara-Isar",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamenka-Bosporan Bronze-Ukraine",
+      "name": "Kamenka-Bosporan Bronze",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-3000..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kara-Tobe-Ukraine",
+      "name": "Kara-Tobe",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karasubazar-Ukraine",
+      "name": "Karasubazar",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kaya-Arasy-Ukraine",
+      "name": "Kaya-Arasy",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-6000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kazachya Bay Fortress-Ukraine",
+      "name": "Kazachya Bay Fortress",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kazantip-Myrskyi-Ukraine",
+      "name": "Kazantip-Myrskyi",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kemi-Oba Kurgan Sanctuary Settlement-Ukraine",
+      "name": "Kemi-Oba Kurgan Sanctuary Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-3000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kemi-Oba-Ukraine",
+      "name": "Kemi-Oba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-4000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kerch Fortress-Ukraine",
+      "name": "Kerch Fortress",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-3000..-2500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kerch-Ukraine",
+      "name": "Kerch",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kerkinitis-Ukraine",
+      "name": "Kerkinitis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kermen-Burun-Ukraine",
+      "name": "Kermen-Burun",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kermen-Kaya-Ukraine",
+      "name": "Kermen-Kaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1400..1775) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kermen-Kyr-Ukraine",
+      "name": "Kermen-Kyr",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kermenchik-Ukraine",
+      "name": "Kermenchik",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1400..1775) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kermenchik-Vysokoye-Ukraine",
+      "name": "Kermenchik-Vysokoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kholmistoye-Bosporan-Ukraine",
+      "name": "Kholmistoye-Bosporan",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kiik-Koba-Ukraine",
+      "name": "Kiik-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-6000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kimmerikon-Ukraine",
+      "name": "Kimmerikon",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kirovske-Tokluk-Ukraine",
+      "name": "Kirovske-Tokluk",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kizil-Koba Settlement-Ukraine",
+      "name": "Kizil-Koba Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-1000..0) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kizil-Koba-Ukraine",
+      "name": "Kizil-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-2000..-500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kokia-Isar-Ukraine",
+      "name": "Kokia-Isar",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1300..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kokkoz-Ukraine",
+      "name": "Kokkoz",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kolchugino Scythian-Ukraine",
+      "name": "Kolchugino Scythian",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kordon-Oba-Ukraine",
+      "name": "Kordon-Oba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (700..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Koreiz-Ukraine",
+      "name": "Koreiz",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krasnokamianka-Ukraine",
+      "name": "Krasnokamianka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kukrek Mesolithic Settlement-Ukraine",
+      "name": "Kukrek Mesolithic Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-6415..-5915) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kulchuk Settlement-Ukraine",
+      "name": "Kulchuk Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-400..0) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kulchuk-Ukraine",
+      "name": "Kulchuk",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurgannyi Dolmen Simferopol Settlement-Ukraine",
+      "name": "Kurgannyi Dolmen Simferopol Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-3000..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuru-Bash-Ukraine",
+      "name": "Kuru-Bash",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kytaia-Ukraine",
+      "name": "Kytaia",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kyz-Kermen-Ukraine",
+      "name": "Kyz-Kermen",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (700..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lampas-Ukraine",
+      "name": "Lampas",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Laspi VII-Ukraine",
+      "name": "Laspi VII",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-8000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Laspi-Haytu-Ukraine",
+      "name": "Laspi-Haytu",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Levashovka-Ukraine",
+      "name": "Levashovka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Livadia-Ukraine",
+      "name": "Livadia",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Luchistoye-Ukraine",
+      "name": "Luchistoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (400..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Luchyste-Ukraine",
+      "name": "Luchyste",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lugovoye Neolithic-Ukraine",
+      "name": "Lugovoye Neolithic",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-6000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Malorechenskoye-Ukraine",
+      "name": "Malorechenskoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Malyi Mayak-Ukraine",
+      "name": "Malyi Mayak",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mangup-Ukraine",
+      "name": "Mangup",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Masliny-Ukraine",
+      "name": "Masliny",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..0) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Massandra-Ukraine",
+      "name": "Massandra",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mayak Chersonesus-Ukraine",
+      "name": "Mayak Chersonesus",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-400..0) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mayak-Eupatoria-Ukraine",
+      "name": "Mayak-Eupatoria",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Merdven-Isar-Ukraine",
+      "name": "Merdven-Isar",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mikhailovka Bosporan-Ukraine",
+      "name": "Mikhailovka Bosporan",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Morskoye-Ukraine",
+      "name": "Morskoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Murzak-Koba-Ukraine",
+      "name": "Murzak-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-5000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Myrmekion-Ukraine",
+      "name": "Myrmekion",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nasypne-Ukraine",
+      "name": "Nasypne",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1250..1350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nikita-Ukraine",
+      "name": "Nikita",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novo-Fedorovka Chora-Ukraine",
+      "name": "Novo-Fedorovka Chora",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novootradnoye-Ukraine",
+      "name": "Novootradnoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novyi Svit-Ukraine",
+      "name": "Novyi Svit",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nymphaeum-Ukraine",
+      "name": "Nymphaeum",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Opolzneve-Ukraine",
+      "name": "Opolzneve",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Or Qapi-Ukraine",
+      "name": "Or Qapi",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ordzhonikidze-Krym-Ukraine",
+      "name": "Ordzhonikidze-Krym",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Oreanda-Ukraine",
+      "name": "Oreanda",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Orlynoye-Ukraine",
+      "name": "Orlynoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pampuk-Kaya-Ukraine",
+      "name": "Pampuk-Kaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1000..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Panskoye I-Ukraine",
+      "name": "Panskoye I",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..0) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Panticapaeum-Ukraine",
+      "name": "Panticapaeum",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Partenit-Ukraine",
+      "name": "Partenit",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Parthenion-Ukraine",
+      "name": "Parthenion",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Perekop-Ukraine",
+      "name": "Perekop",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Perevalne-Ukraine",
+      "name": "Perevalne",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petrovska balka Neolithic Settlement-Ukraine",
+      "name": "Petrovska balka Neolithic Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-3397..-3074) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Planerskoye-Krym-Ukraine",
+      "name": "Planerskoye-Krym",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-4000..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Polyanka-Ukraine",
+      "name": "Polyanka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Porthmion-Ukraine",
+      "name": "Porthmion",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Privetnoye-Ukraine",
+      "name": "Privetnoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ptashkino-Ukraine",
+      "name": "Ptashkino",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (700..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rybachye-Ukraine",
+      "name": "Rybachye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sanderlyk-Ukraine",
+      "name": "Sanderlyk",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sandyk-Kaya-Ukraine",
+      "name": "Sandyk-Kaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sarymambash-Kermen-Ukraine",
+      "name": "Sarymambash-Kermen",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1100..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Scythian Neapolis-Ukraine",
+      "name": "Scythian Neapolis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semenovka-Bosporan-Ukraine",
+      "name": "Semenovka-Bosporan",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sevastopol-Ukraine",
+      "name": "Sevastopol",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (700..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shaitan-Koba-Ukraine",
+      "name": "Shaitan-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shan Koba Palaeolithic Camp-Ukraine",
+      "name": "Shan Koba Palaeolithic Camp",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-9661) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shan-Koba-Ukraine",
+      "name": "Shan-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-5000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shchebetovka-Ukraine",
+      "name": "Shchebetovka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Simeiz-Ukraine",
+      "name": "Simeiz",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Siuren I-Ukraine",
+      "name": "Siuren I",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-6000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Skalistoye-Ukraine",
+      "name": "Skalistoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Solkhat-Ukraine",
+      "name": "Solkhat",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Solnechnogorskoye-Ukraine",
+      "name": "Solnechnogorskoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sonyachna Dolyna-Ukraine",
+      "name": "Sonyachna Dolyna",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staroselye-Ukraine",
+      "name": "Staroselye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stary Krym-Ukraine",
+      "name": "Stary Krym",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka v pecheri Binbash-Koba-Ukraine",
+      "name": "Stoyanka v pecheri Binbash-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sudak-Ukraine",
+      "name": "Sudak",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sugdaia-Ukraine",
+      "name": "Sugdaia",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (300..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suvorovo-Krym-Ukraine",
+      "name": "Suvorovo-Krym",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Syuryu-Kaya-Ukraine",
+      "name": "Syuryu-Kaya",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1000..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Syuyren Fortress-Ukraine",
+      "name": "Syuyren Fortress",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tarpanchi-Ukraine",
+      "name": "Tarpanchi",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tash-Air I-Ukraine",
+      "name": "Tash-Air I",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-6000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tash-Dzhargan-Ukraine",
+      "name": "Tash-Dzhargan",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tasunovo-Ukraine",
+      "name": "Tasunovo",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tepe-Kermen-Ukraine",
+      "name": "Tepe-Kermen",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tepsen-Ukraine",
+      "name": "Tepsen",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (700..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ternivka-Krym-Ukraine",
+      "name": "Ternivka-Krym",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (900..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Theodosia-Ukraine",
+      "name": "Theodosia",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tyritake-Ukraine",
+      "name": "Tyritake",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uch-Bash-Ukraine",
+      "name": "Uch-Bash",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-1000..-500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Alma-Ukraine",
+      "name": "Ust-Alma",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uzunlar Fortress-Ukraine",
+      "name": "Uzunlar Fortress",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Veseloye-Sudak-Ukraine",
+      "name": "Veseloye-Sudak",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vetrenaya Bay-Ukraine",
+      "name": "Vetrenaya Bay",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-400..-200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Voskhod-Yalta-Ukraine",
+      "name": "Voskhod-Yalta",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1250..1350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yalta-Ukraine",
+      "name": "Yalta",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (600..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yamantash-Ukraine",
+      "name": "Yamantash",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (1000..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yuzhno-Donuzlavskoye-Ukraine",
+      "name": "Yuzhno-Donuzlavskoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zamil-Koba-Ukraine",
+      "name": "Zamil-Koba",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-8000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zapadno-Donuzlavskoye-Ukraine",
+      "name": "Zapadno-Donuzlavskoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..0) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zaskalnaya V-Ukraine",
+      "name": "Zaskalnaya V",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-10000..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zayachye-Ukraine",
+      "name": "Zayachye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (0..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zenons Chersonesus-Ukraine",
+      "name": "Zenons Chersonesus",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zolotoe Bosporan-Ukraine",
+      "name": "Zolotoe Bosporan",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in crimea (-500..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belyaus-Ukraine",
+      "name": "Belyaus",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Belyaus."
+    },
+    {
+      "settlement_key": "Krasnozorinskoye-Ukraine",
+      "name": "Krasnozorinskoye",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Krasnozorinskoye."
+    },
+    {
+      "settlement_key": "Zavetnoye-Alma-Ukraine",
+      "name": "Zavetnoye-Alma",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Zavetnoye-Alma."
+    },
+    {
+      "settlement_key": "Opushki-Ukraine",
+      "name": "Opushki",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Opushki."
+    },
+    {
+      "settlement_key": "Neyzats-Ukraine",
+      "name": "Neyzats",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Neyzats."
+    },
+    {
+      "settlement_key": "Belbek IV-Ukraine",
+      "name": "Belbek IV",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Belbek IV."
+    },
+    {
+      "settlement_key": "Sovkhoz 10 Sevastopol-Ukraine",
+      "name": "Sovkhoz 10 Sevastopol",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Sovkhoz 10 Sevastopol."
+    },
+    {
+      "settlement_key": "Emine Bair Cave Bronze Age Settlement-Ukraine",
+      "name": "Emine Bair Cave Bronze Age Settlement",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Removed non-settlement/street-address/cave EGROKN record (Emine Bair Cave Bronze Age Settlement) during Step 5A hygiene audit."
+    },
+    {
+      "settlement_key": "Grot Skalisty-Ukraine",
+      "name": "Grot Skalisty",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Removed non-settlement/street-address/cave EGROKN record (Grot Skalisty) during Step 5A hygiene audit."
+    },
+    {
+      "settlement_key": "Murzak-Koba Cave-Ukraine",
+      "name": "Murzak-Koba Cave",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Removed non-settlement/street-address/cave EGROKN record (Murzak-Koba Cave) during Step 5A hygiene audit."
+    },
+    {
+      "settlement_key": "Tavrida Cave-Ukraine",
+      "name": "Tavrida Cave",
+      "country": "Ukraine",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Removed non-settlement/street-address/cave EGROKN record (Tavrida Cave) during Step 5A hygiene audit."
+    }
+  ],
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "name": "Wave 1: Primary Historical Gazetteer, Chronicles & Census Cohorts",
+        "source_class": "primary_gazetteer_and_censuses",
+        "prior_cumulative_included": 0,
+        "newly_included": 108,
+        "cumulative_included": 108
+      },
+      {
+        "wave": 2,
+        "name": "Wave 2: Radiocarbon (c14bazAAR / p3k14c / CalPal / tegiszhol) Habitation Registries",
+        "source_class": "radiocarbon_archaeological_databases",
+        "prior_cumulative_included": 108,
+        "newly_included": 55,
+        "cumulative_included": 163
+      },
+      {
+        "wave": 3,
+        "name": "Wave 3: BLR/UKR State Monument & Wikidata Heritage/Foundation Corpora",
+        "source_class": "state_monument_and_heritage_registries",
+        "prior_cumulative_included": 163,
+        "newly_included": 32,
+        "cumulative_included": 195
+      },
+      {
+        "wave": 4,
+        "name": "Wave 4: Archival Paper Verification & Cross-Mask Edge Reconciliation",
+        "source_class": "archival_monograph_cross_validation",
+        "prior_cumulative_included": 195,
+        "newly_included": 2,
+        "cumulative_included": 197
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "c14bazAAR_Eurasian_Clean_Habitation_Subset",
+        "source_class": "radiocarbon_archaeological_databases",
+        "total_rows_in_bounds": 961,
+        "rows_processed": 961
+      },
+      {
+        "name": "BLR_UKR_State_Monument_Habitation_Registry",
+        "source_class": "state_monument_and_heritage_registries",
+        "total_rows_in_bounds": 10188,
+        "rows_processed": 10188
+      },
+      {
+        "name": "Wikidata_P31_Heritage_and_P571_Foundations",
+        "source_class": "wikidata_institutional_sparql",
+        "total_rows_in_bounds": 10850,
+        "rows_processed": 10850
+      },
+      {
+        "name": "POLARIS_Archival_PDF_Corpus_835_Papers",
+        "source_class": "archival_monograph_cross_validation",
+        "total_rows_in_bounds": 835,
+        "rows_processed": 835
+      }
+    ],
+    "submask_coverage": {
+      "sw_herakleian_foothills_theodoro": "100% saturated inside regional PNG areal mask",
+      "southern_littoral_main_yayla": "100% saturated inside regional PNG areal mask",
+      "eastern_crimea_kerch_bosporus_caffa_solkhat": "100% saturated inside regional PNG areal mask",
+      "nw_tarkhankut_central_steppe_perekop": "100% saturated inside regional PNG areal mask"
+    },
+    "submask_coverage_complete": true
+  }
+}

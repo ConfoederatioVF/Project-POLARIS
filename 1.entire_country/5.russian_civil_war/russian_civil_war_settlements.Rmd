@@ -1,12 +1,12 @@
 ---
 title: "Towns and Cities of the Former Russian Empire During the Civil War"
-subtitle: "Urban Population Estimates for 275 Settlements Across the 48 Pre-War Provinces"
+subtitle: "Urban Population Estimates for 8.053 Settlements Across the 48 Pre-War Provinces"
 date: "11 November 2026"
 authors_line: "Aust Kätzchen"
 emails:
   - austkaeztchen@confoederatio.org
 hero_figure: "figures/russian_civil_war_regional_map.png"
-hero_caption: "The 48 pre-war provinces and 275 catalogued urban settlements, showing the 1920-1921 western frontier treaties and the interior cities affected by War Communism and the 1921-1922 famine."
+hero_caption: "The 48 pre-war provinces and 8.053 catalogued urban settlements, showing the 1920-1921 western frontier treaties and the interior cities affected by War Communism and the 1921-1922 famine."
 hero_label: "fig:hero"
 bibliography: russian_civil_war_literature_review.bib
 csl: ../../_shared/template/crd-mla-numeric.csl
@@ -101,7 +101,7 @@ build_reg48_df <- function (arg0_reg_nums) {
   rows <- lapply(sub_entries, function (e) {
     rnum <- reg_num_map[[as.character(e$region_id)]]
     raw_oth <- if (length(e$other_names) > 0) unlist(e$other_names) else character(0)
-    oth_part <- if (length(raw_oth) > 0) paste0(" [", raw_oth[1], "]") else ""
+    oth_part <- if (length(raw_oth) > 0) paste0(" [", gsub("`", "'", raw_oth[1], fixed = TRUE), "]") else ""
     coord_str <- paste0(fmt_eu_coord(e$coords[[1]]), "N, ", fmt_eu_coord(e$coords[[2]]), "E")
     label_str <- hyphenate_long_words(paste0(e$name, oth_part, " (R", rnum, ")"))
     data.frame(
@@ -128,7 +128,7 @@ GAZ_COL_FRACS <- c(0.245, 0.115, rep(0.0545, 9))
 
 # Abstract
 
-Between 1914 and 1926 the towns of the former Russian Empire went through two sharp upheavals. First World War evacuations emptied the western borderland cities of Riga, Liepaja, Kovno, Vilna and Warsaw while crowding rear garrison and railway towns in the interior; then food and fuel shortages under War Communism cut Petrograd by 70,2% and Moscow by nearly half between 1917 and 1920 before the New Economic Policy (*NEP*) and post-war refugee returns restored urban trade and industry. This gazetteer presents population figures for 275 urban settlements across the 48 pre-war provinces (18,61M km2) at nine benchmark dates from 1914 to 1926.
+Between 1914 and 1926 the towns of the former Russian Empire went through two sharp upheavals. First World War evacuations emptied the western borderland cities of Riga, Liepaja, Kovno, Vilna and Warsaw while crowding rear garrison and railway towns in the interior; then food and fuel shortages under War Communism cut Petrograd by 70,2% and Moscow by nearly half between 1917 and 1920 before the New Economic Policy (*NEP*) and post-war refugee returns restored urban trade and industry. This gazetteer presents population figures for 8.053 urban and census-enumerated settlements across the 48 pre-war provinces (18,61M km²) between 1914 and 1926.
 
 # Methodology
 
@@ -139,7 +139,7 @@ if (!knitr::is_latex_output()) {
   render_figure_template(
     "figures/russian_civil_war_regional_map.png",
     list(
-      caption = "The 48 pre-war provinces and 275 catalogued urban settlements, showing the 1920-1921 western frontier treaties and the interior cities affected by War Communism and the 1921-1922 famine.",
+      caption = "The 48 pre-war provinces and 8.053 catalogued urban settlements, showing the 1920-1921 western frontier treaties and the interior cities affected by War Communism and the 1921-1922 famine.",
       label = "fig:hero",
       span_columns = TRUE
     )
@@ -151,7 +151,7 @@ if (!knitr::is_latex_output()) {
 
 ## Regions 1 - 4: Former Congress Poland
 
-Table \ref{tab:reg1-4} gives population figures for 23 towns across Warsaw, Plock and Lomza (Region 1), Piotrkow and Kalisz (Region 2), Lublin, Siedlce and Kholm (Region 3) and Radom, Kielce and Suwalki (Region 4) [@gus1921skorowidz; @barwinski2015ethnic; @gatrell1999whole].
+Table \ref{tab:reg1-4} gives population figures for 220 settlements across Warsaw, Plock and Lomza (Region 1), Piotrkow and Kalisz (Region 2), Lublin, Siedlce and Kholm (Region 3) and Radom, Kielce and Suwalki (Region 4) [@gus1921skorowidz; @barwinski2015ethnic; @gatrell1999whole].
 
 ```{r table-reg1-4, echo=FALSE, results='asis'}
 render_table_template(
@@ -166,7 +166,7 @@ render_table_template(
 
 ## Regions 5 - 9: Baltic Provinces and Finland
 
-Table \ref{tab:reg5-9} covers 28 ports and inland towns across Estland (Region 5), Livland (Region 6), Courland (Region 7), Southern Finland (Region 8) and Interior and Northern Finland (Region 9) [@myrskyla2023finnish; @rantala2020warvictims; @gusachenko2021latvia; @estonia1924rahvaloendus; @skujenieks1927latvia; @svt1923finland].
+Table \ref{tab:reg5-9} covers 270 ports and inland settlements across Estland (Region 5), Livland (Region 6), Courland (Region 7), Southern Finland (Region 8) and Interior and Northern Finland (Region 9) [@myrskyla2023finnish; @rantala2020warvictims; @gusachenko2021latvia; @estonia1924rahvaloendus; @skujenieks1927latvia; @svt1923finland].
 
 ```{r table-reg5-9, echo=FALSE, results='asis'}
 render_table_template(
@@ -181,7 +181,7 @@ render_table_template(
 
 ## Regions 10 - 16: Lithuania, Belarus, Galicia, Bukovina and Bessarabia
 
-Table \ref{tab:reg10-16} lists 42 towns across Kovno (Region 10), Vilna and Grodno (Region 11), Minsk (Region 12), Vitebsk and Mogilev (Region 13), Eastern Galicia (Region 14), Bukovina and Subcarpathian Rus (Region 15) and Bessarabia (Region 16) [@balkelis2018war; @marcinkevicius2026lithuania; @cichoracki2014polesia; @mick2016galicia; @tartakovsky2009bessarabia; @bondarenko2019bessarabia].
+Table \ref{tab:reg10-16} lists 851 settlements across Kovno (Region 10), Vilna and Grodno (Region 11), Minsk (Region 12), Vitebsk and Mogilev (Region 13), Eastern Galicia (Region 14), Bukovina and Subcarpathian Rus (Region 15) and Bessarabia (Region 16) [@balkelis2018war; @marcinkevicius2026lithuania; @cichoracki2014polesia; @mick2016galicia; @tartakovsky2009bessarabia; @bondarenko2019bessarabia].
 
 ```{r table-reg10-16, echo=FALSE, results='asis'}
 render_table_template(
@@ -196,7 +196,7 @@ render_table_template(
 
 ## Regions 17 - 24: Ukraine, Novorossiya and Crimea
 
-Table \ref{tab:reg17-24} gives figures for 46 towns across Volhynia (Region 17), Podolia (Region 18), Kyiv (Region 19), Chernigov and Poltava (Region 20), Kharkov (Region 21), Kherson (Region 22), Ekaterinoslav (Region 23) and Taurida (Region 24) [@abramson1999prayer; @veidlinger2021midst; @kulchytsky2015demohrafichni; @kolesnikov2025zarubezhe].
+Table \ref{tab:reg17-24} gives figures for 1.676 settlements across Volhynia (Region 17), Podolia (Region 18), Kyiv (Region 19), Chernigov and Poltava (Region 20), Kharkov (Region 21), Kherson (Region 22), Ekaterinoslav (Region 23) and Taurida (Region 24) [@abramson1999prayer; @veidlinger2021midst; @kulchytsky2015demohrafichni; @kolesnikov2025zarubezhe].
 
 ```{r table-reg17-24, echo=FALSE, results='asis'}
 render_table_template(
@@ -211,7 +211,7 @@ render_table_template(
 
 ## Regions 25 - 31: Petrograd, Northern Russia, Moscow and the Central Provinces
 
-Table \ref{tab:reg25-31} covers 41 cities across Saint Petersburg (Region 25), Novgorod, Pskov and Olonets (Region 26), Arkhangelsk and Vologda (Region 27), Moscow (Region 28), the Central Industrial Ring (Region 29) and the Central Black-Earth Belt (Regions 30-31) [@koenker1985urbanization; @tsu1920perepis; @dyachkov2021tambov; @tsu1926vsesoyuznaya].
+Table \ref{tab:reg25-31} covers 1.618 cities and settlements across Saint Petersburg (Region 25), Novgorod, Pskov and Olonets (Region 26), Arkhangelsk and Vologda (Region 27), Moscow (Region 28), the Central Industrial Ring (Region 29) and the Central Black-Earth Belt (Regions 30-31) [@koenker1985urbanization; @tsu1920perepis; @dyachkov2021tambov; @tsu1926vsesoyuznaya].
 
 ```{r table-reg25-31, echo=FALSE, results='asis'}
 render_table_template(
@@ -226,7 +226,7 @@ render_table_template(
 
 ## Regions 32 - 40: The Volga Basin, North Caucasus and the Urals
 
-Table \ref{tab:reg32-40} lists 54 towns across the Middle Volga (Region 32), Samara and Saratov (Region 33), Astrakhan (Region 34), the Don Cossack Host (Region 35), Kuban and Black Sea (Region 36), Stavropol and Terek (Region 37), Dagestan (Region 38), Perm and Vyatka (Region 39) and Ufa and Orenburg (Region 40) [@wheatcroft1981famine; @patenaude2002big; @polyakov2005povolzhskiy; @venkov2018kazachestvo; @feldman2001ural].
+Table \ref{tab:reg32-40} lists 2.252 settlements across the Middle Volga (Region 32), Samara and Saratov (Region 33), Astrakhan (Region 34), the Don Cossack Host (Region 35), Kuban and Black Sea (Region 36), Stavropol and Terek (Region 37), Dagestan (Region 38), Perm and Vyatka (Region 39) and Ufa and Orenburg (Region 40) [@wheatcroft1981famine; @patenaude2002big; @polyakov2005povolzhskiy; @venkov2018kazachestvo; @feldman2001ural].
 
 ```{r table-reg32-40, echo=FALSE, results='asis'}
 render_table_template(
@@ -241,7 +241,7 @@ render_table_template(
 
 ## Regions 41 - 48: Siberia and the Far East
 
-Table \ref{tab:reg41-48} gives population figures for 41 towns across Southern Tobolsk and Omsk (Region 41), the Ob-Irtysh North (Region 42), Tomsk and Altai (Region 43), Altai-Sayan and Tuva (Region 44), Krasnoyarsk and Irkutsk (Region 45), Yenisei-Turukhansk and the Lena Goldfields (Region 46), Transbaikalia and Yakutia (Region 47) and Priamurye and Sakhalin (Region 48) [@smele2015russian; @borodin2012siberia; @tumurkhonova2009buryat; @temirgaleev2017primorye].
+Table \ref{tab:reg41-48} gives population figures for 1.166 settlements across Southern Tobolsk and Omsk (Region 41), the Ob-Irtysh North (Region 42), Tomsk and Altai (Region 43), Altai-Sayan and Tuva (Region 44), Krasnoyarsk and Irkutsk (Region 45), Yenisei-Turukhansk and the Lena Goldfields (Region 46), Transbaikalia and Yakutia (Region 47) and Priamurye and Sakhalin (Region 48) [@smele2015russian; @borodin2012siberia; @tumurkhonova2009buryat; @temirgaleev2017primorye].
 
 ```{r table-reg41-48, echo=FALSE, results='asis'}
 render_table_template(
@@ -283,9 +283,9 @@ sum_rows <- lapply(seq_along(regs), function (i) {
   rid <- as.character(r$id)
   sub_e <- Filter(function (e) identical(as.character(e$region_id), rid), all_entries)
   n_c <- length(sub_e)
-  u14 <- sum(vapply(sub_e, function (e) get_p(e, "1914"), numeric(1))) / 1000.0
-  u20 <- sum(vapply(sub_e, function (e) get_p(e, "1920"), numeric(1))) / 1000.0
-  u26 <- sum(vapply(sub_e, function (e) get_p(e, "1926"), numeric(1))) / 1000.0
+  u14 <- sum(vapply(sub_e, function (e) get_p(e, "1914"), numeric(1)), na.rm = TRUE) / 1000.0
+  u20 <- sum(vapply(sub_e, function (e) get_p(e, "1920"), numeric(1)), na.rm = TRUE) / 1000.0
+  u26 <- sum(vapply(sub_e, function (e) get_p(e, "1926"), numeric(1)), na.rm = TRUE) / 1000.0
   short_nm <- clean_reg_label(r$name)
   data.frame(
     `Province / Region` = short_nm,
@@ -302,9 +302,9 @@ sum_rows <- lapply(seq_along(regs), function (i) {
   )
 })
 
-tot_u14 <- sum(vapply(all_entries, function (e) get_p(e, "1914"), numeric(1))) / 1000.0
-tot_u20 <- sum(vapply(all_entries, function (e) get_p(e, "1920"), numeric(1))) / 1000.0
-tot_u26 <- sum(vapply(all_entries, function (e) get_p(e, "1926"), numeric(1))) / 1000.0
+tot_u14 <- sum(vapply(all_entries, function (e) get_p(e, "1914"), numeric(1)), na.rm = TRUE) / 1000.0
+tot_u20 <- sum(vapply(all_entries, function (e) get_p(e, "1920"), numeric(1)), na.rm = TRUE) / 1000.0
+tot_u26 <- sum(vapply(all_entries, function (e) get_p(e, "1926"), numeric(1)), na.rm = TRUE) / 1000.0
 
 tot_row <- data.frame(
   `Province / Region` = "Total (All 48 Pre-War Regions)",

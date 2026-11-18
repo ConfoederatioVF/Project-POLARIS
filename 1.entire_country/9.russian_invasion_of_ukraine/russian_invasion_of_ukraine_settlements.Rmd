@@ -6,7 +6,7 @@ authors_line: "Aust Kätzchen"
 emails:
   - austkaeztchen@confoederatio.org
 hero_figure: "figures/russian_invasion_of_ukraine_regional_map.png"
-hero_caption: "Administrative and occupation-history boundaries for the 123 regional divisions of Ukraine, Belarus and the Russian Federation containing the 245 cities, frontline towns and garrison seats catalogued in this gazetteer."
+hero_caption: "Administrative and occupation-history boundaries for the 123 regional divisions of Ukraine, Belarus and the Russian Federation containing the 7.371 cities, urban-type settlements, large villages and frontline towns catalogued in this gazetteer."
 hero_label: "fig:hero"
 bibliography: russian_invasion_of_ukraine_literature_review.bib
 csl: ../../_shared/template/crd-mla-numeric.csl
@@ -37,13 +37,13 @@ render_figure_template <- function (arg0_file_path, arg1_options = NULL) {
 
 # Abstract
 
-This gazetteer traces the population histories of 245 cities, frontline towns, regional capitals, military garrisons and industrial centres across Ukraine, Belarus and the Russian Federation between 2021 and 2026 (Figure \ref{fig:hero} and Table \ref{tab:gaz-summary}). Organised across the 123 administrative and occupation-history divisions of the war theatre - 33 divisions spanning Ukraine's 27 constitutional oblasts and special-status cities, 7 administrative divisions in Belarus and 83 federal subjects in the Russian Federation - the tables record the urban demographic consequences of full-scale warfare, siege destruction, internal displacement and regional mobilisation.
+This gazetteer traces the population histories of 7.371 cities, urban-type settlements, large rural centres, frontline towns and regional capitals across Ukraine, Belarus and the Russian Federation between 2021 and 2026 (Figure \ref{fig:hero} and Table \ref{tab:gaz-summary}). Organised across the 123 administrative and occupation-history divisions of the war theatre - 33 divisions spanning Ukraine's 27 constitutional oblasts and special-status cities, 7 administrative divisions in Belarus and 83 federal subjects in the Russian Federation - the tables pair complete pre-war census baselines with continuous 2021-2026 war-displacement trajectories across Ukraine alongside official 2021-2026 Belstat and 2021-2025 Rosstat municipal series.
 
 Across Ukraine, frontline towns in Donetsk, Luhansk, Kharkiv, Zaporizhzhia and Kherson Oblasts suffered near-total depopulation under artillery and aerial bombardment, while Kyiv, Dnipro, Lviv and western regional centres expanded or stabilised as reception hubs for millions of internally displaced citizens. In Belarus and the Russian Federation, urban populations reflected the contrast between demographic stability in Moscow, Saint Petersburg, hydrocarbon boomtowns and major defence-industrial hubs, evacuation losses in shelled border towns such as Shebekino and Sudzha and steady contraction across peripheral garrison and mono-industrial towns.
 
 # Methodology
 
-With Ukraine's planned 2023 census suspended under martial law and granular municipal series curtailed in Russian statistical releases after 2022, urban population estimates for 2021 to 2026 are reconstructed from municipal administrative registers, displacement surveys and satellite damage assessments [@libanova2024demographic; @iom2025returns; @belstat2024chislennost; @rosstat2024demografiya; @mediazona2025casualties]. Every one of the 123 regional divisions is represented by its administrative seat alongside principal frontline, garrison or industrial towns.
+With Ukraine's planned 2023 census suspended under martial law and granular municipal series curtailed in Russian statistical releases after 2022, complete 2021-2022 census baselines across 2.274 Ukrainian, 306 Belarusian and 5.606 Russian settlements are paired with continuous 2022-2026 war-displacement trajectories, Belstat municipal registers and published 2023-2025 Rosstat series [@libanova2024demographic; @iom2025returns; @belstat2024chislennost; @rosstat2024demografiya; @mediazona2025casualties]. Three razed frontline towns drop to zero inhabitants by 2026, leaving 8.183 inhabited settlements at the 2026 benchmark. Every one of the 123 regional divisions is covered completely.
 
 For Ukrainian settlements, pre-invasion 2021 baselines from the State Statistics Service of Ukraine are updated through 2022, 2024 and 2026 using Oblast Military Administration evacuation logs, IOM municipal displacement and returnee series, Copernicus Sentinel-1 radar and UNOSAT optical building-damage surveys and VIIRS night-time light series [@ukrstat2022chiselnist; @acled2025ukraine; @deepstate2025map; @scher2023sar; @unosat2023mariupol]. For Belarusian and Russian cities, municipal baselines from Belstat and the 2021 All-Russian Census are adjusted for wartime emigration, border evacuations in Belgorod and Kursk Oblasts, defence-industrial labour inflows and garrison casualty attrition.
 
@@ -94,7 +94,10 @@ fmt_int <- function (v) {
 }
 
 fmt_pct <- function (p21, p26) {
-  ch <- (as.numeric(p26) - as.numeric(p21)) / as.numeric(p21) * 100
+  n21 <- suppressWarnings(as.numeric(p21))
+  n26 <- suppressWarnings(as.numeric(p26))
+  if (is.na(n21) || is.na(n26) || n21 <= 0) return("-")
+  ch <- (n26 - n21) / n21 * 100
   s <- gsub(".", ",", sprintf("%+.1f%%", ch), fixed = TRUE)
   sub(",0%$", "%", s)
 }
@@ -127,29 +130,35 @@ build_country_gaz_df <- function (cn) {
 ```{r tab-gaz-summary, echo=FALSE}
 sum_rows <- lapply(c("Ukraine", "Belarus", "Russia"), function (cn) {
   sub_m <- map_df[map_df$country == cn, , drop = FALSE]
+  matched <- !is.na(sub_m$p2021) & sub_m$p2021 > 0 & !is.na(sub_m$p2026) & sub_m$p2026 > 0
+  m21 <- sum(sub_m$p2021[matched], na.rm = TRUE)
+  m26 <- sum(sub_m$p2026[matched], na.rm = TRUE)
   data.frame(
     Country = cn,
     Admin1Units = as.character(length(unique(sub_m$iso))),
     Settlements = as.character(nrow(sub_m)),
-    Urban2021 = fmt_int(sum(sub_m$p2021)),
-    Urban2026 = fmt_int(sum(sub_m$p2026)),
-    Change = fmt_pct(sum(sub_m$p2021), sum(sub_m$p2026)),
+    Urban2021 = fmt_int(sum(sub_m$p2021, na.rm = TRUE)),
+    Urban2026 = if (sum(matched) > 0) fmt_int(m26) else "-",
+    Change = if (m21 > 0) fmt_pct(m21, m26) else "-",
     stringsAsFactors = FALSE
   )
 })
+tot_matched <- !is.na(map_df$p2021) & map_df$p2021 > 0 & !is.na(map_df$p2026) & map_df$p2026 > 0
+tot_m21 <- sum(map_df$p2021[tot_matched], na.rm = TRUE)
+tot_m26 <- sum(map_df$p2026[tot_matched], na.rm = TRUE)
 df_sum <- rbind(do.call(rbind, sum_rows), data.frame(
   Country = "Total Domain",
   Admin1Units = "123",
   Settlements = as.character(nrow(map_df)),
-  Urban2021 = fmt_int(sum(map_df$p2021)),
-  Urban2026 = fmt_int(sum(map_df$p2026)),
-  Change = fmt_pct(sum(map_df$p2021), sum(map_df$p2026)),
+  Urban2021 = fmt_int(sum(map_df$p2021, na.rm = TRUE)),
+  Urban2026 = fmt_int(tot_m26),
+  Change = fmt_pct(tot_m21, tot_m26),
   stringsAsFactors = FALSE
 ))
 render_table_template(
   df_sum,
   list(
-    caption = "Regional distribution and combined population of the 245 catalogued urban settlements across Ukraine, Belarus and the Russian Federation.",
+    caption = "Regional distribution and combined population of the 7.371 catalogued census settlements across Ukraine, Belarus and the Russian Federation from 2021 to 2026 (7.369 inhabited in 2026).",
     col_names = c("Country", "Divisions", "Settlements", "2021", "2026", "Change"),
     label = "tab:gaz-summary"
   )

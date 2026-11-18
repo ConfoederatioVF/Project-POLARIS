@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.8)  11 NOV 2026 15:35
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.17)  18 NOV 2026 02:22
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -39,7 +39,7 @@ LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/10/29 v26.15 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count281
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
@@ -55,7 +55,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) o
 \bbl@dirlevel=\count282
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing font and identification data for 'english'
-(babel)             from babel-en.ini. Reported on input line 4478.
+(babel)             from babel-en.ini. Reported on input line 4485.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel-english/english.ldf
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
@@ -648,7 +648,7 @@ Package: placeins 2005/04/18  v 2.2
 Package: ulem 2019/11/18
 \ULdepth=\dimen312
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/geometry/geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/03 v6.1 Page Geometry
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
@@ -675,7 +675,7 @@ Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
@@ -781,7 +781,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count373
 \calc@Cskip=\skip67
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/ifmtarg/ifmtarg.sty
-Package: ifmtarg 2018/04/16 v1.2b check for an empty argument
+Package: ifmtarg 2026/10/09 v1.2c check for an empty argument
 )) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty
@@ -804,7 +804,7 @@ Package caption Info: changepage package is loaded.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 )
-Package caption Info: Option `figurename' requires the `newfloat' package on input line 264.
+Package caption Info: Option `figurename' requires the `newfloat' package on input line 272.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/newfloat/newfloat.sty
 Package: newfloat 2023/10/01 v1.2 Defining new floating environments (AR)
 Package newfloat Info: Unsupported document class, or \@chapter 
@@ -813,10 +813,10 @@ Package newfloat Info: \@chapter = macro:->\def \Hy@next {\Hy@MakeCurrentHrefAut
 Package newfloat Info: \Hy@org@chapter = macro:[#1]#2->\NR@gettitle {#1}\NR@chapter [{#1}]{#2}.
 Package newfloat Info: \algocf@original@chapter = undefined.
 )
-Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 269.
+Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 277.
 \c@crdimage=\count376
-Package newfloat Info: float type `crdimage'=8 on input line 269.
-Package newfloat Info: \crdimageautorefname is already defined on input line 269.
+Package newfloat Info: float type `crdimage'=8 on input line 277.
+Package newfloat Info: \crdimageautorefname is already defined on input line 277.
 \c@crddefinition=\count377
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
@@ -1027,9 +1027,424 @@ File: figures/russian_invasion_of_ukraine_regional_map.png Graphic file (type bm
 ]
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 182.
+(hyperref)                be the same. Added a new anchor on input line 183.
 
-[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19] [20] (./russian_invasion_of_ukraine_settlements.aux)
+
+Overfull \hbox (7.4789pt too wide) in paragraph at lines 367--367
+\TU/SourceSerif4(0)/m/n/10 Staromykhailivka|  
+ []
+
+
+Overfull \hbox (2.1689pt too wide) in paragraph at lines 508--508
+\TU/SourceSerif4(0)/m/n/10 Slov’Yanoserbsk|  
+ []
+
+
+Overfull \hbox (3.5789pt too wide) in paragraph at lines 583--583
+\TU/SourceSerif4(0)/m/n/10 Khrustalnenskyi|  
+ []
+
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18]
+Overfull \hbox (5.3389pt too wide) in paragraph at lines 622--622
+\TU/SourceSerif4(0)/m/n/10 Sakhnovshchyna|  
+ []
+
+
+Overfull \hbox (5.0889pt too wide) in paragraph at lines 769--769
+\TU/SourceSerif4(0)/m/n/10 Malokaterynivka|  
+ []
+
+[19] [20] [21] [22] [23] [24] [25] [26] [27] [28] [29] [30] [31] [32] [33] [34] [35]
+Overfull \hbox (7.6689pt too wide) in paragraph at lines 841--841
+\TU/SourceSerif4(0)/m/n/10 Novovorontsovka|  
+ []
+
+
+Overfull \hbox (3.5789pt too wide) in paragraph at lines 859--859
+\TU/SourceSerif4(0)/m/n/10 Naddnipryanske|  
+ []
+
+
+Overfull \hbox (2.4289pt too wide) in paragraph at lines 913--913
+\TU/SourceSerif4(0)/m/n/10 Pershopokrovka|  
+ []
+
+[36] [37] [38] [39] [40] [41] [42] [43] [44] [45] [46] [47] [48] [49] [50] [51]
+Overfull \hbox (3.7989pt too wide) in paragraph at lines 1111--1111
+\TU/SourceSerif4(0)/m/n/10 Monastyryshche|  
+ []
+
+[52] [53] [54] [55] [56] [57] [58] [59] [60] [61] [62] [63] [64] [65] [66] [67] [68] [69] [70] [71] [72]
+Overfull \hbox (10.4789pt too wide) in paragraph at lines 1441--1441
+\TU/SourceSerif4(0)/m/n/10 Prychornomorske|  
+ []
+
+
+Overfull \hbox (2.6789pt too wide) in paragraph at lines 1590--1590
+\TU/SourceSerif4(0)/m/n/10 Sakhnivshchyna|  
+ []
+
+
+Overfull \hbox (4.0289pt too wide) in paragraph at lines 1599--1599
+\TU/SourceSerif4(0)/m/n/10 Shevchenkivskyi|  
+ []
+
+[73] [74] [75] [76] [77] [78] [79] [80]
+Overfull \hbox (3.7989pt too wide) in paragraph at lines 1610--1610
+\TU/SourceSerif4(0)/m/n/10 Monastyryshche|  
+ []
+
+[81] [82] [83] [84] [85] [86] [87] [88] [89] [90] [91] [92] [93] [94] [95] [96] [97] [98] [99] [100] [101] [102] [103] [104] [105] [106] [107] [108] [109] [110] [111] [112]
+Overfull \hbox (0.8889pt too wide) in paragraph at lines 2440--2440
+\TU/SourceSerif4(0)/m/n/10 Novoselovskoye|  
+ []
+
+[113] [114] [115] [116] [117] [118] [119] [120] [121] [122] [123] [124] [125]
+Overfull \hbox (4.10175pt too wide) in paragraph at lines 2546--2546
+\TU/SourceSerif4(0)/m/n/10 Samakhvalavichy|  
+ []
+
+[126] [127] [128] [129] [130] [131] [132] [133] [134] [135] [136] [137] [138]
+Overfull \hbox (4.40443pt too wide) in paragraph at lines 2904--2904
+\TU/SourceSerif4(0)/m/n/10 Shcherbachevka|  
+ []
+
+
+Overfull \hbox (3.15443pt too wide) in paragraph at lines 3040--3040
+\TU/SourceSerif4(0)/m/n/10 Novoshakhtinsk|  
+ []
+
+
+Overfull \hbox (0.64444pt too wide) in paragraph at lines 3045--3045
+\TU/SourceSerif4(0)/m/n/10 Yermakovskaya|  
+ []
+
+
+Overfull \hbox (10.12444pt too wide) in paragraph at lines 3093--3093
+\TU/SourceSerif4(0)/m/n/10 Kundryuchenskiy|  
+ []
+
+
+Overfull \hbox (2.42444pt too wide) in paragraph at lines 3132--3132
+\TU/SourceSerif4(0)/m/n/10 Novobessergen- 
+ []
+
+
+Overfull \hbox (2.95444pt too wide) in paragraph at lines 3136--3136
+\TU/SourceSerif4(0)/m/n/10 Krasyukovskaya|  
+ []
+
+
+Overfull \hbox (13.90443pt too wide) in paragraph at lines 3150--3150
+\TU/SourceSerif4(0)/m/n/10 Starocherkasskaya|  
+ []
+
+
+Overfull \hbox (6.48444pt too wide) in paragraph at lines 3165--3165
+\TU/SourceSerif4(0)/m/n/10 Kuteynikovskaya|  
+ []
+
+[139] [140] [141] [142] [143] [144] [145] [146]
+Overfull \hbox (10.29443pt too wide) in paragraph at lines 3416--3416
+\TU/SourceSerif4(0)/m/n/10 Novopokrovskaya|  
+ []
+
+
+Overfull \hbox (34.50444pt too wide) in paragraph at lines 3420--3420
+\TU/SourceSerif4(0)/m/n/10 Staroshcherbinovskaya|  
+ []
+
+
+Overfull \hbox (1.03444pt too wide) in paragraph at lines 3425--3425
+\TU/SourceSerif4(0)/m/n/10 Varenikovskaya|  
+ []
+
+
+Overfull \hbox (12.88443pt too wide) in paragraph at lines 3431--3431
+\TU/SourceSerif4(0)/m/n/10 derevyankovskaya|  
+ []
+
+[147] [148] [149] [150] [151] [152] [153] [154]
+Overfull \hbox (8.81444pt too wide) in paragraph at lines 3437--3437
+\TU/SourceSerif4(0)/m/n/10 Natukhayevskaya|  
+ []
+
+
+Overfull \hbox (21.43443pt too wide) in paragraph at lines 3451--3451
+\TU/SourceSerif4(0)/m/n/10 Novovelichkovskaya|  
+ []
+
+
+Overfull \hbox (2.88443pt too wide) in paragraph at lines 3470--3470
+\TU/SourceSerif4(0)/m/n/10 Mikhaylovskaya|  
+ []
+
+
+Overfull \hbox (3.70444pt too wide) in paragraph at lines 3477--3477
+\TU/SourceSerif4(0)/m/n/10 Pereyaslovskaya|  
+ []
+
+
+Overfull \hbox (35.94444pt too wide) in paragraph at lines 3486--3486
+\TU/SourceSerif4(0)/m/n/10 Novoderevyankovskaya|  
+ []
+
+
+Overfull \hbox (1.40443pt too wide) in paragraph at lines 3488--3488
+\TU/SourceSerif4(0)/m/n/10 Divnomorskoye|  
+ []
+
+
+Overfull \hbox (8.62444pt too wide) in paragraph at lines 3496--3496
+\TU/SourceSerif4(0)/m/n/10 Petropavlovskaya|  
+ []
+
+
+Overfull \hbox (12.16443pt too wide) in paragraph at lines 3497--3497
+\TU/SourceSerif4(0)/m/n/10 Novorozhdestven- 
+ []
+
+
+Overfull \hbox (18.90443pt too wide) in paragraph at lines 3500--3500
+\TU/SourceSerif4(0)/m/n/10 Novoleushkovskaya|  
+ []
+
+
+Overfull \hbox (34.63443pt too wide) in paragraph at lines 3519--3519
+\TU/SourceSerif4(0)/m/n/10 Novoshcherbinovskaya|  
+ []
+
+
+Overfull \hbox (18.77443pt too wide) in paragraph at lines 3521--3521
+\TU/SourceSerif4(0)/m/n/10 Staroleushkovskaya|  
+ []
+
+
+Overfull \hbox (10.40443pt too wide) in paragraph at lines 3597--3597
+\TU/SourceSerif4(0)/m/n/10 Kochubeyevskoye|  
+ []
+
+
+Overfull \hbox (11.91443pt too wide) in paragraph at lines 3632--3632
+\TU/SourceSerif4(0)/m/n/10 Aleksandrovskoye|  
+ []
+
+[155] [156] [157] [158] [159] [160] [161] [162]
+Overfull \hbox (8.53444pt too wide) in paragraph at lines 3653--3653
+\TU/SourceSerif4(0)/m/n/10 Verkhnerusskoye|  
+ []
+
+
+Overfull \hbox (3.87444pt too wide) in paragraph at lines 3666--3666
+\TU/SourceSerif4(0)/m/n/10 Velichayevskoye|  
+ []
+
+
+Overfull \hbox (9.06444pt too wide) in paragraph at lines 3673--3673
+\TU/SourceSerif4(0)/m/n/10 Balakhonovskoye|  
+ []
+
+
+Overfull \hbox (0.51443pt too wide) in paragraph at lines 3693--3693
+\TU/SourceSerif4(0)/m/n/10 Dmitriyevskoye|  
+ []
+
+
+Overfull \hbox (1.83444pt too wide) in paragraph at lines 3719--3719
+\TU/SourceSerif4(0)/m/n/10 Dondukovskaya|  
+ []
+
+
+Overfull \hbox (3.05444pt too wide) in paragraph at lines 3811--3811
+\TU/SourceSerif4(0)/m/n/10 Mikhaylovskoye|  
+ []
+
+[163] [164] [165] [166] [167] [168] [169] [170]
+Overfull \hbox (8.56444pt too wide) in paragraph at lines 3868--3868
+\TU/SourceSerif4(0)/m/n/10 Novoivanovskoye|  
+ []
+
+[171] [172] [173] [174] [175] [176] [177] [178]
+Overfull \hbox (3.42444pt too wide) in paragraph at lines 4173--4173
+\TU/SourceSerif4(0)/m/n/10 Gornopravdinsk|  
+ []
+
+[179] [180] [181] [182] [183] [184] [185] [186] [187] [188] [189] [190] [191] [192] [193] [194] [195] [196]
+Overfull \hbox (2.87444pt too wide) in paragraph at lines 4471--4471
+\TU/SourceSerif4(0)/m/n/10 Shakhtaminskiy|  
+ []
+
+
+Overfull \hbox (11.91443pt too wide) in paragraph at lines 4524--4524
+\TU/SourceSerif4(0)/m/n/10 Aleksandrovskoye|  
+ []
+
+[197] [198] [199] [200] [201] [202] [203] [204]
+Overfull \hbox (19.58444pt too wide) in paragraph at lines 4786--4786
+\TU/SourceSerif4(0)/m/n/10 Ordzhonikidzevskiy|  
+ []
+
+
+Overfull \hbox (5.50444pt too wide) in paragraph at lines 4809--4809
+\TU/SourceSerif4(0)/m/n/10 Verkhnevilyuysk|  
+ []
+
+[205] [206] [207] [208] [209] [210] [211] [212]
+Overfull \hbox (4.74443pt too wide) in paragraph at lines 4891--4891
+\TU/SourceSerif4(0)/m/n/10 Neforoshchanka|  
+ []
+
+
+Overfull \hbox (1.35443pt too wide) in paragraph at lines 4922--4922
+\TU/SourceSerif4(0)/m/n/10 Kushnarenkovo|  
+ []
+
+
+Overfull \hbox (0.53444pt too wide) in paragraph at lines 4952--4952
+\TU/SourceSerif4(0)/m/n/10 Subkhankulovo|  
+ []
+
+
+Overfull \hbox (0.70444pt too wide) in paragraph at lines 4997--4997
+\TU/SourceSerif4(0)/m/n/10 Kananikol’skoje|  
+ []
+
+[213] [214] [215] [216] [217] [218] [219] [220] [221] [222] [223]
+Overfull \hbox (5.54443pt too wide) in paragraph at lines 5096--5096
+\TU/SourceSerif4(0)/m/n/10 Komsomol’skoye|  
+ []
+
+
+Overfull \hbox (9.14444pt too wide) in paragraph at lines 5107--5107
+\TU/SourceSerif4(0)/m/n/10 Koz’modem’jansk|  
+ []
+
+[224] [225] [226] [227] [228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244] [245] [246]
+Overfull \hbox (8.62444pt too wide) in paragraph at lines 5449--5449
+\TU/SourceSerif4(0)/m/n/10 Petropavlovskaya|  
+ []
+
+
+Overfull \hbox (3.05444pt too wide) in paragraph at lines 5513--5513
+\TU/SourceSerif4(0)/m/n/10 Mikhaylovskoye|  
+ []
+
+
+Overfull \hbox (8.46443pt too wide) in paragraph at lines 5520--5520
+\TU/SourceSerif4(0)/m/n/10 Kambileyevskoye|  
+ []
+
+
+Overfull \hbox (19.58444pt too wide) in paragraph at lines 5604--5604
+\TU/SourceSerif4(0)/m/n/10 Ordzhonikidzevskiy|  
+ []
+
+[247] [248] [249] [250] [251] [252] [253] [254] [255] [256] [257] [258]
+Overfull \hbox (7.42444pt too wide) in paragraph at lines 5646--5646
+\TU/SourceSerif4(0)/m/n/10 Rabocheostrovsk|  
+ []
+
+[259] [260] [261] [262] [263] [264] [265] [266] [267] [268] [269] [270] [271] [272]
+Overfull \hbox (2.48444pt too wide) in paragraph at lines 5861--5861
+\TU/SourceSerif4(0)/m/n/10 Mendeleyevskiy|  
+ []
+
+
+Overfull \hbox (4.42444pt too wide) in paragraph at lines 5924--5924
+\TU/SourceSerif4(0)/m/n/10 Sortirovochnaya|  
+ []
+
+
+Overfull \hbox (7.00444pt too wide) in paragraph at lines 5929--5929
+\TU/SourceSerif4(0)/m/n/10 Kaznacheyevskiy|  
+ []
+
+[273] [274] [275] [276] [277] [278] [279] [280] [281] [282] [283] [284] [285] [286] [287] [288]
+Overfull \hbox (1.33444pt too wide) in paragraph at lines 6307--6307
+\TU/SourceSerif4(0)/m/n/10 Dukhovshchina|  
+ []
+
+
+Overfull \hbox (3.86444pt too wide) in paragraph at lines 6432--6432
+\TU/SourceSerif4(0)/m/n/10 Maloarhangel’sk|  
+ []
+
+[289] [290] [291] [292] [293] [294] [295] [296]
+Overfull \hbox (0.51443pt too wide) in paragraph at lines 6523--6523
+\TU/SourceSerif4(0)/m/n/10 Dmitriyevskoye|  
+ []
+
+[297] [298] [299] [300] [301] [302] [303] [304]
+Overfull \hbox (4.01443pt too wide) in paragraph at lines 6794--6794
+\TU/SourceSerif4(0)/m/n/10 Krasnoarmeysk- 
+ []
+
+[305] [306] [307] [308] [309] [310] [311] [312] [313] [314]
+Overfull \hbox (7.37444pt too wide) in paragraph at lines 6949--6949
+\TU/SourceSerif4(0)/m/n/10 Chernyshkovskiy|  
+ []
+
+[315] [316] [317] [318] [319] [320] [321] [322] [323]
+Overfull \hbox (19.56444pt too wide) in paragraph at lines 7094--7094
+\TU/SourceSerif4(0)/m/n/10 Novocheremshansk|  
+ []
+
+
+Overfull \hbox (0.81444pt too wide) in paragraph at lines 7150--7150
+\TU/SourceSerif4(0)/m/n/10 Chemodanovka|  
+ []
+
+
+Overfull \hbox (22.34444pt too wide) in paragraph at lines 7208--7208
+\TU/SourceSerif4(0)/m/n/10 Starokucherganovka|  
+ []
+
+[324] [325] [326] [327] [328] [329] [330] [331] [332] [333] [334] [335] [336] [337] [338] [339]
+Overfull \hbox (18.57443pt too wide) in paragraph at lines 7447--7447
+\TU/SourceSerif4(0)/m/n/10 Novosineglazovskiy|  
+ []
+
+
+Overfull \hbox (7.39444pt too wide) in paragraph at lines 7459--7459
+\TU/SourceSerif4(0)/m/n/10 Starokamyshinsk|  
+ []
+
+
+Overfull \hbox (23.11444pt too wide) in paragraph at lines 7590--7590
+\TU/SourceSerif4(0)/m/n/10 Verkhnechusovskiye 
+ []
+
+
+Overfull \hbox (2.45444pt too wide) in paragraph at lines 7596--7596
+\TU/SourceSerif4(0)/m/n/10 Aleksandrovskij|  
+ []
+
+[340] [341] [342] [343] [344] [345] [346] [347]
+Overfull \hbox (1.29443pt too wide) in paragraph at lines 7658--7658
+\TU/SourceSerif4(0)/m/n/10 Novosergiyevka|  
+ []
+
+[348] [349] [350] [351] [352] [353] [354] [355]
+Overfull \hbox (6.14444pt too wide) in paragraph at lines 7926--7926
+\TU/SourceSerif4(0)/m/n/10 Timiryazevskoye|  
+ []
+
+
+Overfull \hbox (8.65443pt too wide) in paragraph at lines 7963--7963
+\TU/SourceSerif4(0)/m/n/10 Blagoveshchenka|  
+ []
+
+
+Overfull \hbox (3.05444pt too wide) in paragraph at lines 7971--7971
+\TU/SourceSerif4(0)/m/n/10 Mikhaylovskoye|  
+ []
+
+[356] [357] [358] [359] [360] [361] [362] [363]
+Overfull \hbox (0.81444pt too wide) in paragraph at lines 8142--8142
+\TU/SourceSerif4(0)/m/n/10 Yermakovskoye|  
+ []
+
+[364] [365] [366] [367] [368] [369] [370] [371] [372] [373] [374] [375] [376] [377] [378] [379] [380] [381] [382] [383] [384] [385] [386] [387] [388] [389] [390] [391] [392] [393] [394] (./russian_invasion_of_ukraine_settlements.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
@@ -1042,12 +1457,12 @@ Package rerunfilecheck Info: File `russian_invasion_of_ukraine_settlements.out' 
 (rerunfilecheck)             Checksum: E05381A2678E42915B66AD7887BC5A5D;999.
  ) 
 Here is how much of TeX's memory you used:
- 28411 strings out of 469594
- 584981 string characters out of 5460474
- 1225535 words of memory out of 5000000
- 57046 multiletter control sequences out of 15000+600000
+ 28480 strings out of 469594
+ 585960 string characters out of 5460473
+ 1431729 words of memory out of 5000000
+ 57115 multiletter control sequences out of 15000+600000
  634841 words of font info for 120 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  117i,10n,121p,1019b,673s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on russian_invasion_of_ukraine_settlements.pdf (20 pages).
+Output written on russian_invasion_of_ukraine_settlements.pdf (394 pages).

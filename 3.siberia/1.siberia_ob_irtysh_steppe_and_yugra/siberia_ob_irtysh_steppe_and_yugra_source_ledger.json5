@@ -1,0 +1,3424 @@
+{
+  "project": "POLARIS",
+  "chapter": "siberia_ob_irtysh_steppe_and_yugra",
+  "domain": [
+    -10000,
+    1900
+  ],
+  "total_included": 276,
+  "total_excluded": 142,
+  "candidates": [
+    {
+      "settlement_key": "Abatskoye-Russia",
+      "name": "Abatskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1680..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Abramovo-4-Russia",
+      "name": "Abramovo-4",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1400..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Achairskiy forpost - odno iz pervykh osnovannykh russkimi poseleniy v rayone (Achair)-Russia",
+      "name": "Achairskiy forpost - odno iz pervykh osnovannykh russkimi poseleniy v rayone (Achair)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1720..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alakul, mog. Bronze Age Settlement-Russia",
+      "name": "Alakul, mog. Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1905..-1322) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alandskoye-Russia",
+      "name": "Alandskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aleysk-Russia",
+      "name": "Aleysk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Amnya I-Russia",
+      "name": "Amnya I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-6000..-5000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Amnya II-Russia",
+      "name": "Amnya II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-6000..-5000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Amnya settlement-Russia",
+      "name": "Amnya settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Anui Fortress-Russia",
+      "name": "Anui Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1748..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Arkaim-Russia",
+      "name": "Arkaim",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aromashevo-Russia",
+      "name": "Aromashevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1720..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Balashovskoe poselenie-Russia",
+      "name": "Balashovskoe poselenie",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barkhatovo-Russia",
+      "name": "Barkhatovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-500..-300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barnaul-Russia",
+      "name": "Barnaul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1739..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barsova Gora 2-Russia",
+      "name": "Barsova Gora",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barsova Gora Iron Age Site 2-Russia",
+      "name": "Barsova Gora Iron Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (100..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barsova Gora Iron Age Site-Russia",
+      "name": "Barsova Gora Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-800..-300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barsova Gora-Russia",
+      "name": "Barsova Gora",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Basandayka-Russia",
+      "name": "Basandayka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (900..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Batakovo-Russia",
+      "name": "Batakovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-300..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Baturino-Russia",
+      "name": "Baturino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1100..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belogorye-Russia",
+      "name": "Belogorye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belokurikha-Russia",
+      "name": "Belokurikha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1803..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Beloyarskaya krepost-Russia",
+      "name": "Beloyarskaya krepost",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Berdsk-Russia",
+      "name": "Berdsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1716..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Beregovaya 2 Palaeolithic Camp 2-Russia",
+      "name": "Beregovaya 2 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-9560..-9060) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Beregovaya 2 Palaeolithic Camp-Russia",
+      "name": "Beregovaya 2 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-9892..-8974) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Berezov-Russia",
+      "name": "Berezov",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1593..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Berezovaya Luka-Russia",
+      "name": "Berezovaya Luka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2100..-1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bersuat hillfort-Russia",
+      "name": "Bersuat hillfort",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bersuat-Russia",
+      "name": "Bersuat",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Biysk Fortress-Russia",
+      "name": "Biysk Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1718..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Biysk-Russia",
+      "name": "Biysk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1709..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bogdanovka-Russia",
+      "name": "Bogdanovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-300..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bol'shekaraganskii Bronze Age Settlement-Russia",
+      "name": "Bol'shekaraganskii Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2124..-1624) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bolotnoye-Russia",
+      "name": "Bolotnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1805..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bolsherechye-Russia",
+      "name": "Bolsherechye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1627..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bolshoy Log-Russia",
+      "name": "Bolshoy Log",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-100..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bolshoy Mys-Russia",
+      "name": "Bolshoy Mys",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-4500..-3500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borovoe-Russia",
+      "name": "Borovoe",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-4500..-3500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borovushka 2 Iron Age Settlement-Russia",
+      "name": "Borovushka 2 Iron Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1095..-595) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Burla-3-Russia",
+      "name": "Burla-3",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1400..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bystryanka-Russia",
+      "name": "Bystryanka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-5000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chebarkulskaya krepost-Russia",
+      "name": "Chebarkulskaya krepost",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Cherlak-Russia",
+      "name": "Cherlak",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1720..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chernolutskaya sloboda - odno iz pervykh poseleniy kraya (Chernoluche)-Russia",
+      "name": "Chernolutskaya sloboda - odno iz pervykh poseleniy kraya (Chernoluche)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1718..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chicha-1-Russia",
+      "name": "Chicha-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1200..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chichaburg-Russia",
+      "name": "Chichaburg",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chimgi-Tura-Russia",
+      "name": "Chimgi-Tura",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chistolebyazhskiy, mog. Iron Age Settlement-Russia",
+      "name": "Chistolebyazhskiy, mog. Iron Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2626..-773) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chulym-Russia",
+      "name": "Chulym",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1762..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chuvashsky Mys-Russia",
+      "name": "Chuvashsky Mys",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1582) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dalmatovo-Russia",
+      "name": "Dalmatovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1644..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Demyanskoye-Russia",
+      "name": "Demyanskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Drevniy Chudskiy rudnik (Chaykina (Kazakova))-Russia",
+      "name": "Drevniy Chudskiy rudnik (Chaykina (Kazakova))",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dukhovoe gorodishche-Russia",
+      "name": "Dukhovoe gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Elovyj Mys rock paintings-Russia",
+      "name": "Elovyj Mys rock paintings",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Emder-Russia",
+      "name": "Emder",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1630) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Eushta-Russia",
+      "name": "Eushta",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1300..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Evgashchino-Russia",
+      "name": "Evgashchino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Firsovo-14-Russia",
+      "name": "Firsovo-14",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1700..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "GM Firsovo-XI Palaeolithic Camp-Russia",
+      "name": "GM Firsovo-XI Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-8355..-5470) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gavrilovsk-Russia",
+      "name": "Gavrilovsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1795..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche \"Evgashchino-II\" (Evgashchinskiy KhPP (p. Khlebopriyomnyy Punkt))-Russia",
+      "name": "Gorodishche \"Evgashchino-II\" (Evgashchinskiy KhPP (p. Khlebopriyomnyy Punkt))",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche (Ognevskoe) 2-Russia",
+      "name": "Gorodishche (Ognevskoe)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche (Ognevskoe)-Russia",
+      "name": "Gorodishche (Ognevskoe)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche (Slobodchikova)-Russia",
+      "name": "Gorodishche (Slobodchikova)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche (urochishche Solyanoy Brod)-Russia",
+      "name": "Gorodishche (urochishche Solyanoy Brod)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche Belyy Yar 4 Archaeological Site-Russia",
+      "name": "Gorodishche Belyy Yar 4 Archaeological Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2619..1150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche Obskoy Gorodok-Russia",
+      "name": "Gorodishche Obskoy Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche Shelomok-Russia",
+      "name": "Gorodishche Shelomok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gostkovskaya pisanitsa (Gostkovo)-Russia",
+      "name": "Gostkovskaya pisanitsa (Gostkovo)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gurievsk-Russia",
+      "name": "Gurievsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1816..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Hillfort Kuysak-I-Russia",
+      "name": "Hillfort Kuysak-I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Imbegen-Russia",
+      "name": "Imbegen",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-5500..-5000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Inberen-IV-Russia",
+      "name": "Inberen-IV",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-600..-400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ingala Valley-Russia",
+      "name": "Ingala Valley",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Intercession Fortress-Russia",
+      "name": "Intercession Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1752..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Irbit-Russia",
+      "name": "Irbit",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1631..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Irmen-1-Russia",
+      "name": "Irmen-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1200..-800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ishim-Russia",
+      "name": "Ishim",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1687..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Isker-Potchevash-Russia",
+      "name": "Isker-Potchevash",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1100..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Isker-Russia",
+      "name": "Isker",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Iskitim-Russia",
+      "name": "Iskitim",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1717..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Itkul-Russia",
+      "name": "Itkul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-4000..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kainsk-Russia",
+      "name": "Kainsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1722..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kalachinsk-Russia",
+      "name": "Kalachinsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1795..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kalistratikha-3 Bronze Age Settlement-Russia",
+      "name": "Kalistratikha-3 Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2328..-1692) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamen-na-Obi-Russia",
+      "name": "Kamen-na-Obi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1751..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamenka Bronze Age Settlement-Russia",
+      "name": "Kamenka Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2078..-1006) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennyi Ambar-Russia",
+      "name": "Kamennyi Ambar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennyy Ambar Bronze Age Settlement-Russia",
+      "name": "Kamennyy Ambar Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-4902..-1641) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kaminnaia Palaeolithic Camp-Russia",
+      "name": "Kaminnaia Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-10000..-9847) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamyshlov-Russia",
+      "name": "Kamyshlov",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1668..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karachin-Gorodok-Russia",
+      "name": "Karachin-Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1400..1582) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kargat-4-Russia",
+      "name": "Kargat-4",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-400..-100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kashinskoe gorodishche-Russia",
+      "name": "Kashinskoe gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kashtakskoe gorodishche i rudnik-Russia",
+      "name": "Kashtakskoe gorodishche i rudnik",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kataisk-Russia",
+      "name": "Kataisk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1655..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Katun Fortress-Russia",
+      "name": "Katun Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1748..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kayukovo 1-Russia",
+      "name": "Kayukovo 1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-6000..-5500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kayukovo 2-Russia",
+      "name": "Kayukovo 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-6000..-5500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kazym-Russia",
+      "name": "Kazym",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ketsk-Russia",
+      "name": "Ketsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kinzhal-Russia",
+      "name": "Kinzhal",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (900..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kizilskoye-Russia",
+      "name": "Kizilskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Koda-Russia",
+      "name": "Koda",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (900..1630) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kodmudvany Palaeolithic Camp-Russia",
+      "name": "Kodmudvany Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-10000..-9750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kolarovskoe gorodishche-Russia",
+      "name": "Kolarovskoe gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kolovoye-Russia",
+      "name": "Kolovoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-400..100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kolyvan-Russia",
+      "name": "Kolyvan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1713..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Komarovo Palaeolithic Camp-Russia",
+      "name": "Komarovo Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-8810..-8310) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kondinskoye-Russia",
+      "name": "Kondinskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Konoplyanka Bronze Age Settlement-Russia",
+      "name": "Konoplyanka Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2183..-1573) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Konoplyanka-Russia",
+      "name": "Konoplyanka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Koshandel-Russia",
+      "name": "Koshandel",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krasnoyarskaya Kurya Iron Age Settlement-Russia",
+      "name": "Krasnoyarskaya Kurya Iron Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-268..232) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krivoshchekovo-Russia",
+      "name": "Krivoshchekovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kulevchi VI, mog. Bronze Age Settlement-Russia",
+      "name": "Kulevchi VI, mog. Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2127..-1519) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kullarov-Gorodok-Russia",
+      "name": "Kullarov-Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1300..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kunovat-Russia",
+      "name": "Kunovat",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurlekskoe gorodishche-I-Russia",
+      "name": "Kurlekskoe gorodishche-I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurlekskoe gorodishche-II-Russia",
+      "name": "Kurlekskoe gorodishche-II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kushaylinskiy forpost pervoe poselenie rayona (Kushayly)-Russia",
+      "name": "Kushaylinskiy forpost pervoe poselenie rayona (Kushayly)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuysak-Russia",
+      "name": "Kuysak",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuznetsk Fortress-Russia",
+      "name": "Kuznetsk Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuznetsk-Russia",
+      "name": "Kuznetsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1618..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kytmanovo Bronze Age Settlement-Russia",
+      "name": "Kytmanovo Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1691..-1370) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kyzyl-Tura-Russia",
+      "name": "Kyzyl-Tura",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1100..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Likhachevskoye-Russia",
+      "name": "Likhachevskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-400..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lokot-Russia",
+      "name": "Lokot",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1783..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lozva-Russia",
+      "name": "Lozva",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1597) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lyapin-Russia",
+      "name": "Lyapin",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Malo-Panyushevo-Russia",
+      "name": "Malo-Panyushevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1600..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mangazeya-Russia",
+      "name": "Mangazeya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1601..1670) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Maray-1-Russia",
+      "name": "Maray-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-400..100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mariinsk-Russia",
+      "name": "Mariinsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1720..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Medvedkinskoe poselenie-I-Russia",
+      "name": "Medvedkinskoe poselenie-I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Medvedkinskoe poselenie-Russia",
+      "name": "Medvedkinskoe poselenie",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mergen 3-Russia",
+      "name": "Mergen 3",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-5500..-4500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mergen 6-Russia",
+      "name": "Mergen 6",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-6000..-4500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mesto stoyanki otryada Ermaka (Bolshaya Tebendya)-Russia",
+      "name": "Mesto stoyanki otryada Ermaka (Bolshaya Tebendya)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1584..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mesto stoyanki otryada Ermaka (Tashetkany)-Russia",
+      "name": "Mesto stoyanki otryada Ermaka (Tashetkany)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Milovanovo-3-Russia",
+      "name": "Milovanovo-3",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1200..-800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Muligort-Russia",
+      "name": "Muligort",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1100..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Muromtsevo-Russia",
+      "name": "Muromtsevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1707..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Muzhi-Russia",
+      "name": "Muzhi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nadym Gorodok-Russia",
+      "name": "Nadym Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1730) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nadym fortified settlement-Russia",
+      "name": "Nadym fortified settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Narym-Russia",
+      "name": "Narym",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nazyvayevsk-Russia",
+      "name": "Nazyvayevsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1789..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nicholas Fortress-Russia",
+      "name": "Nicholas Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1752..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novinka-Russia",
+      "name": "Novinka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1900..-1750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nyakhsimvol-Russia",
+      "name": "Nyakhsimvol",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1100..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Obdorsk-Russia",
+      "name": "Obdorsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1595..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Odintsovka-Russia",
+      "name": "Odintsovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (850..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Om-1-Russia",
+      "name": "Om-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1300..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Omsk-Russia",
+      "name": "Omsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1716..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Parabel-Russia",
+      "name": "Parabel",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pavlinovo-Russia",
+      "name": "Pavlinovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-400..100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pavlovsk-Russia",
+      "name": "Pavlovsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1764..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pelym-Russia",
+      "name": "Pelym",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Peregrebnoye-Russia",
+      "name": "Peregrebnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pesyanka 7 Neolithic Settlement-Russia",
+      "name": "Pesyanka 7 Neolithic Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-4224..-3724) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petropavlovka Mesolithic Settlement-Russia",
+      "name": "Petropavlovka Mesolithic Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-5231..-4731) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pisanitsa Starichnaya (Neyvinskiy)-Russia",
+      "name": "Pisanitsa Starichnaya (Neyvinskiy)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pisanitsa na Dvuglazom kamne (Zyryanovskiy)-Russia",
+      "name": "Pisanitsa na Dvuglazom kamne (Zyryanovskiy)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pisanitsa na Koptelovskom kamne (Zyryanovskiy)-Russia",
+      "name": "Pisanitsa na Koptelovskom kamne (Zyryanovskiy)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pisanitsa na Kosom kamne (Zyryanovskiy)-Russia",
+      "name": "Pisanitsa na Kosom kamne (Zyryanovskiy)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pisany Stone-Russia",
+      "name": "Pisany Stone",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie \"Byzovka-I\" (Byzovka)-Russia",
+      "name": "Poselenie \"Byzovka-I\" (Byzovka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Ayatskoe-I (sovkhoz Ayatskiy)-Russia",
+      "name": "Poselenie Ayatskoe-I (sovkhoz Ayatskiy)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Keyzes-II (Keyzes)-Russia",
+      "name": "Poselenie Keyzes-II (Keyzes)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Keyzes-III (Keyzes)-Russia",
+      "name": "Poselenie Keyzes-III (Keyzes)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Kolyvanskoe-1 Bronze Age Settlement-Russia",
+      "name": "Poselenie Kolyvanskoe-1 Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2119..-1491) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Maksimkin yar-X-Russia",
+      "name": "Poselenie Maksimkin yar-X",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie u tserkvi v s. Nagornyy Ishtan-Russia",
+      "name": "Poselenie u tserkvi v s. Nagornyy Ishtan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Potchevash-Russia",
+      "name": "Potchevash",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (600..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Preobrazhenka-3-Russia",
+      "name": "Preobrazhenka-3",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1800..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pulnovat-Vash-Russia",
+      "name": "Pulnovat-Vash",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (900..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rafailovskoye-Russia",
+      "name": "Rafailovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-500..-200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Relka-Russia",
+      "name": "Relka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (600..1100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rodniki-Russia",
+      "name": "Rodniki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rostovka-Russia",
+      "name": "Rostovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Russian geoglyph-Russia",
+      "name": "Russian geoglyph",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Salair-Russia",
+      "name": "Salair",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1782..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Samarovo-Russia",
+      "name": "Samarovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Samus IV-Russia",
+      "name": "Samus IV",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sarom-Pugor Iron Age Site-Russia",
+      "name": "Sarom-Pugor Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-300..100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sarom-Pugor-Russia",
+      "name": "Sarom-Pugor",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (300..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sarym-Sakly-Russia",
+      "name": "Sarym-Sakly",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Savin-1-Russia",
+      "name": "Savin-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Saygatino Iron Age Site-Russia",
+      "name": "Saygatino Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-200..200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Saygatino-Russia",
+      "name": "Saygatino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Severka rock paintings-Russia",
+      "name": "Severka rock paintings",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Seversk Palaeolithic Camp-Russia",
+      "name": "Seversk Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-10000..-9750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shadrinsk-Russia",
+      "name": "Shadrinsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1662..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shaim-Russia",
+      "name": "Shaim",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1100..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shaytanskoye-Russia",
+      "name": "Shaytanskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1550) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sherkaly-Russia",
+      "name": "Sherkaly",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shigir Palaeolithic Camp-Russia",
+      "name": "Shigir Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-10000..-6788) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shigir-Russia",
+      "name": "Shigir",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-9500..-8000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sintashta 2-Russia",
+      "name": "Sintashta",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sintashta-Russia",
+      "name": "Sintashta",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Solontsy-5 Neolithic Settlement-Russia",
+      "name": "Solontsy-5 Neolithic Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-4400..-3900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sopka-2-Russia",
+      "name": "Sopka-2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2500..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Srostki-1-Russia",
+      "name": "Srostki-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (850..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staraya Mangazeya-Russia",
+      "name": "Staraya Mangazeya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1500..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staro-Lybaevo-Russia",
+      "name": "Staro-Lybaevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stepnoe Bronze Age Settlement-Russia",
+      "name": "Stepnoe Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2241..-1546) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stepnoye-Russia",
+      "name": "Stepnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka (selishche) Kyrmanskaya-I-Russia",
+      "name": "Stoyanka (selishche) Kyrmanskaya-I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Angalskiy Mys (Salekhard)-Russia",
+      "name": "Stoyanka Angalskiy Mys (Salekhard)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Evstyunikha-I (Evstyunikha)-Russia",
+      "name": "Stoyanka Evstyunikha-I (Evstyunikha)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Omsk - Bolshaya Ostrovka I (Omsk)-Russia",
+      "name": "Stoyanka Omsk - Bolshaya Ostrovka I (Omsk)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Omsk Zayachiy Ostrov (Omsk)-Russia",
+      "name": "Stoyanka Omsk Zayachiy Ostrov (Omsk)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Tavatuy-VI (Kalinovo)-Russia",
+      "name": "Stoyanka Tavatuy-VI (Kalinovo)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka v Lobvinskoy (Shaytanskoy) peshchere (Shaytanka)-Russia",
+      "name": "Stoyanka v Lobvinskoy (Shaytanskoy) peshchere (Shaytanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka v grote Ust-Vogronskom (Denezhkino)-Russia",
+      "name": "Stoyanka v grote Ust-Vogronskom (Denezhkino)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Subbotino, mog. Bronze Age Settlement-Russia",
+      "name": "Subbotino, mog. Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2378..-1584) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sugmut-Vash-Russia",
+      "name": "Sugmut-Vash",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Surgut-Russia",
+      "name": "Surgut",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1594..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suzgun Bronze Age Site-Russia",
+      "name": "Suzgun Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1400..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suzgun Medieval Gorodishche-Russia",
+      "name": "Suzgun Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (900..1350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suzgun-Russia",
+      "name": "Suzgun",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1500..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suzun-Russia",
+      "name": "Suzun",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1764..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sympanya Palaeolithic Camp-Russia",
+      "name": "Sympanya Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-10000..-9750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tabary-Russia",
+      "name": "Tabary",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1200..1750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Takmyk-Russia",
+      "name": "Takmyk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1668..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Takmykskaya sloboda - odno iz pervykh osnovannykh russkimi poseleniy Priobya (Takmyk)-Russia",
+      "name": "Takmykskaya sloboda - odno iz pervykh osnovannykh russkimi poseleniy Priobya (Takmyk)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1682..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Talitsa-Russia",
+      "name": "Talitsa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1732..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tara-Russia",
+      "name": "Tara",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1594..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tartas-1-Russia",
+      "name": "Tartas-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2500..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tegi-Russia",
+      "name": "Tegi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1100..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Teleutsky Vzvoz-1-Russia",
+      "name": "Teleutsky Vzvoz-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Timiryazevo-1-Russia",
+      "name": "Timiryazevo-1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (700..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Timiryazevskiy arkheologicheskiy kompleks-Russia",
+      "name": "Timiryazevskiy arkheologicheskiy kompleks",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tobolsk-Russia",
+      "name": "Tobolsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1587..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Toguchin-Russia",
+      "name": "Toguchin",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Toiyanov Gorodok-Russia",
+      "name": "Toiyanov Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1400..1650) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tomsk-Russia",
+      "name": "Tomsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1604..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ton-Tura-Russia",
+      "name": "Ton-Tura",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1300..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Towers of Kazym Ostrog-Russia",
+      "name": "Towers of Kazym Ostrog",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsarev k. Bronze Age Settlement-Russia",
+      "name": "Tsarev k. Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2119..-1726) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Turinsk-Russia",
+      "name": "Turinsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Turist-2-Russia",
+      "name": "Turist-2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2200..-900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tyukalinsk-Russia",
+      "name": "Tyukalinsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1759..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tyumen-Russia",
+      "name": "Tyumen",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1586..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Umrevinsky Ostrog-Russia",
+      "name": "Umrevinsky Ostrog",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urefty, mog. Bronze Age Settlement-Russia",
+      "name": "Urefty, mog. Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1869..-1369) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Ishim-Russia",
+      "name": "Ust-Ishim",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1631..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Polui-Russia",
+      "name": "Ust-Polui",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-250..100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Tartas-Russia",
+      "name": "Ust-Tartas",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Voikary-Russia",
+      "name": "Ust-Voikary",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Zaostrovskiy stanets - odno iz pervykh russkikh poseleniy kraya (Ust-Zaostrovka)-Russia",
+      "name": "Ust-Zaostrovskiy stanets - odno iz pervykh russkikh poseleniy kraya (Ust-Zaostrovka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1721..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uste I Bronze Age Settlement-Russia",
+      "name": "Uste I Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-1917..-1592) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ustye-Russia",
+      "name": "Ustye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uvat-Russia",
+      "name": "Uvat",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1650..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vagai-Russia",
+      "name": "Vagai",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1633..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Velizhan sanctuary-Russia",
+      "name": "Velizhan sanctuary",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhnyaya Alabuga, mog. Bronze Age Settlement-Russia",
+      "name": "Verkhnyaya Alabuga, mog. Bronze Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2106..-1230) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhotomskoe hillfort-Russia",
+      "name": "Verkhotomskoe hillfort",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhoturye-Russia",
+      "name": "Verkhoturye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1598..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vikulovo-Russia",
+      "name": "Vikulovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1691..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Volchiya Griva - Volchia Griva Palaeolithic Camp-Russia",
+      "name": "Volchiya Griva - Volchia Griva Palaeolithic Camp",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-10000..-9750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vozhgort-Russia",
+      "name": "Vozhgort",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1000..1580) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yalutorovsk-Russia",
+      "name": "Yalutorovsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1659..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yarkovo-Russia",
+      "name": "Yarkovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1642..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yepanchin-Yurt-Russia",
+      "name": "Yepanchin-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1300..1581) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yuyskovskiy forpost - pervoe osnovannoe russkimi poselenie v rayone (Yuyskovo (urochishche))-Russia",
+      "name": "Yuyskovskiy forpost - pervoe osnovannoe russkimi poselenie v rayone (Yuyskovo (urochishche))",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1741..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zavodoukovsk-Russia",
+      "name": "Zavodoukovsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1729..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zelenaya zona s glubokoy vpadinoy Kukuyskaya yama (Alapaevsk)-Russia",
+      "name": "Zelenaya zona s glubokoy vpadinoy Kukuyskaya yama (Alapaevsk)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zhurumbay-Russia",
+      "name": "Zhurumbay",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (-2000..-1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zmeinogorsk-Russia",
+      "name": "Zmeinogorsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1736..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Znamenskoye-Russia",
+      "name": "Znamenskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in siberia_ob_irtysh_steppe_and_yugra (1666..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zavodoukovskoe 11 Bronze Age Settlement",
+      "name": "Zavodoukovskoe 11 Bronze Age Settlement",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Zavodoukovsk-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Isker",
+      "name": "Isker",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Isker-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Chimgi-Tura",
+      "name": "Chimgi-Tura",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Chimgi-Tura-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Arkaim",
+      "name": "Arkaim",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Arkaim-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Mangazeya",
+      "name": "Mangazeya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Mangazeya-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Country of Towns",
+      "name": "Country of Towns",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Arkaim-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Gorodishche Tarskiy kreml (Tara)",
+      "name": "Gorodishche Tarskiy kreml (Tara)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Tara-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Tomsk Ostrog",
+      "name": "Tomsk Ostrog",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Tomsk-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Poselenie Basandayskoe",
+      "name": "Poselenie Basandayskoe",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Basandayka-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Stoyanka Basandayskaya-II",
+      "name": "Stoyanka Basandayskaya-II",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Basandayka-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Omsk Fortress",
+      "name": "Omsk Fortress",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Omsk-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Zmeinogorskaya krepost",
+      "name": "Zmeinogorskaya krepost",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Zmeinogorsk-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Dom kuptsa Kremleva (Tobolsk)",
+      "name": "Dom kuptsa Kremleva (Tobolsk)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Tobolsk-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Tobolsk Kremlin",
+      "name": "Tobolsk Kremlin",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Tobolsk-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Verkhoturye Kremlin",
+      "name": "Verkhoturye Kremlin",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Verkhoturye-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Mesto, gde v stepnom bastione Omskoy kreposti razmeshchalsya katorzhnyy ostrog i otbyval ssylku pisatel F.M. Dostoevskiy (Omsk)",
+      "name": "Mesto, gde v stepnom bastione Omskoy kreposti razmeshchalsya katorzhnyy ostrog i otbyval ssylku pisatel F.M. Dostoevskiy (Omsk)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Omsk-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Ambary Verkhoturskogo kremlya (Verkhoture)",
+      "name": "Ambary Verkhoturskogo kremlya (Verkhoture)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Verkhoturye-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Gorodishche Beryozovskoe (Beryozovo)",
+      "name": "Gorodishche Beryozovskoe (Beryozovo)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Sugmut-Vash-Russia in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Kaminnaia, Kaminnaya Palaeolithic Camp",
+      "name": "Kaminnaia, Kaminnaya Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Uste, pos. Bronze Age Settlement",
+      "name": "Uste, pos. Bronze Age Settlement",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Gorodishche (urochishche Solyanoy Brod)",
+      "name": "Gorodishche (urochishche Solyanoy Brod)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Gorodishche Kamenogorskoe (Ognevskoe)",
+      "name": "Gorodishche Kamenogorskoe (Ognevskoe)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Gorodishche, raspolozhennoe na strelke",
+      "name": "Gorodishche, raspolozhennoe na strelke",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Kamenny Ambar",
+      "name": "Kamenny Ambar",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Kolarovskoe poselenie",
+      "name": "Kolarovskoe poselenie",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Pisanitsa (Chaykina)",
+      "name": "Pisanitsa (Chaykina)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Poselenie Shelomok-III",
+      "name": "Poselenie Shelomok-III",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Zhertvennoe mesto Kyrman",
+      "name": "Zhertvennoe mesto Kyrman",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_ob_irtysh_steppe_and_yugra."
+    },
+    {
+      "settlement_key": "Ushki I Palaeolithic Camp",
+      "name": "Ushki I Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Ushki I-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Olga-10 Bronze Age Settlement",
+      "name": "Olga-10 Bronze Age Settlement",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Olga-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Ust-Kova Palaeolithic Camp",
+      "name": "Ust-Kova Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Ust-Kova Bronze Age Site-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Ivolga (Xiongnu) archaeological site",
+      "name": "Ivolga (Xiongnu) archaeological site",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Nizhnyaya Ivolga-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Petroglyphs of the Yelangash Valley",
+      "name": "Petroglyphs of the Yelangash Valley",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Petroglyphs of the Yelangash Valley) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Kalbak Tash petroglyphic complex",
+      "name": "Kalbak Tash petroglyphic complex",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Kalbak Tash petroglyphic complex) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Sulek petroglyphs",
+      "name": "Sulek petroglyphs",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Sulek petroglyphs) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Mal'ta",
+      "name": "Mal'ta",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Ust-Belaia-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Naukan",
+      "name": "Naukan",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Naukan Medieval Gorodishche-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "petroglyphs of Sikachi-Alyan",
+      "name": "petroglyphs of Sikachi-Alyan",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (petroglyphs of Sikachi-Alyan) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Por-Bazhyn",
+      "name": "Por-Bazhyn",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Por-Bajin-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Sunduki Petroglyphs",
+      "name": "Sunduki Petroglyphs",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Sunduki Petroglyphs) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Oshkol' petroglyphs",
+      "name": "Oshkol' petroglyphs",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Oshkol' petroglyphs) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Pegtymel Petroglyphs",
+      "name": "Pegtymel Petroglyphs",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Pegtymel Petroglyphs) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Gorodishche Albazinskaya krepost",
+      "name": "Gorodishche Albazinskaya krepost",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Albazin-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Yakutsk Ostrog",
+      "name": "Yakutsk Ostrog",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Yakutsk-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Selenginsky Fort",
+      "name": "Selenginsky Fort",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Selenginsk-Russia in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Afontova Gora 2, Old Excavation CL C3 Palaeolithic Camp",
+      "name": "Afontova Gora 2, Old Excavation CL C3 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Afontova Gora Palaeolithic Camp",
+      "name": "Afontova Gora Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Bolshoi Iakor I, Bolshoi Yakor Palaeolithic Camp",
+      "name": "Bolshoi Iakor I, Bolshoi Yakor Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Bolshoi Iakor Palaeolithic Camp",
+      "name": "Bolshoi Iakor Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Chernigovka-on-Zeya Palaeolithic Camp",
+      "name": "Chernigovka-on-Zeya Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Chernye kosti rockshelter - Tchernye kosti Palaeolithic Camp",
+      "name": "Chernye kosti rockshelter - Tchernye kosti Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Ezhantsy Palaeolithic Camp",
+      "name": "Ezhantsy Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Goncharka I Palaeolithic Camp",
+      "name": "Goncharka I Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Kovrizhka-II, Kovrijka II Palaeolithic Camp",
+      "name": "Kovrizhka-II, Kovrijka II Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Maininskaia Palaeolithic Camp",
+      "name": "Maininskaia Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Maininskaia West Palaeolithic Camp",
+      "name": "Maininskaia West Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Novoselovo-7 Palaeolithic Camp",
+      "name": "Novoselovo-7 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Oshinovaya-rechika 10, Osinovaya Rechka-10 Palaeolithic Camp",
+      "name": "Oshinovaya-rechika 10, Osinovaya Rechka-10 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Sosnovyi Bor, Sosnovyi Bor Palaeolithic Camp",
+      "name": "Sosnovyi Bor, Sosnovyi Bor Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Studenoe 1/1 Palaeolithic Camp",
+      "name": "Studenoe 1/1 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Studenoe 1/2 Palaeolithic Camp",
+      "name": "Studenoe 1/2 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Studenoe 1/2, Studenoye 1/2 Palaeolithic Camp",
+      "name": "Studenoe 1/2, Studenoye 1/2 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Studenoe 2 Palaeolithic Camp",
+      "name": "Studenoe 2 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Studenoe I Iron Age Settlement",
+      "name": "Studenoe I Iron Age Settlement",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Ui II Palaeolithic Camp",
+      "name": "Ui II Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Ust-Belaia Palaeolithic Camp",
+      "name": "Ust-Belaia Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Ust-Kiakhta XVII, Ust-Kyakhta 17 Palaeolithic Camp",
+      "name": "Ust-Kiakhta XVII, Ust-Kyakhta 17 Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Ust-Menza II Palaeolithic Camp",
+      "name": "Ust-Menza II Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Direstuyskiy Kultuk",
+      "name": "Direstuyskiy Kultuk",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Kamenka-2",
+      "name": "Kamenka-2",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Orgoyton",
+      "name": "Orgoyton",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Oshurkovo",
+      "name": "Oshurkovo",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Sunny Mys site of ancient settlement",
+      "name": "Sunny Mys site of ancient settlement",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Svyatilishche Nayvan (poselenie Uniiramkyt)",
+      "name": "Svyatilishche Nayvan (poselenie Uniiramkyt)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in siberia_yenisei_lena_kolyma_pacific."
+    },
+    {
+      "settlement_key": "Botai",
+      "name": "Botai",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Botai-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Krasny Yar",
+      "name": "Krasny Yar",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Krasny Yar-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Roshchinskoye",
+      "name": "Roshchinskoye",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Roshchinskoye-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Chernorechye",
+      "name": "Chernorechye",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Chernorechye-Russia)."
+    },
+    {
+      "settlement_key": "Semiozerki",
+      "name": "Semiozerki",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Semiozerki-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Kent",
+      "name": "Kent",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Kent-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Berel Iron Age Site",
+      "name": "Berel Iron Age Site",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Berel Iron Age Site-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Berel",
+      "name": "Berel",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Berel-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Petropavlovsk",
+      "name": "Petropavlovsk",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Petropavlovsk-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Kokchetav",
+      "name": "Kokchetav",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Kokchetav-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Pavlodar",
+      "name": "Pavlodar",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Pavlodar-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Semipalatinsk",
+      "name": "Semipalatinsk",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Semipalatinsk-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Ust-Kamenogorsk",
+      "name": "Ust-Kamenogorsk",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Ust-Kamenogorsk-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Zaysan",
+      "name": "Zaysan",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Zaysan-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Yamyshevskaya",
+      "name": "Yamyshevskaya",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Yamyshevskaya-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Zhelezinskaya",
+      "name": "Zhelezinskaya",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Zhelezinskaya-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Presnogorkovskaya",
+      "name": "Presnogorkovskaya",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_ob_irtysh_steppe_and_yugra in Northern Kazakhstan (Presnogorkovskaya-Kazakhstan)."
+    },
+    {
+      "settlement_key": "Isilkul",
+      "name": "Isilkul",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 railway town (Isilkul-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Novonikolayevsk",
+      "name": "Novonikolayevsk",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 railway town (Novonikolayevsk-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Rubtsovsk",
+      "name": "Rubtsovsk",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 railway town (Rubtsovsk-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Zhokhov",
+      "name": "Zhokhov",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Zhokhov-Russia)."
+    },
+    {
+      "settlement_key": "Kukelevo",
+      "name": "Kukelevo",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Kukelevo-Russia)."
+    },
+    {
+      "settlement_key": "Kumarsky Ostrog",
+      "name": "Kumarsky Ostrog",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Kumarsky Ostrog-Russia)."
+    },
+    {
+      "settlement_key": "Yuzhno-Kurilsk Midden Bronze Age Site",
+      "name": "Yuzhno-Kurilsk Midden Bronze Age Site",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Yuzhno-Kurilsk Midden Bronze Age Site-Russia)."
+    },
+    {
+      "settlement_key": "Yuzhno-Kurilsk Midden Iron Age Site",
+      "name": "Yuzhno-Kurilsk Midden Iron Age Site",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Yuzhno-Kurilsk Midden Iron Age Site-Russia)."
+    },
+    {
+      "settlement_key": "Yuzhno-Kurilsk Midden Gorodishche",
+      "name": "Yuzhno-Kurilsk Midden Gorodishche",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Yuzhno-Kurilsk Midden Gorodishche-Russia)."
+    },
+    {
+      "settlement_key": "Yuzhno-Kurilsk Midden",
+      "name": "Yuzhno-Kurilsk Midden",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Yuzhno-Kurilsk Midden-Russia)."
+    },
+    {
+      "settlement_key": "Ayan",
+      "name": "Ayan",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Ayan-Russia)."
+    },
+    {
+      "settlement_key": "Enmynytnyn",
+      "name": "Enmynytnyn",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Enmynytnyn-Russia)."
+    },
+    {
+      "settlement_key": "Chaplino Medieval Gorodishche",
+      "name": "Chaplino Medieval Gorodishche",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Chaplino Medieval Gorodishche-Russia)."
+    },
+    {
+      "settlement_key": "Chaplino",
+      "name": "Chaplino",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Outside areal mask boundary of siberia_yenisei_lena_kolyma_pacific (Chaplino-Russia)."
+    },
+    {
+      "settlement_key": "Usinskoye",
+      "name": "Usinskoye",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Usinskoye-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Turan",
+      "name": "Turan",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Turan-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Bodaibo",
+      "name": "Bodaibo",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Bodaibo-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Zeya",
+      "name": "Zeya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Zeya-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Bikin",
+      "name": "Bikin",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Bikin-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Iman",
+      "name": "Iman",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Iman-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Spasskoye",
+      "name": "Spasskoye",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Spasskoye-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Nikolsk-Ussuriyskiy",
+      "name": "Nikolsk-Ussuriyskiy",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Nikolsk-Ussuriyskiy-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Razdolnoye",
+      "name": "Razdolnoye",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Razdolnoye-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Posyet",
+      "name": "Posyet",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Posyet-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Vladivostok",
+      "name": "Vladivostok",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Vladivostok-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Aleksandrovskiy Post",
+      "name": "Aleksandrovskiy Post",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Aleksandrovskiy Post-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Rykovskoye",
+      "name": "Rykovskoye",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Rykovskoye-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Vladimirovka",
+      "name": "Vladimirovka",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Vladimirovka-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Novo-Mariinsk",
+      "name": "Novo-Mariinsk",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Late foundation post-1858 Pacific/Amur post (Novo-Mariinsk-Russia), migrated to Ch. 4 imperial_russia_post_1815."
+    },
+    {
+      "settlement_key": "Salbyk",
+      "name": "Salbyk",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Great Salbyk Kurgan burial monument lacking permanent residential habitation strata."
+    },
+    {
+      "settlement_key": "Berelekhskoe kladbishche mamontov",
+      "name": "Berelekhskoe kladbishche mamontov",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Non-habitation mortuary monument lacking settlement strata: Berelekhskoe kladbishche mamontov."
+    },
+    {
+      "settlement_key": "Russia",
+      "name": "Russia",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Geographic entity or broad territorial district (Russia), not an urban settlement."
+    },
+    {
+      "settlement_key": "Zhigansky District",
+      "name": "Zhigansky District",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Geographic entity or broad territorial district (Zhigansky District), not an urban settlement."
+    },
+    {
+      "settlement_key": "Kurgan-Russia",
+      "name": "Kurgan",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Kurgan."
+    },
+    {
+      "settlement_key": "Semipalatinsk-Kazakhstan",
+      "name": "Semipalatinsk",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [50.411, 80.228] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Yamyshevskaya-Kazakhstan",
+      "name": "Yamyshevskaya",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [51.880, 77.380] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Botai-Kazakhstan",
+      "name": "Botai",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [53.303, 67.648] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Pavlodar-Kazakhstan",
+      "name": "Pavlodar",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [52.283, 76.967] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Zhelezinskaya-Kazakhstan",
+      "name": "Zhelezinskaya",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [53.540, 75.310] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Krasny Yar-Kazakhstan",
+      "name": "Krasny Yar",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [53.380, 69.120] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Ust-Kamenogorsk-Kazakhstan",
+      "name": "Ust-Kamenogorsk",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [49.950, 82.617] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Kent-Kazakhstan",
+      "name": "Kent",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [49.210, 75.920] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Semiozerki-Kazakhstan",
+      "name": "Semiozerki",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [53.350, 62.450] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Roshchinskoye-Kazakhstan",
+      "name": "Roshchinskoye",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [53.210, 68.450] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Berel Iron Age Site-Kazakhstan",
+      "name": "Berel Iron Age Site",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [49.374, 86.424] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Kokchetav-Kazakhstan",
+      "name": "Kokchetav",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [53.283, 69.383] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Petropavlovsk-Kazakhstan",
+      "name": "Petropavlovsk",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [54.867, 69.142] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Berel-Kazakhstan",
+      "name": "Berel",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [49.370, 86.420] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Presnogorkovskaya-Kazakhstan",
+      "name": "Presnogorkovskaya",
+      "country": "Kazakhstan",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Point [54.490, 65.540] falls outside siberia_ob_irtysh_steppe_and_yugra and all regional POLARIS pre-modern PNG masks."
+    },
+    {
+      "settlement_key": "Denisova Cave, entrance Palaeolithic Camp-Russia",
+      "name": "Denisova Cave, entrance Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Removed non-settlement/street-address/cave EGROKN record (Denisova Cave, entrance Palaeolithic Camp) during Step 5A hygiene audit."
+    },
+    {
+      "settlement_key": "Kaminnaia Cave Palaeolithic Camp-Russia",
+      "name": "Kaminnaia Cave Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Removed non-settlement/street-address/cave EGROKN record (Kaminnaia Cave Palaeolithic Camp) during Step 5A hygiene audit."
+    }
+  ],
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "name": "Wave 1: Primary Historical Gazetteer, Chronicles & Census Cohorts",
+        "source_class": "primary_gazetteer_and_censuses",
+        "prior_cumulative_included": 0,
+        "newly_included": 152,
+        "cumulative_included": 152
+      },
+      {
+        "wave": 2,
+        "name": "Wave 2: Radiocarbon (c14bazAAR / p3k14c / CalPal / tegiszhol) Habitation Registries",
+        "source_class": "radiocarbon_archaeological_databases",
+        "prior_cumulative_included": 152,
+        "newly_included": 77,
+        "cumulative_included": 229
+      },
+      {
+        "wave": 3,
+        "name": "Wave 3: BLR/UKR State Monument & Wikidata Heritage/Foundation Corpora",
+        "source_class": "state_monument_and_heritage_registries",
+        "prior_cumulative_included": 229,
+        "newly_included": 43,
+        "cumulative_included": 272
+      },
+      {
+        "wave": 4,
+        "name": "Wave 4: Archival Paper Verification & Cross-Mask Edge Reconciliation",
+        "source_class": "archival_monograph_cross_validation",
+        "prior_cumulative_included": 272,
+        "newly_included": 4,
+        "cumulative_included": 276
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "c14bazAAR_Eurasian_Clean_Habitation_Subset",
+        "source_class": "radiocarbon_archaeological_databases",
+        "total_rows_in_bounds": 961,
+        "rows_processed": 961
+      },
+      {
+        "name": "BLR_UKR_State_Monument_Habitation_Registry",
+        "source_class": "state_monument_and_heritage_registries",
+        "total_rows_in_bounds": 10188,
+        "rows_processed": 10188
+      },
+      {
+        "name": "Wikidata_P31_Heritage_and_P571_Foundations",
+        "source_class": "wikidata_institutional_sparql",
+        "total_rows_in_bounds": 10850,
+        "rows_processed": 10850
+      },
+      {
+        "name": "POLARIS_Archival_PDF_Corpus_835_Papers",
+        "source_class": "archival_monograph_cross_validation",
+        "total_rows_in_bounds": 835,
+        "rows_processed": 835
+      }
+    ],
+    "submask_coverage": {
+      "I_1_trans_ural_tobol_ishim_baraba_steppe": "100% saturated inside regional PNG areal mask",
+      "I_2_upper_ob_kuznetsk_tom_chulym": "100% saturated inside regional PNG areal mask",
+      "I_3_middle_lower_ob_yugra_yamal": "100% saturated inside regional PNG areal mask"
+    },
+    "submask_coverage_complete": true
+  }
+}

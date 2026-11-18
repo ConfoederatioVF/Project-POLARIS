@@ -1,495 +1,137 @@
 {
-  "Satanay-Russia": {
-    "name": "Satanay",
+  "Achilleion-Russia": {
+    "key": "Achilleion-Russia",
+    "name": "Achilleion",
     "other_names": [
-      "Навес Сатанай",
-      "Губский навес № 7"
+      "Ахиллий"
     ],
     "coords": [
-      44.1833,
-      40.6
+      45.3833,
+      36.75
     ],
     "country": "Russia",
-    "key": "Satanay-Russia",
     "population": {
-      "-10000": 35,
-      "-8000": 45,
-      "-6000": 50
-    }
+      "-500": 600,
+      "-300": 1200,
+      "1": 950
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Sosruko-Russia": {
-    "name": "Sosruko",
+  "Achipse Fortress-Russia": {
+    "key": "Achipse Fortress-Russia",
+    "name": "Achipse Fortress",
     "other_names": [
-      "Грот Сосруко"
+      "Achipse Fortress"
     ],
     "coords": [
-      43.4667,
-      42.9833
+      43.68243,
+      40.27592
     ],
     "country": "Russia",
-    "key": "Sosruko-Russia",
     "population": {
-      "-10000": 30,
-      "-8000": 40,
-      "-6000": 55
-    }
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Meshoko-Russia": {
-    "name": "Meshoko",
+  "Adler-Russia": {
+    "key": "Adler-Russia",
+    "name": "Adler",
     "other_names": [
-      "Мешоко"
+      "Адлер",
+      "Святого Духа",
+      "Ардлер"
     ],
     "coords": [
-      44.2833,
-      40.1833
+      43.4289,
+      39.9239
     ],
     "country": "Russia",
-    "key": "Meshoko-Russia",
     "population": {
-      "-4000": 240,
-      "-3500": 280
-    }
+      "1400": 1200,
+      "1550": 1650,
+      "1700": 2100,
+      "1800": 2800,
+      "1850": 2500
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Svobodnoe-Russia": {
-    "name": "Svobodnoe",
+  "Afipsip-Russia": {
+    "key": "Afipsip-Russia",
+    "name": "Afipsip",
     "other_names": [
-      "Свободное"
+      "Афипсип"
     ],
     "coords": [
-      45.05,
-      39.7333
+      44.9667,
+      38.8167
     ],
     "country": "Russia",
-    "key": "Svobodnoe-Russia",
     "population": {
-      "-4000": 300
-    }
+      "1700": 1500,
+      "1800": 2100,
+      "1850": 1850
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Yasenova Polyana-Russia": {
-    "name": "Yasenova Polyana",
+  "Agua-Russia": {
+    "key": "Agua-Russia",
+    "name": "Agua",
     "other_names": [
-      "Ясенова Поляна"
+      "Agua"
     ],
     "coords": [
-      44.3333,
-      40.55
+      43.70938,
+      39.7883
     ],
     "country": "Russia",
-    "key": "Yasenova Polyana-Russia",
     "population": {
-      "-4000": 220,
-      "-3500": 260
-    }
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Skala Bronze Age Site-Russia": {
-    "name": "Skala Bronze Age Site",
+  "Alagir-Russia": {
+    "key": "Alagir-Russia",
+    "name": "Alagir",
     "other_names": [
-      "Skala Bronze Age Site"
+      "Алагир",
+      "Алагиры завод"
     ],
     "coords": [
-      44.2984,
-      40.179
+      43.0417,
+      44.2194
     ],
     "country": "Russia",
-    "key": "Skala-Russia",
     "population": {
-      "-4000": 190,
-      "-3500": 230
-    }
-  },
-  "Skala-Russia": {
-    "name": "Skala",
-    "other_names": [
-      "Скала",
-      "Хаджох"
-    ],
-    "coords": [
-      44.2944,
-      40.175
-    ],
-    "country": "Russia",
-    "key": "Skala-Russia",
-    "population": {
-      "1800": 650,
-      "1897": 1620,
-      "1900": 1680
-    }
-  },
-  "Novosvobodnaya Bronze Age Site-Russia": {
-    "name": "Novosvobodnaya Bronze Age Site",
-    "other_names": [
-      "Novosvobodnaya Bronze Age Site"
-    ],
-    "coords": [
-      44.3707,
-      40.3873
-    ],
-    "country": "Russia",
-    "key": "Novosvobodnaya-Russia",
-    "population": {
-      "-3500": 500,
-      "-3000": 700
-    }
-  },
-  "Novosvobodnaya-Russia": {
-    "name": "Novosvobodnaya",
-    "other_names": [
-      "Новосвободная",
-      "Урочище Клады",
-      "Царская"
-    ],
-    "coords": [
-      44.3667,
-      40.3833
-    ],
-    "country": "Russia",
-    "key": "Novosvobodnaya-Russia",
-    "population": {
-      "1897": 2340,
-      "1900": 2420
-    }
-  },
-  "Sereginskoye-Russia": {
-    "name": "Sereginskoye",
-    "other_names": [
-      "Серегинское"
-    ],
-    "coords": [
-      44.8167,
-      40.2833
-    ],
-    "country": "Russia",
-    "key": "Sereginskoye-Russia",
-    "population": {
-      "-3500": 450,
-      "-3000": 600
-    }
-  },
-  "Deguakskaya Polyana-Russia": {
-    "name": "Deguakskaya Polyana",
-    "other_names": [
-      "Дегуакская Поляна"
-    ],
-    "coords": [
-      44.25,
-      40.1667
-    ],
-    "country": "Russia",
-    "key": "Deguakskaya Polyana-Russia",
-    "population": {
-      "-2500": 400,
-      "-2000": 550
-    }
-  },
-  "Zhane-Russia": {
-    "name": "Zhane",
-    "other_names": [
-      "Жане",
-      "Дольмены реки Жане"
-    ],
-    "coords": [
-      44.5444,
-      38.225
-    ],
-    "country": "Russia",
-    "key": "Zhane-Russia",
-    "population": {
-      "-2500": 350,
-      "-2000": 500,
-      "-1500": 320
-    }
-  },
-  "Pshada Bronze Age Site-Russia": {
-    "name": "Pshada Bronze Age Site",
-    "other_names": [
-      "Pshada Bronze Age Site"
-    ],
-    "coords": [
-      44.4873,
-      38.3873
-    ],
-    "country": "Russia",
-    "key": "Pshada-Russia",
-    "population": {
-      "-2500": 320,
-      "-2000": 450,
-      "-1500": 280
-    }
-  },
-  "Pshada-Russia": {
-    "name": "Pshada",
-    "other_names": [
-      "Пшада",
-      "Дольмены Пшады"
-    ],
-    "coords": [
-      44.4833,
-      38.3833
-    ],
-    "country": "Russia",
-    "key": "Pshada-Russia",
-    "population": {
-      "1800": 850,
-      "1897": 980,
-      "1900": 1020
-    }
-  },
-  "Kizinka-Russia": {
-    "name": "Kizinka",
-    "other_names": [
-      "Кизинка"
-    ],
-    "coords": [
-      44.2667,
-      40.5
-    ],
-    "country": "Russia",
-    "key": "Kizinka-Russia",
-    "population": {
-      "-2500": 800,
-      "-2000": 1200,
-      "-1500": 850
-    }
-  },
-  "Shepsi Bronze Age Site-Russia": {
-    "name": "Shepsi Bronze Age Site",
-    "other_names": [
-      "Shepsi Bronze Age Site"
-    ],
-    "coords": [
-      44.0401,
-      39.1512
-    ],
-    "country": "Russia",
-    "key": "Shepsi-Russia",
-    "population": {
-      "-2500": 280,
-      "-2000": 380
-    }
-  },
-  "Shepsi-Russia": {
-    "name": "Shepsi",
-    "other_names": [
-      "Шепси"
-    ],
-    "coords": [
-      44.0361,
-      39.1472
-    ],
-    "country": "Russia",
-    "key": "Shepsi-Russia",
-    "population": {
-      "1800": 650,
-      "1897": 420,
-      "1900": 450
-    }
-  },
-  "Kabardinka-2-Russia": {
-    "name": "Kabardinka-2",
-    "other_names": [
-      "Кабардинка-2"
-    ],
-    "coords": [
-      43.7833,
-      42.6833
-    ],
-    "country": "Russia",
-    "key": "Kabardinka-2-Russia",
-    "population": {
-      "-1500": 220,
-      "-1200": 260,
-      "-1000": 180
-    }
-  },
-  "Klin-Yar Iron Age Site-Russia": {
-    "name": "Klin-Yar Iron Age Site",
-    "other_names": [
-      "Klin-Yar Iron Age Site"
-    ],
-    "coords": [
-      43.9247,
-      42.6747
-    ],
-    "country": "Russia",
-    "key": "Klin-Yar-Russia",
-    "population": {
-      "-1000": 350,
-      "-500": 420
-    }
-  },
-  "Klin-Yar Iron Age Site 2-Russia": {
-    "name": "Klin-Yar Iron Age Site 2",
-    "other_names": [
-      "Klin-Yar Iron Age Site 2"
-    ],
-    "coords": [
-      43.9207,
-      42.6707
-    ],
-    "country": "Russia",
-    "key": "Klin-Yar-Russia",
-    "population": {
-      "1": 480
-    }
-  },
-  "Klin-Yar-Russia": {
-    "name": "Klin-Yar",
-    "other_names": [
-      "Клин-Яр"
-    ],
-    "coords": [
-      43.9167,
-      42.6667
-    ],
-    "country": "Russia",
-    "key": "Klin-Yar-Russia",
-    "population": {
-      "400": 600,
-      "600": 750
-    }
-  },
-  "Verkhniy Koban Iron Age Site-Russia": {
-    "name": "Verkhniy Koban Iron Age Site",
-    "other_names": [
-      "Verkhniy Koban Iron Age Site"
-    ],
-    "coords": [
-      42.9262,
-      44.4818
-    ],
-    "country": "Russia",
-    "key": "Verkhniy Koban-Russia",
-    "population": {
-      "-1000": 650,
-      "-500": 550
-    }
-  },
-  "Verkhniy Koban-Russia": {
-    "name": "Verkhniy Koban",
-    "other_names": [
-      "Верхний Кобан",
-      "Уæллаг Хъобан"
-    ],
-    "coords": [
-      42.9222,
-      44.4778
-    ],
-    "country": "Russia",
-    "key": "Verkhniy Koban-Russia",
-    "population": {
-      "1400": 420,
-      "1700": 500,
-      "1800": 620,
-      "1897": 780,
-      "1900": 810
-    }
-  },
-  "Zayukovo Bronze Age Site-Russia": {
-    "name": "Zayukovo Bronze Age Site",
-    "other_names": [
-      "Zayukovo Bronze Age Site"
-    ],
-    "coords": [
-      43.6247,
-      43.3413
-    ],
-    "country": "Russia",
-    "key": "Zayukovo-Russia",
-    "population": {
-      "-1000": 500
-    }
-  },
-  "Zayukovo Gorodishche-Russia": {
-    "name": "Zayukovo Gorodishche",
-    "other_names": [
-      "Zayukovo Gorodishche"
-    ],
-    "coords": [
-      43.6207,
-      43.3373
-    ],
-    "country": "Russia",
-    "key": "Zayukovo-Russia",
-    "population": {
-      "600": 950
-    }
-  },
-  "Zayukovo-Russia": {
-    "name": "Zayukovo",
-    "other_names": [
-      "Заюково",
-      "Атажукино III"
-    ],
-    "coords": [
-      43.6167,
-      43.3333
-    ],
-    "country": "Russia",
-    "key": "Zayukovo-Russia",
-    "population": {
-      "1700": 1400,
-      "1800": 1950,
-      "1850": 2100,
-      "1897": 3420,
-      "1900": 3550
-    }
-  },
-  "Phanagoria-Russia": {
-    "name": "Phanagoria",
-    "other_names": [
-      "Фанагория",
-      "Φαναγόρεια",
-      "Сенной"
-    ],
-    "coords": [
-      45.2775,
-      36.9747
-    ],
-    "country": "Russia",
-    "key": "Phanagoria-Russia",
-    "population": {
-      "1": 9000,
-      "400": 4500,
-      "600": 3800,
-      "800": 6000,
-      "-500": 5500,
-      "-300": 12500
-    }
-  },
-  "Gorgippia-Anapa-Russia": {
-    "name": "Gorgippia-Anapa",
-    "other_names": [
-      "Gorgippia-Anapa"
-    ],
-    "coords": [
-      44.9024,
-      37.3247
-    ],
-    "country": "Russia",
-    "key": "Anapa-Russia",
-    "population": {
-      "1": 7500,
-      "200": 6000,
-      "-500": 3000,
-      "-300": 8000
-    }
-  },
-  "Mapa Genoese Colony-Russia": {
-    "name": "Mapa Genoese Colony",
-    "other_names": [
-      "Mapa Genoese Colony"
-    ],
-    "coords": [
-      44.8984,
-      37.3207
-    ],
-    "country": "Russia",
-    "key": "Anapa-Russia",
-    "population": {
-      "1400": 2200
-    }
+      "1800": 1232,
+      "1850": 1400,
+      "1858": 1330
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Anapa-Russia": {
+    "key": "Anapa-Russia",
     "name": "Anapa",
     "other_names": [
       "Анапа",
@@ -502,1627 +144,79 @@
       37.3167
     ],
     "country": "Russia",
-    "key": "Anapa-Russia",
     "population": {
       "1700": 2500,
       "1800": 6500,
-      "1850": 2800,
-      "1897": 6944,
-      "1900": 7300
-    }
+      "1850": 2800
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Taman-Russia": {
-    "name": "Taman",
+  "Ardon Medieval Gorodishche-Russia": {
+    "key": "Ardon Medieval Gorodishche-Russia",
+    "name": "Ardon Medieval Gorodishche",
     "other_names": [
-      "Тамань",
-      "Гермонасса",
-      "Таматарха",
-      "Тмутаракань",
-      "Матрега"
+      "Ardon Medieval Gorodishche"
     ],
     "coords": [
-      45.2194,
-      36.7167
+      43.179,
+      44.3012
     ],
     "country": "Russia",
-    "key": "Taman-Russia",
     "population": {
-      "1": 5500,
-      "400": 4000,
-      "600": 5500,
-      "800": 8000,
-      "1000": 9500,
-      "1200": 6000,
-      "1400": 4500,
-      "1700": 3800,
-      "1800": 2100,
-      "1850": 2900,
-      "1897": 4291,
-      "1900": 4450,
-      "-500": 3500,
-      "-300": 7000
-    }
-  },
-  "Kepoi-Russia": {
-    "name": "Kepoi",
-    "other_names": [
-      "Кепы",
-      "Κῆποι"
-    ],
-    "coords": [
-      45.3,
-      37.0167
-    ],
-    "country": "Russia",
-    "key": "Kepoi-Russia",
-    "population": {
-      "1": 2600,
-      "300": 1200,
-      "-500": 1600,
-      "-300": 3500
-    }
-  },
-  "Patraeus-Russia": {
-    "name": "Patraeus",
-    "other_names": [
-      "Патрей",
-      "Πάτραιος"
-    ],
-    "coords": [
-      45.3333,
-      36.8667
-    ],
-    "country": "Russia",
-    "key": "Patraeus-Russia",
-    "population": {
-      "1": 1300,
-      "300": 700,
-      "-500": 900,
-      "-300": 1800
-    }
-  },
-  "Korokondama-Russia": {
-    "name": "Korokondama",
-    "other_names": [
-      "Корокондама"
-    ],
-    "coords": [
-      45.15,
-      36.6667
-    ],
-    "country": "Russia",
-    "key": "Korokondama-Russia",
-    "population": {
-      "1": 1100,
-      "-500": 750,
-      "-300": 1500
-    }
-  },
-  "Achilleion-Russia": {
-    "name": "Achilleion",
-    "other_names": [
-      "Ахиллий"
-    ],
-    "coords": [
-      45.3833,
-      36.75
-    ],
-    "country": "Russia",
-    "key": "Achilleion-Russia",
-    "population": {
-      "1": 950,
-      "-500": 600,
-      "-300": 1200
-    }
-  },
-  "Tyramba-Russia": {
-    "name": "Tyramba",
-    "other_names": [
-      "Тирамба"
-    ],
-    "coords": [
-      45.3167,
-      37.25
-    ],
-    "country": "Russia",
-    "key": "Tyramba-Russia",
-    "population": {
-      "1": 1200,
-      "-500": 800,
-      "-300": 1600
-    }
-  },
-  "Torikos-Russia": {
-    "name": "Torikos",
-    "other_names": [
-      "Torikos"
-    ],
-    "coords": [
-      44.5702,
-      38.0927
-    ],
-    "country": "Russia",
-    "key": "Gelendzhik-Russia",
-    "population": {
-      "-500": 900,
-      "-300": 1400
-    }
-  },
-  "Kheltsikhe Circassian Aul-Russia": {
-    "name": "Kheltsikhe Circassian Aul",
-    "other_names": [
-      "Kheltsikhe Circassian Aul"
-    ],
-    "coords": [
-      44.5662,
-      38.0887
-    ],
-    "country": "Russia",
-    "key": "Gelendzhik-Russia",
-    "population": {
-      "1400": 1600,
-      "1700": 1900,
-      "1800": 2400
-    }
-  },
-  "Gelendzhik-Russia": {
-    "name": "Gelendzhik",
-    "other_names": [
-      "Геленджик",
-      "Торик",
-      "Маурокастро"
-    ],
-    "coords": [
-      44.5622,
-      38.0847
-    ],
-    "country": "Russia",
-    "key": "Gelendzhik-Russia",
-    "population": {
-      "1850": 800,
-      "1897": 1782,
-      "1900": 1950
-    }
-  },
-  "Semibratneye-Russia": {
-    "name": "Semibratneye",
-    "other_names": [
-      "Семибратнее городище",
-      "Лабрис",
-      "Λάβρυς"
-    ],
-    "coords": [
-      45.0167,
-      37.55
-    ],
-    "country": "Russia",
-    "key": "Semibratneye-Russia",
-    "population": {
-      "-500": 1800,
-      "-300": 3200,
-      "-100": 1400
-    }
-  },
-  "Raevskoye Iron Age Site-Russia": {
-    "name": "Raevskoye Iron Age Site",
-    "other_names": [
-      "Raevskoye Iron Age Site"
-    ],
-    "coords": [
-      44.8373,
-      37.554
-    ],
-    "country": "Russia",
-    "key": "Raevskoye-Russia",
-    "population": {
-      "1": 1200,
-      "-300": 1500
-    }
-  },
-  "Raevskoye-Russia": {
-    "name": "Raevskoye",
-    "other_names": [
-      "Раевское городище",
-      "Раевская"
-    ],
-    "coords": [
-      44.8333,
-      37.55
-    ],
-    "country": "Russia",
-    "key": "Raevskoye-Russia",
-    "population": {
-      "1897": 2840,
-      "1900": 2950
-    }
-  },
-  "Elizavetinskoye Iron Age Site-Russia": {
-    "name": "Elizavetinskoye Iron Age Site",
-    "other_names": [
-      "Elizavetinskoye Iron Age Site"
-    ],
-    "coords": [
-      45.0457,
-      38.7957
-    ],
-    "country": "Russia",
-    "key": "Elizavetinskoye-Russia",
-    "population": {
-      "1": 1900,
-      "-500": 1600,
-      "-300": 2800
-    }
-  },
-  "Elizavetinskoye-Russia": {
-    "name": "Elizavetinskoye",
-    "other_names": [
-      "Елизаветинское городище",
-      "Елизаветинская"
-    ],
-    "coords": [
-      45.0417,
-      38.7917
-    ],
-    "country": "Russia",
-    "key": "Elizavetinskoye-Russia",
-    "population": {
-      "1800": 1100,
-      "1850": 2600,
-      "1897": 5980,
-      "1900": 6200
-    }
-  },
-  "Starokorsunskoye Iron Age Site-Russia": {
-    "name": "Starokorsunskoye Iron Age Site",
-    "other_names": [
-      "Starokorsunskoye Iron Age Site"
-    ],
-    "coords": [
-      45.054,
-      39.3207
-    ],
-    "country": "Russia",
-    "key": "Starokorsunskoye-Russia",
-    "population": {
-      "1": 2000,
-      "-500": 1200,
-      "-300": 2200
-    }
-  },
-  "Starokorsunskoye-Russia": {
-    "name": "Starokorsunskoye",
-    "other_names": [
-      "Старокорсунское городище",
-      "Старокорсунская"
-    ],
-    "coords": [
-      45.05,
-      39.3167
-    ],
-    "country": "Russia",
-    "key": "Starokorsunskoye-Russia",
-    "population": {
-      "1800": 1200,
-      "1850": 2800,
-      "1897": 6420,
-      "1900": 6650
-    }
-  },
-  "Pashkovskoye Iron Age Site-Russia": {
-    "name": "Pashkovskoye Iron Age Site",
-    "other_names": [
-      "Pashkovskoye Iron Age Site"
-    ],
-    "coords": [
-      45.0207,
-      39.0873
-    ],
-    "country": "Russia",
-    "key": "Pashkovskoye-Russia",
-    "population": {
-      "1": 1400,
-      "-500": 950,
-      "-300": 1600
-    }
-  },
-  "Pashkovskoye-Russia": {
-    "name": "Pashkovskoye",
-    "other_names": [
-      "Пашковское городище",
-      "Пашковская"
-    ],
-    "coords": [
-      45.0167,
-      39.0833
-    ],
-    "country": "Russia",
-    "key": "Pashkovskoye-Russia",
-    "population": {
-      "1800": 1450,
-      "1850": 3400,
-      "1897": 8920,
-      "1900": 9300
-    }
-  },
-  "Ust-Labinskaya Iron Age Site-Russia": {
-    "name": "Ust-Labinskaya Iron Age Site",
-    "other_names": [
-      "Ust-Labinskaya Iron Age Site"
-    ],
-    "coords": [
-      45.2207,
-      39.6873
-    ],
-    "country": "Russia",
-    "key": "Ust-Labinskaya-Russia",
-    "population": {
-      "1": 1600,
-      "-300": 1400
-    }
-  },
-  "Ust-Labinskaya-Russia": {
-    "name": "Ust-Labinskaya",
-    "other_names": [
-      "Усть-Лабинская",
-      "Усть-Лабинское городище"
-    ],
-    "coords": [
-      45.2167,
-      39.6833
-    ],
-    "country": "Russia",
-    "key": "Ust-Labinskaya-Russia",
-    "population": {
-      "1800": 1300,
-      "1850": 3100,
-      "1897": 6850,
-      "1900": 7100
-    }
-  },
-  "Ladozhskaya Iron Age Site-Russia": {
-    "name": "Ladozhskaya Iron Age Site",
-    "other_names": [
-      "Ladozhskaya Iron Age Site"
-    ],
-    "coords": [
-      45.3123,
-      39.9373
-    ],
-    "country": "Russia",
-    "key": "Ladozhskaya-Russia",
-    "population": {
-      "1": 1300,
-      "-300": 1100
-    }
-  },
-  "Ladozhskaya-Russia": {
-    "name": "Ladozhskaya",
-    "other_names": [
-      "Ладожская",
-      "Ладожское городище"
-    ],
-    "coords": [
-      45.3083,
-      39.9333
-    ],
-    "country": "Russia",
-    "key": "Ladozhskaya-Russia",
-    "population": {
-      "1850": 2700,
-      "1897": 6140,
-      "1900": 6350
-    }
-  },
-  "Tbilisskaya Iron Age Site-Russia": {
-    "name": "Tbilisskaya Iron Age Site",
-    "other_names": [
-      "Tbilisskaya Iron Age Site"
-    ],
-    "coords": [
-      45.3707,
-      40.1873
-    ],
-    "country": "Russia",
-    "key": "Tbilisskaya-Russia",
-    "population": {
-      "1": 1150,
-      "-300": 950
-    }
-  },
-  "Tbilisskaya-Russia": {
-    "name": "Tbilisskaya",
-    "other_names": [
-      "Тбилисская",
-      "Тифлисская"
-    ],
-    "coords": [
-      45.3667,
-      40.1833
-    ],
-    "country": "Russia",
-    "key": "Tbilisskaya-Russia",
-    "population": {
-      "1850": 2500,
-      "1897": 5890,
-      "1900": 6100
-    }
-  },
-  "Kazanskaya Iron Age Site-Russia": {
-    "name": "Kazanskaya Iron Age Site",
-    "other_names": [
-      "Kazanskaya Iron Age Site"
-    ],
-    "coords": [
-      45.4207,
-      40.4373
-    ],
-    "country": "Russia",
-    "key": "Kazanskaya-Russia",
-    "population": {
-      "1": 1250,
-      "-300": 1050
-    }
-  },
-  "Kazanskaya-Russia": {
-    "name": "Kazanskaya",
-    "other_names": [
-      "Казанская",
-      "Казанское городище"
-    ],
-    "coords": [
-      45.4167,
-      40.4333
-    ],
-    "country": "Russia",
-    "key": "Kazanskaya-Russia",
-    "population": {
-      "1850": 2800,
-      "1897": 6320,
-      "1900": 6550
-    }
-  },
-  "Kavkazskaya Iron Age Site-Russia": {
-    "name": "Kavkazskaya Iron Age Site",
-    "other_names": [
-      "Kavkazskaya Iron Age Site"
-    ],
-    "coords": [
-      45.4373,
-      40.5873
-    ],
-    "country": "Russia",
-    "key": "Kavkazskaya-Russia",
-    "population": {
-      "-300": 1000
-    }
-  },
-  "Kavkazskaya-Russia": {
-    "name": "Kavkazskaya",
-    "other_names": [
-      "Кавказская",
-      "Кропоткин",
-      "Романовский хутор"
-    ],
-    "coords": [
-      45.4333,
-      40.5833
-    ],
-    "country": "Russia",
-    "key": "Kavkazskaya-Russia",
-    "population": {
-      "1800": 1200,
-      "1850": 3200,
-      "1897": 11420,
-      "1900": 12200
-    }
-  },
-  "Temizhbekskaya Iron Age Site-Russia": {
-    "name": "Temizhbekskaya Iron Age Site",
-    "other_names": [
-      "Temizhbekskaya Iron Age Site"
-    ],
-    "coords": [
-      45.454,
-      40.8707
-    ],
-    "country": "Russia",
-    "key": "Temizhbekskaya-Russia",
-    "population": {
-      "-300": 900
-    }
-  },
-  "Temizhbekskaya-Russia": {
-    "name": "Temizhbekskaya",
-    "other_names": [
-      "Темижбекская"
-    ],
-    "coords": [
-      45.45,
-      40.8667
-    ],
-    "country": "Russia",
-    "key": "Temizhbekskaya-Russia",
-    "population": {
-      "1800": 1100,
-      "1850": 2600,
-      "1897": 5640,
-      "1900": 5850
-    }
-  },
-  "Prochnookopskaya Iron Age Site-Russia": {
-    "name": "Prochnookopskaya Iron Age Site",
-    "other_names": [
-      "Prochnookopskaya Iron Age Site"
-    ],
-    "coords": [
-      45.054,
-      41.1373
-    ],
-    "country": "Russia",
-    "key": "Prochnookopskaya-Russia",
-    "population": {
-      "-300": 850
-    }
-  },
-  "Prochnookopskaya-Russia": {
-    "name": "Prochnookopskaya",
-    "other_names": [
-      "Прочноокопская"
-    ],
-    "coords": [
-      45.05,
-      41.1333
-    ],
-    "country": "Russia",
-    "key": "Prochnookopskaya-Russia",
-    "population": {
-      "1800": 1250,
-      "1850": 2900,
-      "1897": 5820,
-      "1900": 6050
-    }
-  },
-  "Ulyap Iron Age Site-Russia": {
-    "name": "Ulyap Iron Age Site",
-    "other_names": [
-      "Ulyap Iron Age Site"
-    ],
-    "coords": [
-      45.054,
-      39.8873
-    ],
-    "country": "Russia",
-    "key": "Ulyap-Russia",
-    "population": {
-      "-500": 1500,
-      "-300": 1800
-    }
-  },
-  "Ulyap-Russia": {
-    "name": "Ulyap",
-    "other_names": [
-      "Уляп",
-      "Ульский аул",
-      "Ульские курганы"
-    ],
-    "coords": [
-      45.05,
-      39.8833
-    ],
-    "country": "Russia",
-    "key": "Ulyap-Russia",
-    "population": {
-      "1897": 2180,
-      "1900": 2260
-    }
-  },
-  "Nizhniy Arkhyz-Russia": {
-    "name": "Nizhniy Arkhyz",
-    "other_names": [
-      "Нижне-Архызское городище",
-      "Аланская митрополия"
-    ],
-    "coords": [
-      43.6847,
-      41.4758
-    ],
-    "country": "Russia",
-    "key": "Nizhniy Arkhyz-Russia",
-    "population": {
-      "800": 1800,
-      "1000": 8000,
-      "1200": 6500,
-      "1400": 400
-    }
-  },
-  "Khumara Medieval Gorodishche-Russia": {
-    "name": "Khumara Medieval Gorodishche",
-    "other_names": [
-      "Khumara Medieval Gorodishche"
-    ],
-    "coords": [
-      43.8734,
-      41.9151
-    ],
-    "country": "Russia",
-    "key": "Khumara-Russia",
-    "population": {
-      "800": 4500,
-      "1000": 3800,
-      "1200": 2500
-    }
-  },
-  "Khumara-Russia": {
-    "name": "Khumara",
-    "other_names": [
-      "Хумаринское городище",
-      "Хумара"
-    ],
-    "coords": [
-      43.8694,
-      41.9111
-    ],
-    "country": "Russia",
-    "key": "Khumara-Russia",
-    "population": {
-      "1850": 750,
-      "1897": 1120,
-      "1900": 1170
-    }
-  },
-  "Shoana Medieval Gorodishche-Russia": {
-    "name": "Shoana Medieval Gorodishche",
-    "other_names": [
-      "Shoana Medieval Gorodishche"
-    ],
-    "coords": [
-      43.8068,
-      41.8984
-    ],
-    "country": "Russia",
-    "key": "Shoana-Russia",
-    "population": {
-      "800": 950,
-      "1000": 1800,
-      "1200": 1500
-    }
-  },
-  "Shoana-Russia": {
-    "name": "Shoana",
-    "other_names": [
-      "Шоанинское городище",
-      "Шоана",
-      "Коста-Хетагурово"
-    ],
-    "coords": [
-      43.8028,
-      41.8944
-    ],
-    "country": "Russia",
-    "key": "Shoana-Russia",
-    "population": {
-      "1897": 1450,
-      "1900": 1510
-    }
-  },
-  "Sentinsky Medieval Gorodishche-Russia": {
-    "name": "Sentinsky Medieval Gorodishche",
-    "other_names": [
-      "Sentinsky Medieval Gorodishche"
-    ],
-    "coords": [
-      43.6373,
-      41.8707
-    ],
-    "country": "Russia",
-    "key": "Sentinsky-Russia",
-    "population": {
-      "800": 900,
-      "1000": 1700,
-      "1200": 1400
-    }
-  },
-  "Sentinsky-Russia": {
-    "name": "Sentinsky",
-    "other_names": [
-      "Сентинское городище",
-      "Нижняя Теберда"
-    ],
-    "coords": [
-      43.6333,
-      41.8667
-    ],
-    "country": "Russia",
-    "key": "Sentinsky-Russia",
-    "population": {
-      "1897": 1280,
-      "1900": 1330
-    }
-  },
-  "Kyafar-Russia": {
-    "name": "Kyafar",
-    "other_names": [
-      "Кяфарское городище",
-      "Кяфар"
-    ],
-    "coords": [
-      43.7667,
-      41.3667
-    ],
-    "country": "Russia",
-    "key": "Kyafar-Russia",
-    "population": {
-      "800": 1200,
-      "1000": 3200,
-      "1200": 2600
-    }
-  },
-  "Ilichevskoye-Russia": {
-    "name": "Ilichevskoye",
-    "other_names": [
-      "Ильичевское городище"
-    ],
-    "coords": [
-      44.1333,
-      41.35
-    ],
-    "country": "Russia",
-    "key": "Ilichevskoye-Russia",
-    "population": {
-      "1000": 2400,
-      "1200": 2800
-    }
-  },
-  "Rim-Gora Iron Age Site-Russia": {
-    "name": "Rim-Gora Iron Age Site",
-    "other_names": [
-      "Rim-Gora Iron Age Site"
-    ],
-    "coords": [
-      43.9429,
-      42.5401
-    ],
-    "country": "Russia",
-    "key": "Rim-Gora-Russia",
-    "population": {
-      "-500": 500
-    }
-  },
-  "Rim-Gora-Russia": {
-    "name": "Rim-Gora",
-    "other_names": [
-      "Рим-Гора",
-      "Рим-Горское городище"
-    ],
-    "coords": [
-      43.9389,
-      42.5361
-    ],
-    "country": "Russia",
-    "key": "Rim-Gora-Russia",
-    "population": {
-      "600": 2200,
-      "1000": 4200,
-      "1200": 3800
-    }
-  },
-  "Gornoye Ekho-Russia": {
-    "name": "Gornoye Ekho",
-    "other_names": [
-      "Горное Эхо"
-    ],
-    "coords": [
-      43.9,
-      42.7
-    ],
-    "country": "Russia",
-    "key": "Gornoye Ekho-Russia",
-    "population": {
-      "600": 850,
+      "850": 1190,
       "1000": 1400,
-      "1200": 1100
-    }
+      "1150": 1260
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Nizhniy Dzhulat-Russia": {
-    "name": "Nizhniy Dzhulat",
+  "Ardon-Russia": {
+    "key": "Ardon-Russia",
+    "name": "Ardon",
     "other_names": [
-      "Нижний Джулат",
-      "Джулат"
+      "Ардон",
+      "Ардонская"
     ],
     "coords": [
-      43.5833,
-      44.05
+      43.175,
+      44.2972
     ],
     "country": "Russia",
-    "key": "Nizhniy Dzhulat-Russia",
     "population": {
-      "600": 2000,
-      "1000": 5000,
-      "1200": 5500,
-      "1350": 7000,
-      "1400": 1200
-    }
-  },
-  "Verkhniy Dzhulat-Russia": {
-    "name": "Verkhniy Dzhulat",
-    "other_names": [
-      "Верхний Джулат",
-      "Татартуп"
-    ],
-    "coords": [
-      43.2583,
-      44.1917
-    ],
-    "country": "Russia",
-    "key": "Verkhniy Dzhulat-Russia",
-    "population": {
-      "800": 2500,
-      "1000": 6000,
-      "1200": 7500,
-      "1350": 10000,
-      "1400": 1500
-    }
-  },
-  "Zmeyskaya Medieval Gorodishche-Russia": {
-    "name": "Zmeyskaya Medieval Gorodishche",
-    "other_names": [
-      "Zmeyskaya Medieval Gorodishche"
-    ],
-    "coords": [
-      43.3373,
-      44.154
-    ],
-    "country": "Russia",
-    "key": "Zmeyskaya-Russia",
-    "population": {
-      "1000": 2800,
-      "1200": 3100
-    }
-  },
-  "Zmeyskaya-Russia": {
-    "name": "Zmeyskaya",
-    "other_names": [
-      "Змейская"
-    ],
-    "coords": [
-      43.3333,
-      44.15
-    ],
-    "country": "Russia",
-    "key": "Zmeyskaya-Russia",
-    "population": {
+      "1800": 1408,
       "1850": 1600,
-      "1897": 3890,
-      "1900": 4050
-    }
+      "1858": 1520
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Dargavs-Russia": {
-    "name": "Dargavs",
+  "Armavir-Russia": {
+    "key": "Armavir-Russia",
+    "name": "Armavir",
     "other_names": [
-      "Даргавс",
-      "Дæргъæвс"
+      "Армавир",
+      "Армянский аул"
     ],
     "coords": [
-      42.8411,
-      44.4447
+      44.9892,
+      41.1233
     ],
     "country": "Russia",
-    "key": "Dargavs-Russia",
     "population": {
-      "1000": 600,
-      "1400": 1400,
-      "1700": 1800,
-      "1800": 1300,
-      "1897": 720,
-      "1900": 700
-    }
-  },
-  "Saniba-Russia": {
-    "name": "Saniba",
-    "other_names": [
-      "Саниба"
-    ],
-    "coords": [
-      42.8667,
-      44.5
-    ],
-    "country": "Russia",
-    "key": "Saniba-Russia",
-    "population": {
-      "1200": 450,
-      "1400": 850,
-      "1700": 1100,
-      "1800": 850,
-      "1897": 580,
-      "1900": 570
-    }
-  },
-  "Tsmiti-Russia": {
-    "name": "Tsmiti",
-    "other_names": [
-      "Цмити",
-      "Фиагдон"
-    ],
-    "coords": [
-      42.8333,
-      44.3
-    ],
-    "country": "Russia",
-    "key": "Tsmiti-Russia",
-    "population": {
-      "1000": 550,
-      "1400": 1100,
-      "1700": 1450,
-      "1800": 1100,
-      "1897": 690,
-      "1900": 680
-    }
-  },
-  "Lats-Russia": {
-    "name": "Lats",
-    "other_names": [
-      "Лац"
-    ],
-    "coords": [
-      42.8444,
-      44.3167
-    ],
-    "country": "Russia",
-    "key": "Lats-Russia",
-    "population": {
-      "1200": 420,
-      "1400": 780,
-      "1700": 1050,
-      "1800": 800,
-      "1897": 510,
-      "1900": 500
-    }
-  },
-  "Dzivgis-Russia": {
-    "name": "Dzivgis",
-    "other_names": [
-      "Дзивгис"
-    ],
-    "coords": [
-      42.8667,
-      44.3333
-    ],
-    "country": "Russia",
-    "key": "Dzivgis-Russia",
-    "population": {
-      "1200": 380,
-      "1400": 700,
-      "1700": 950,
-      "1800": 720,
-      "1897": 460,
-      "1900": 450
-    }
-  },
-  "Nuzal Medieval Gorodishche-Russia": {
-    "name": "Nuzal Medieval Gorodishche",
-    "other_names": [
-      "Nuzal Medieval Gorodishche"
-    ],
-    "coords": [
-      42.8207,
-      44.0207
-    ],
-    "country": "Russia",
-    "key": "Nuzal-Russia",
-    "population": {
-      "1000": 500,
-      "1300": 850
-    }
-  },
-  "Nuzal-Russia": {
-    "name": "Nuzal",
-    "other_names": [
-      "Нузал"
-    ],
-    "coords": [
-      42.8167,
-      44.0167
-    ],
-    "country": "Russia",
-    "key": "Nuzal-Russia",
-    "population": {
-      "1700": 950,
-      "1800": 750,
-      "1897": 490,
-      "1900": 480
-    }
-  },
-  "Zaramag-Russia": {
-    "name": "Zaramag",
-    "other_names": [
-      "Зарамаг"
-    ],
-    "coords": [
-      42.7,
-      43.9833
-    ],
-    "country": "Russia",
-    "key": "Zaramag-Russia",
-    "population": {
-      "1200": 550,
-      "1400": 950,
-      "1700": 1350,
-      "1800": 1100,
-      "1897": 780,
-      "1900": 760
-    }
-  },
-  "Nar-Russia": {
-    "name": "Nar",
-    "other_names": [
-      "Нар"
-    ],
-    "coords": [
-      42.6833,
-      44.0167
-    ],
-    "country": "Russia",
-    "key": "Nar-Russia",
-    "population": {
-      "1200": 450,
-      "1400": 800,
-      "1700": 1100,
-      "1800": 900,
-      "1897": 640,
-      "1900": 630
-    }
-  },
-  "Zadalesk-Russia": {
-    "name": "Zadalesk",
-    "other_names": [
-      "Задалеск",
-      "Мацута"
-    ],
-    "coords": [
-      42.9333,
-      43.7833
-    ],
-    "country": "Russia",
-    "key": "Zadalesk-Russia",
-    "population": {
-      "1000": 500,
-      "1400": 950,
-      "1700": 1250,
-      "1800": 980,
-      "1897": 670,
-      "1900": 660
-    }
-  },
-  "Galiat-Russia": {
-    "name": "Galiat",
-    "other_names": [
-      "Галиат",
-      "Камунта"
-    ],
-    "coords": [
-      42.9,
-      43.85
-    ],
-    "country": "Russia",
-    "key": "Galiat-Russia",
-    "population": {
-      "1000": 650,
-      "1400": 1200,
-      "1700": 1550,
-      "1800": 1200,
-      "1897": 820,
-      "1900": 800
-    }
-  },
-  "Kart-Dzhurt-Russia": {
-    "name": "Kart-Dzhurt",
-    "other_names": [
-      "Карт-Джурт"
-    ],
-    "coords": [
-      43.55,
-      42.0667
-    ],
-    "country": "Russia",
-    "key": "Kart-Dzhurt-Russia",
-    "population": {
-      "1400": 850,
-      "1700": 1650,
-      "1800": 2500,
-      "1850": 3200,
-      "1897": 3920,
-      "1900": 4100
-    }
-  },
-  "Uchkulan-Russia": {
-    "name": "Uchkulan",
-    "other_names": [
-      "Учкулан"
-    ],
-    "coords": [
-      43.4667,
-      42.1
-    ],
-    "country": "Russia",
-    "key": "Uchkulan-Russia",
-    "population": {
-      "1400": 950,
-      "1700": 1900,
-      "1800": 2900,
-      "1850": 3800,
-      "1897": 5420,
-      "1900": 5650
-    }
-  },
-  "Khurzuk-Russia": {
-    "name": "Khurzuk",
-    "other_names": [
-      "Хурзук"
-    ],
-    "coords": [
-      43.45,
-      42.1833
-    ],
-    "country": "Russia",
-    "key": "Khurzuk-Russia",
-    "population": {
-      "1400": 800,
-      "1700": 1600,
-      "1800": 2400,
-      "1850": 3300,
-      "1897": 4910,
-      "1900": 5120
-    }
-  },
-  "Daut-Russia": {
-    "name": "Daut",
-    "other_names": [
-      "Даут"
-    ],
-    "coords": [
-      43.4167,
-      41.9333
-    ],
-    "country": "Russia",
-    "key": "Daut-Russia",
-    "population": {
-      "1600": 450,
-      "1700": 700,
-      "1800": 950,
-      "1850": 1150,
-      "1897": 1480,
-      "1900": 1540
-    }
-  },
-  "Teberda-Russia": {
-    "name": "Teberda",
-    "other_names": [
-      "Теберда"
-    ],
-    "coords": [
-      43.45,
-      41.7333
-    ],
-    "country": "Russia",
-    "key": "Teberda-Russia",
-    "population": {
-      "1700": 650,
-      "1800": 900,
-      "1850": 1200,
-      "1897": 1680,
-      "1900": 1760
-    }
-  },
-  "Zelenchukskaya-Russia": {
-    "name": "Zelenchukskaya",
-    "other_names": [
-      "Зеленчукская"
-    ],
-    "coords": [
-      43.8667,
-      41.5833
-    ],
-    "country": "Russia",
-    "key": "Zelenchukskaya-Russia",
-    "population": {
-      "1859": 2400,
-      "1897": 6850,
-      "1900": 7150
-    }
-  },
-  "Storozhevaya-Russia": {
-    "name": "Storozhevaya",
-    "other_names": [
-      "Сторожевая"
-    ],
-    "coords": [
-      43.8833,
-      41.45
-    ],
-    "country": "Russia",
-    "key": "Storozhevaya-Russia",
-    "population": {
-      "1859": 2100,
-      "1897": 5640,
-      "1900": 5880
-    }
-  },
-  "Kardonikskaya-Russia": {
-    "name": "Kardonikskaya",
-    "other_names": [
-      "Кардоникская"
-    ],
-    "coords": [
-      43.85,
-      41.7167
-    ],
-    "country": "Russia",
-    "key": "Kardonikskaya-Russia",
-    "population": {
-      "1859": 2200,
-      "1897": 5920,
-      "1900": 6180
-    }
-  },
-  "Pregradnaya-Russia": {
-    "name": "Pregradnaya",
-    "other_names": [
-      "Преградная"
-    ],
-    "coords": [
-      43.95,
-      41.1833
-    ],
-    "country": "Russia",
-    "key": "Pregradnaya-Russia",
-    "population": {
-      "1860": 1800,
-      "1897": 4380,
-      "1900": 4560
-    }
-  },
-  "Batalpashinsk-Russia": {
-    "name": "Batalpashinsk",
-    "other_names": [
-      "Баталпашинск",
-      "Черкесск",
-      "Баталпашинская"
-    ],
-    "coords": [
-      44.2233,
-      42.0578
-    ],
-    "country": "Russia",
-    "key": "Batalpashinsk-Russia",
-    "population": {
-      "1825": 1900,
-      "1850": 3600,
-      "1897": 11473,
-      "1900": 12100
-    }
-  },
-  "Elburgan-Russia": {
-    "name": "Elburgan",
-    "other_names": [
-      "Эльбурган",
-      "Бибердовский"
-    ],
-    "coords": [
-      44.0167,
-      41.8833
-    ],
-    "country": "Russia",
-    "key": "Elburgan-Russia",
-    "population": {
-      "1700": 950,
-      "1800": 1250,
-      "1850": 1350,
-      "1897": 1680,
-      "1900": 1750
-    }
-  },
-  "Inzhich-Chukun-Russia": {
-    "name": "Inzhich-Chukun",
-    "other_names": [
-      "Инжич-Чукун",
-      "Лоовско-Зеленчукский"
-    ],
-    "coords": [
-      44.0333,
-      41.7833
-    ],
-    "country": "Russia",
-    "key": "Inzhich-Chukun-Russia",
-    "population": {
-      "1700": 900,
-      "1800": 1150,
-      "1850": 1250,
-      "1897": 1540,
-      "1900": 1600
-    }
-  },
-  "Kubina-Russia": {
-    "name": "Kubina",
-    "other_names": [
-      "Кубина",
-      "Лоовско-Кубанский"
-    ],
-    "coords": [
-      44.0667,
-      41.9667
-    ],
-    "country": "Russia",
-    "key": "Kubina-Russia",
-    "population": {
-      "1700": 1050,
-      "1800": 1350,
-      "1850": 1450,
-      "1897": 1820,
-      "1900": 1890
-    }
-  },
-  "Psyzh-Russia": {
-    "name": "Psyzh",
-    "other_names": [
-      "Псыж",
-      "Дударковский"
-    ],
-    "coords": [
-      44.2333,
-      42.0167
-    ],
-    "country": "Russia",
-    "key": "Psyzh-Russia",
-    "population": {
-      "1700": 1100,
-      "1800": 1400,
-      "1850": 1550,
-      "1897": 1960,
-      "1900": 2040
-    }
-  },
-  "Krasnyy Vostok-Russia": {
-    "name": "Krasnyy Vostok",
-    "other_names": [
-      "Красный Восток",
-      "Кумско-Лоовский"
-    ],
-    "coords": [
-      43.9667,
-      42.3333
-    ],
-    "country": "Russia",
-    "key": "Krasnyy Vostok-Russia",
-    "population": {
-      "1700": 1150,
-      "1800": 1500,
-      "1850": 1750,
-      "1897": 2340,
-      "1900": 2440
-    }
-  },
-  "Verkhnyaya Balkariya-Russia": {
-    "name": "Verkhnyaya Balkariya",
-    "other_names": [
-      "Верхняя Балкария",
-      "Уллу Малкъар",
-      "Кюннюм"
-    ],
-    "coords": [
-      43.125,
-      43.4583
-    ],
-    "country": "Russia",
-    "key": "Verkhnyaya Balkariya-Russia",
-    "population": {
-      "1000": 1200,
-      "1400": 1800,
-      "1700": 2200,
-      "1800": 2400,
-      "1850": 2700,
-      "1897": 3150,
-      "1900": 3280
-    }
-  },
-  "Bezengi-Russia": {
-    "name": "Bezengi",
-    "other_names": [
-      "Безенги"
-    ],
-    "coords": [
-      43.2167,
-      43.2833
-    ],
-    "country": "Russia",
-    "key": "Bezengi-Russia",
-    "population": {
-      "1400": 650,
-      "1700": 950,
-      "1800": 1150,
-      "1850": 1300,
-      "1897": 1580,
-      "1900": 1640
-    }
-  },
-  "Khulam-Russia": {
-    "name": "Khulam",
-    "other_names": [
-      "Хулам"
-    ],
-    "coords": [
-      43.25,
-      43.3167
-    ],
-    "country": "Russia",
-    "key": "Khulam-Russia",
-    "population": {
-      "1400": 750,
-      "1700": 1100,
-      "1800": 1350,
-      "1850": 1550,
-      "1897": 1890,
-      "1900": 1970
-    }
-  },
-  "Bylym Bronze Age Site-Russia": {
-    "name": "Bylym Bronze Age Site",
-    "other_names": [
-      "Bylym Bronze Age Site"
-    ],
-    "coords": [
-      43.454,
-      43.0373
-    ],
-    "country": "Russia",
-    "key": "Bylym-Russia",
-    "population": {
-      "-1500": 320
-    }
-  },
-  "Bylym-Russia": {
-    "name": "Bylym",
-    "other_names": [
-      "Былым"
-    ],
-    "coords": [
-      43.45,
-      43.0333
-    ],
-    "country": "Russia",
-    "key": "Bylym-Russia",
-    "population": {
-      "1400": 550,
-      "1700": 850,
-      "1800": 1050,
-      "1897": 1340,
-      "1900": 1400
-    }
-  },
-  "Verkhniy Baksan Medieval Gorodishche-Russia": {
-    "name": "Verkhniy Baksan Medieval Gorodishche",
-    "other_names": [
-      "Verkhniy Baksan Medieval Gorodishche"
-    ],
-    "coords": [
-      43.3151,
-      42.779
-    ],
-    "country": "Russia",
-    "key": "Verkhniy Baksan-Russia",
-    "population": {
-      "1200": 650
-    }
-  },
-  "Verkhniy Baksan-Russia": {
-    "name": "Verkhniy Baksan",
-    "other_names": [
-      "Верхний Баксан",
-      "Урусбиево"
-    ],
-    "coords": [
-      43.3111,
-      42.775
-    ],
-    "country": "Russia",
-    "key": "Verkhniy Baksan-Russia",
-    "population": {
-      "1700": 1200,
-      "1800": 1500,
-      "1850": 1850,
-      "1897": 2420,
-      "1900": 2520
-    }
-  },
-  "Verkhniy Chegem Medieval Gorodishche-Russia": {
-    "name": "Verkhniy Chegem Medieval Gorodishche",
-    "other_names": [
-      "Verkhniy Chegem Medieval Gorodishche"
-    ],
-    "coords": [
-      43.2457,
-      43.1457
-    ],
-    "country": "Russia",
-    "key": "Verkhniy Chegem-Russia",
-    "population": {
-      "1200": 750
-    }
-  },
-  "Verkhniy Chegem-Russia": {
-    "name": "Verkhniy Chegem",
-    "other_names": [
-      "Верхний Чегем",
-      "Эль-Тюбю"
-    ],
-    "coords": [
-      43.2417,
-      43.1417
-    ],
-    "country": "Russia",
-    "key": "Verkhniy Chegem-Russia",
-    "population": {
-      "1700": 1400,
-      "1800": 1750,
-      "1850": 2200,
-      "1897": 3060,
-      "1900": 3180
-    }
-  },
-  "Kyondelen Bronze Age Site-Russia": {
-    "name": "Kyondelen Bronze Age Site",
-    "other_names": [
-      "Kyondelen Bronze Age Site"
-    ],
-    "coords": [
-      43.604,
-      43.1707
-    ],
-    "country": "Russia",
-    "key": "Kyondelen-Russia",
-    "population": {
-      "-1000": 400
-    }
-  },
-  "Kyondelen-Russia": {
-    "name": "Kyondelen",
-    "other_names": [
-      "Кёнделен",
-      "Гунделен"
-    ],
-    "coords": [
-      43.6,
-      43.1667
-    ],
-    "country": "Russia",
-    "key": "Kyondelen-Russia",
-    "population": {
-      "1700": 1100,
-      "1800": 1550,
-      "1850": 2100,
-      "1897": 2980,
-      "1900": 3100
-    }
-  },
-  "Khabaz-Russia": {
-    "name": "Khabaz",
-    "other_names": [
-      "Хабаз"
-    ],
-    "coords": [
-      43.6833,
-      42.9
-    ],
-    "country": "Russia",
-    "key": "Khabaz-Russia",
-    "population": {
-      "1700": 650,
-      "1800": 900,
-      "1850": 1150,
-      "1897": 1520,
-      "1900": 1580
-    }
+      "1800": 2640,
+      "1850": 3000,
+      "1858": 2850
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Baksan-Russia": {
+    "key": "Baksan-Russia",
     "name": "Baksan",
     "other_names": [
       "Баксан",
@@ -2134,483 +228,62 @@
       43.5333
     ],
     "country": "Russia",
-    "key": "Baksan-Russia",
     "population": {
       "1600": 2200,
       "1700": 3200,
       "1800": 3800,
-      "1850": 3400,
-      "1897": 5420,
-      "1900": 5650
-    }
+      "1850": 3400
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Kyzburun-Russia": {
-    "name": "Kyzburun",
+  "Bata Classical Site-Russia": {
+    "key": "Bata Classical Site-Russia",
+    "name": "Bata Classical Site",
     "other_names": [
-      "Кызбурун",
-      "Баксаненок"
+      "Bata Classical Site"
     ],
     "coords": [
-      43.6944,
-      43.6111
+      44.7319,
+      37.7766
     ],
     "country": "Russia",
-    "key": "Kyzburun-Russia",
     "population": {
-      "1600": 1300,
-      "1700": 2000,
-      "1800": 2400,
-      "1850": 2200,
-      "1897": 3530,
-      "1900": 3680
-    }
+      "-300": 1800,
+      "1": 1500,
+      "150": 1600,
+      "200": 1650,
+      "350": 1750,
+      "400": 1800
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Shalushka-Russia": {
-    "name": "Shalushka",
+  "Batalpashinsk-Russia": {
+    "key": "Batalpashinsk-Russia",
+    "name": "Batalpashinsk",
     "other_names": [
-      "Шалушка"
+      "Баталпашинск",
+      "Черкесск",
+      "Баталпашинская"
     ],
     "coords": [
-      43.5333,
-      43.5833
+      44.2233,
+      42.0578
     ],
     "country": "Russia",
-    "key": "Shalushka-Russia",
     "population": {
-      "1700": 950,
-      "1800": 1250,
-      "1850": 1450,
-      "1897": 2180,
-      "1900": 2270
-    }
-  },
-  "Nartan-Russia": {
-    "name": "Nartan",
-    "other_names": [
-      "Нартан",
-      "Клишбиево"
-    ],
-    "coords": [
-      43.5167,
-      43.6833
-    ],
-    "country": "Russia",
-    "key": "Nartan-Russia",
-    "population": {
-      "1700": 1100,
-      "1800": 1450,
-      "1850": 1700,
-      "1897": 2540,
-      "1900": 2650
-    }
-  },
-  "Kenzhe-Russia": {
-    "name": "Kenzhe",
-    "other_names": [
-      "Кенже",
-      "Касаево"
-    ],
-    "coords": [
-      43.4833,
-      43.55
-    ],
-    "country": "Russia",
-    "key": "Kenzhe-Russia",
-    "population": {
-      "1700": 850,
-      "1800": 1150,
-      "1850": 1350,
-      "1897": 1960,
-      "1900": 2040
-    }
-  },
-  "Chegem-Russia": {
-    "name": "Chegem",
-    "other_names": [
-      "Чегем",
-      "Чегем I-II",
-      "Куденетово"
-    ],
-    "coords": [
-      43.5667,
-      43.5833
-    ],
-    "country": "Russia",
-    "key": "Chegem-Russia",
-    "population": {
-      "1600": 1400,
-      "1700": 2100,
-      "1800": 2600,
-      "1850": 2500,
-      "1897": 3840,
-      "1900": 4000
-    }
-  },
-  "Urvan-Russia": {
-    "name": "Urvan",
-    "other_names": [
-      "Урвань",
-      "Мисостово"
-    ],
-    "coords": [
-      43.5167,
-      43.7667
-    ],
-    "country": "Russia",
-    "key": "Urvan-Russia",
-    "population": {
-      "1600": 1100,
-      "1700": 1650,
-      "1800": 2050,
-      "1850": 1950,
-      "1897": 2890,
-      "1900": 3010
-    }
-  },
-  "Staryy Cherek-Russia": {
-    "name": "Staryy Cherek",
-    "other_names": [
-      "Старый Черек",
-      "Докшукино"
-    ],
-    "coords": [
-      43.5167,
-      43.85
-    ],
-    "country": "Russia",
-    "key": "Staryy Cherek-Russia",
-    "population": {
-      "1600": 1200,
-      "1700": 1800,
-      "1800": 2200,
-      "1850": 2100,
-      "1897": 3120,
-      "1900": 3250
-    }
-  },
-  "Kakhun-Russia": {
-    "name": "Kakhun",
-    "other_names": [
-      "Кахун"
-    ],
-    "coords": [
-      43.5833,
-      43.8833
-    ],
-    "country": "Russia",
-    "key": "Kakhun-Russia",
-    "population": {
-      "1700": 950,
-      "1800": 1300,
-      "1850": 1550,
-      "1897": 2260,
-      "1900": 2350
-    }
-  },
-  "Psygansu-Russia": {
-    "name": "Psygansu",
-    "other_names": [
-      "Псыгансу"
-    ],
-    "coords": [
-      43.4333,
-      43.8167
-    ],
-    "country": "Russia",
-    "key": "Psygansu-Russia",
-    "population": {
-      "1700": 1050,
-      "1800": 1400,
-      "1850": 1650,
-      "1897": 2410,
-      "1900": 2510
-    }
-  },
-  "Terekskoye-Russia": {
-    "name": "Terekskoye",
-    "other_names": [
-      "Терекское",
-      "Малая Кабарда"
-    ],
-    "coords": [
-      43.5833,
-      44.15
-    ],
-    "country": "Russia",
-    "key": "Terekskoye-Russia",
-    "population": {
-      "1600": 1400,
-      "1700": 2100,
-      "1800": 2400,
-      "1850": 1900,
-      "1897": 2680,
-      "1900": 2790
-    }
-  },
-  "Malka-Russia": {
-    "name": "Malka",
-    "other_names": [
-      "Малка",
-      "Ашабово"
-    ],
-    "coords": [
-      43.8,
-      43.3167
-    ],
-    "country": "Russia",
-    "key": "Malka-Russia",
-    "population": {
-      "1700": 1250,
-      "1800": 1650,
-      "1850": 1850,
-      "1897": 2790,
-      "1900": 2900
-    }
-  },
-  "Sarmakovo-Russia": {
-    "name": "Sarmakovo",
-    "other_names": [
-      "Сармаково",
-      "Бабуково"
-    ],
-    "coords": [
-      43.7667,
-      43.2
-    ],
-    "country": "Russia",
-    "key": "Sarmakovo-Russia",
-    "population": {
-      "1700": 1100,
-      "1800": 1500,
-      "1850": 1750,
-      "1897": 2620,
-      "1900": 2730
-    }
-  },
-  "Kamennomostskoye Bronze Age Site-Russia": {
-    "name": "Kamennomostskoye Bronze Age Site",
-    "other_names": [
-      "Kamennomostskoye Bronze Age Site"
-    ],
-    "coords": [
-      43.7373,
-      43.254
-    ],
-    "country": "Russia",
-    "key": "Kamennomostskoye-Russia",
-    "population": {
-      "-1000": 450
-    }
-  },
-  "Kamennomostskoye-Russia": {
-    "name": "Kamennomostskoye",
-    "other_names": [
-      "Каменномостское",
-      "Кармово"
-    ],
-    "coords": [
-      43.7333,
-      43.25
-    ],
-    "country": "Russia",
-    "key": "Kamennomostskoye-Russia",
-    "population": {
-      "1700": 1150,
-      "1800": 1550,
-      "1850": 1800,
-      "1897": 2710,
-      "1900": 2820
-    }
-  },
-  "Takhtamukay-Russia": {
-    "name": "Takhtamukay",
-    "other_names": [
-      "Тахтамукай",
-      "Энем"
-    ],
-    "coords": [
-      44.9214,
-      38.9958
-    ],
-    "country": "Russia",
-    "key": "Takhtamukay-Russia",
-    "population": {
-      "1700": 2200,
-      "1800": 3200,
-      "1850": 2800,
-      "1897": 3180,
-      "1900": 3310
-    }
-  },
-  "Ponezhukay-Russia": {
-    "name": "Ponezhukay",
-    "other_names": [
-      "Понежукай"
-    ],
-    "coords": [
-      44.8833,
-      39.3833
-    ],
-    "country": "Russia",
-    "key": "Ponezhukay-Russia",
-    "population": {
-      "1700": 1900,
-      "1800": 2800,
-      "1850": 2400,
-      "1897": 2760,
-      "1900": 2870
-    }
-  },
-  "Shendzhiy-Russia": {
-    "name": "Shendzhiy",
-    "other_names": [
-      "Шенджий"
-    ],
-    "coords": [
-      44.8833,
-      39.0667
-    ],
-    "country": "Russia",
-    "key": "Shendzhiy-Russia",
-    "population": {
-      "1700": 1600,
-      "1800": 2300,
-      "1850": 2000,
-      "1897": 2240,
-      "1900": 2330
-    }
-  },
-  "Afipsip-Russia": {
-    "name": "Afipsip",
-    "other_names": [
-      "Афипсип"
-    ],
-    "coords": [
-      44.9667,
-      38.8167
-    ],
-    "country": "Russia",
-    "key": "Afipsip-Russia",
-    "population": {
-      "1700": 1500,
-      "1800": 2100,
-      "1850": 1850,
-      "1897": 2080,
-      "1900": 2160
-    }
-  },
-  "Khakurinokhabl-Russia": {
-    "name": "Khakurinokhabl",
-    "other_names": [
-      "Хакуринохабль",
-      "Шовгеновский"
-    ],
-    "coords": [
-      45.0167,
-      40.0667
-    ],
-    "country": "Russia",
-    "key": "Khakurinokhabl-Russia",
-    "population": {
-      "1700": 1400,
-      "1800": 1900,
-      "1850": 1750,
-      "1897": 2340,
-      "1900": 2440
-    }
-  },
-  "Koshekhabl-Russia": {
-    "name": "Koshekhabl",
-    "other_names": [
-      "Кошехабль"
-    ],
-    "coords": [
-      44.8972,
-      40.5111
-    ],
-    "country": "Russia",
-    "key": "Koshekhabl-Russia",
-    "population": {
-      "1700": 1200,
-      "1800": 1600,
-      "1850": 1700,
-      "1897": 2280,
-      "1900": 2380
-    }
-  },
-  "Blechepsin-Russia": {
-    "name": "Blechepsin",
-    "other_names": [
-      "Блечепсин"
-    ],
-    "coords": [
-      44.8167,
-      40.4833
-    ],
-    "country": "Russia",
-    "key": "Blechepsin-Russia",
-    "population": {
-      "1700": 1100,
-      "1800": 1500,
-      "1850": 1650,
-      "1897": 2190,
-      "1900": 2280
-    }
-  },
-  "Khodz Iron Age Site-Russia": {
-    "name": "Khodz Iron Age Site",
-    "other_names": [
-      "Khodz Iron Age Site"
-    ],
-    "coords": [
-      44.5207,
-      40.7207
-    ],
-    "country": "Russia",
-    "key": "Khodz-Russia",
-    "population": {
-      "-500": 1100
-    }
-  },
-  "Khodz-Russia": {
-    "name": "Khodz",
-    "other_names": [
-      "Ходзь"
-    ],
-    "coords": [
-      44.5167,
-      40.7167
-    ],
-    "country": "Russia",
-    "key": "Khodz-Russia",
-    "population": {
-      "1700": 1400,
-      "1800": 1850,
-      "1850": 2000,
-      "1897": 2450,
-      "1900": 2550
-    }
-  },
-  "Khatukay-Russia": {
-    "name": "Khatukay",
-    "other_names": [
-      "Хатукай"
-    ],
-    "coords": [
-      45.1833,
-      39.6667
-    ],
-    "country": "Russia",
-    "key": "Khatukay-Russia",
-    "population": {
-      "1700": 1650,
-      "1800": 2300,
-      "1850": 1950,
-      "1897": 2120,
-      "1900": 2210
-    }
+      "1825": 1900,
+      "1850": 3600
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Belorechenskaya-Russia": {
+    "key": "Belorechenskaya-Russia",
     "name": "Belorechenskaya",
     "other_names": [
       "Белореченская",
@@ -2622,17 +295,1678 @@
       39.8667
     ],
     "country": "Russia",
-    "key": "Belorechenskaya-Russia",
     "population": {
       "1400": 3500,
+      "1550": 3350,
       "1700": 3200,
-      "1800": 3800,
-      "1862": 2400,
-      "1897": 6890,
-      "1900": 7200
-    }
+      "1800": 3800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Beslan-Russia": {
+    "key": "Beslan-Russia",
+    "name": "Beslan",
+    "other_names": [
+      "Беслан",
+      "Тулатово"
+    ],
+    "coords": [
+      43.1833,
+      44.5333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1320,
+      "1850": 1500,
+      "1858": 1425
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Bezengi-Russia": {
+    "key": "Bezengi-Russia",
+    "name": "Bezengi",
+    "other_names": [
+      "Безенги"
+    ],
+    "coords": [
+      43.2167,
+      43.2833
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 650,
+      "1550": 800,
+      "1700": 950,
+      "1800": 1150,
+      "1850": 1300
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Blechepsin-Russia": {
+    "key": "Blechepsin-Russia",
+    "name": "Blechepsin",
+    "other_names": [
+      "Блечепсин"
+    ],
+    "coords": [
+      44.8167,
+      40.4833
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1100,
+      "1800": 1500,
+      "1850": 1650
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Bogatyri / Sinyaya Balka-Russia": {
+    "key": "Bogatyri / Sinyaya Balka-Russia",
+    "name": "Bogatyri / Sinyaya Balka",
+    "other_names": [
+      "Bogatyri / Sinyaya Balka"
+    ],
+    "coords": [
+      45.35778,
+      37.10306
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Bylym Bronze Age Site-Russia": {
+    "key": "Bylym Bronze Age Site-Russia",
+    "name": "Bylym Bronze Age Site",
+    "other_names": [
+      "Bylym Bronze Age Site"
+    ],
+    "coords": [
+      43.454,
+      43.0373
+    ],
+    "country": "Russia",
+    "population": {
+      "-1800": 272,
+      "-1500": 320,
+      "-1200": 288
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Bylym-Russia": {
+    "key": "Bylym-Russia",
+    "name": "Bylym",
+    "other_names": [
+      "Былым"
+    ],
+    "coords": [
+      43.45,
+      43.0333
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 550,
+      "1550": 700,
+      "1700": 850,
+      "1800": 1050
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Chegem-Russia": {
+    "key": "Chegem-Russia",
+    "name": "Chegem",
+    "other_names": [
+      "Чегем",
+      "Чегем I-II",
+      "Куденетово"
+    ],
+    "coords": [
+      43.5667,
+      43.5833
+    ],
+    "country": "Russia",
+    "population": {
+      "1600": 1400,
+      "1700": 2100,
+      "1800": 2600,
+      "1850": 2500
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Constantinogorsk Fortress-Russia": {
+    "key": "Constantinogorsk Fortress-Russia",
+    "name": "Constantinogorsk Fortress",
+    "other_names": [
+      "Constantinogorsk Fortress"
+    ],
+    "coords": [
+      44.03855,
+      43.01909
+    ],
+    "country": "Russia",
+    "population": {
+      "1780": 1200,
+      "1795": 1200,
+      "1815": 1200,
+      "1858": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Dakhovskaya peshchera-Russia": {
+    "key": "Dakhovskaya peshchera-Russia",
+    "name": "Dakhovskaya peshchera",
+    "other_names": [
+      "Dakhovskaya peshchera"
+    ],
+    "coords": [
+      44.24787,
+      40.22203
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Dargavs-Russia": {
+    "key": "Dargavs-Russia",
+    "name": "Dargavs",
+    "other_names": [
+      "Даргавс",
+      "Дæргъæвс"
+    ],
+    "coords": [
+      42.8411,
+      44.4447
+    ],
+    "country": "Russia",
+    "population": {
+      "1000": 600,
+      "1150": 900,
+      "1275": 1150,
+      "1400": 1400,
+      "1550": 1600,
+      "1700": 1800,
+      "1800": 1300
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Daut-Russia": {
+    "key": "Daut-Russia",
+    "name": "Daut",
+    "other_names": [
+      "Даут"
+    ],
+    "coords": [
+      43.4167,
+      41.9333
+    ],
+    "country": "Russia",
+    "population": {
+      "1600": 450,
+      "1700": 700,
+      "1800": 950,
+      "1850": 1150
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Deguakskaya Polyana-Russia": {
+    "key": "Deguakskaya Polyana-Russia",
+    "name": "Deguakskaya Polyana",
+    "other_names": [
+      "Дегуакская Поляна"
+    ],
+    "coords": [
+      44.25,
+      40.1667
+    ],
+    "country": "Russia",
+    "population": {
+      "-2500": 400,
+      "-2000": 550
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Digora-Russia": {
+    "key": "Digora-Russia",
+    "name": "Digora",
+    "other_names": [
+      "Дигора",
+      "Вольно-Христиановское",
+      "Христиановское"
+    ],
+    "coords": [
+      43.1583,
+      44.1556
+    ],
+    "country": "Russia",
+    "population": {
+      "1802": 1584,
+      "1852": 1800,
+      "1858": 1710
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Dolinskoe poselenie-Russia": {
+    "key": "Dolinskoe poselenie-Russia",
+    "name": "Dolinskoe poselenie",
+    "other_names": [
+      "Dolinskoe poselenie"
+    ],
+    "coords": [
+      43.45842,
+      43.58054
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Dvoinaya Palaeolithic Camp-Russia": {
+    "key": "Dvoinaya Palaeolithic Camp-Russia",
+    "name": "Dvoinaya Palaeolithic Camp",
+    "other_names": [
+      "Dvoinaya"
+    ],
+    "coords": [
+      44.09,
+      40.97
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 194,
+      "-9557": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Dzaudzhikau Alanic Settlement-Russia": {
+    "key": "Dzaudzhikau Alanic Settlement-Russia",
+    "name": "Dzaudzhikau Alanic Settlement",
+    "other_names": [
+      "Dzaudzhikau Alanic Settlement"
+    ],
+    "coords": [
+      43.0246,
+      44.6859
+    ],
+    "country": "Russia",
+    "population": {
+      "850": 1530,
+      "1000": 1800,
+      "1150": 1620
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Dzivgis-Russia": {
+    "key": "Dzivgis-Russia",
+    "name": "Dzivgis",
+    "other_names": [
+      "Дзивгис"
+    ],
+    "coords": [
+      42.8667,
+      44.3333
+    ],
+    "country": "Russia",
+    "population": {
+      "1200": 380,
+      "1400": 700,
+      "1550": 825,
+      "1700": 950,
+      "1800": 720
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ekain Palaeolithic Camp-Russia": {
+    "key": "Ekain Palaeolithic Camp-Russia",
+    "name": "Ekain Palaeolithic Camp",
+    "other_names": [
+      "Ekain"
+    ],
+    "coords": [
+      43.23683,
+      43.23683
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 194,
+      "-9500": 350,
+      "-9000": 350,
+      "-8500": 350,
+      "-8000": 350,
+      "-7500": 350,
+      "-7000": 350,
+      "-6500": 350,
+      "-6000": 350,
+      "-5739": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Elburgan-Russia": {
+    "key": "Elburgan-Russia",
+    "name": "Elburgan",
+    "other_names": [
+      "Эльбурган",
+      "Бибердовский"
+    ],
+    "coords": [
+      44.0167,
+      41.8833
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 950,
+      "1800": 1250,
+      "1850": 1350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Elizavetinskoe gorodishche-Russia": {
+    "key": "Elizavetinskoe gorodishche-Russia",
+    "name": "Elizavetinskoe gorodishche",
+    "other_names": [
+      "Elizavetinskoe gorodishche"
+    ],
+    "coords": [
+      45.0,
+      38.8
+    ],
+    "country": "Russia",
+    "population": {
+      "600": 950,
+      "700": 950,
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1240": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Elizavetinskoye Iron Age Site-Russia": {
+    "key": "Elizavetinskoye Iron Age Site-Russia",
+    "name": "Elizavetinskoye Iron Age Site",
+    "other_names": [
+      "Elizavetinskoye Iron Age Site"
+    ],
+    "coords": [
+      45.0457,
+      38.7957
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 1600,
+      "-300": 2800,
+      "1": 1900
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Elizavetinskoye-Russia": {
+    "key": "Elizavetinskoye-Russia",
+    "name": "Elizavetinskoye",
+    "other_names": [
+      "Елизаветинское городище",
+      "Елизаветинская"
+    ],
+    "coords": [
+      45.0417,
+      38.7917
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1100,
+      "1850": 2600
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Elkhotovo-Russia": {
+    "key": "Elkhotovo-Russia",
+    "name": "Elkhotovo",
+    "other_names": [
+      "Эльхотово",
+      "Елхот"
+    ],
+    "coords": [
+      43.3167,
+      44.2167
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1188,
+      "1850": 1350,
+      "1858": 1282
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Galiat-Russia": {
+    "key": "Galiat-Russia",
+    "name": "Galiat",
+    "other_names": [
+      "Галиат",
+      "Камунта"
+    ],
+    "coords": [
+      42.9,
+      43.85
+    ],
+    "country": "Russia",
+    "population": {
+      "1000": 650,
+      "1150": 856,
+      "1275": 1028,
+      "1400": 1200,
+      "1550": 1375,
+      "1700": 1550,
+      "1800": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Gelendzhik-Russia": {
+    "key": "Gelendzhik-Russia",
+    "name": "Gelendzhik",
+    "other_names": [
+      "Геленджик",
+      "Торик",
+      "Маурокастро"
+    ],
+    "coords": [
+      44.5622,
+      38.0847
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 704,
+      "1850": 800,
+      "1858": 760
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Georgievsk-Russia": {
+    "key": "Georgievsk-Russia",
+    "name": "Georgievsk",
+    "other_names": [
+      "Георгиевск",
+      "Крепость Святого Георгия"
+    ],
+    "coords": [
+      44.15,
+      43.4667
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 2800,
+      "1850": 5400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Gizel-Russia": {
+    "key": "Gizel-Russia",
+    "name": "Gizel",
+    "other_names": [
+      "Гизель",
+      "Джызæл"
+    ],
+    "coords": [
+      43.0417,
+      44.5667
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1452,
+      "1850": 1650,
+      "1858": 1568
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Godlik-Russia": {
+    "key": "Godlik-Russia",
+    "name": "Godlik",
+    "other_names": [
+      "Godlik"
+    ],
+    "coords": [
+      43.86134,
+      39.39584
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Gorgippia-Anapa-Russia": {
+    "key": "Gorgippia-Anapa-Russia",
+    "name": "Gorgippia-Anapa",
+    "other_names": [
+      "Gorgippia-Anapa"
+    ],
+    "coords": [
+      44.9024,
+      37.3247
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 3000,
+      "-300": 8000,
+      "1": 7500,
+      "200": 6000
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Gornoye Ekho-Russia": {
+    "key": "Gornoye Ekho-Russia",
+    "name": "Gornoye Ekho",
+    "other_names": [
+      "Горное Эхо"
+    ],
+    "coords": [
+      43.9,
+      42.7
+    ],
+    "country": "Russia",
+    "population": {
+      "600": 850,
+      "750": 1056,
+      "875": 1228,
+      "1000": 1400,
+      "1200": 1100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Goryachiy Klyuch-Russia": {
+    "key": "Goryachiy Klyuch-Russia",
+    "name": "Goryachiy Klyuch",
+    "other_names": [
+      "Горячий Ключ",
+      "Псыфабэ"
+    ],
+    "coords": [
+      44.6333,
+      39.1333
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1400,
+      "1800": 1850
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ilichevskoye-Russia": {
+    "key": "Ilichevskoye-Russia",
+    "name": "Ilichevskoye",
+    "other_names": [
+      "Ильичевское городище"
+    ],
+    "coords": [
+      44.1333,
+      41.35
+    ],
+    "country": "Russia",
+    "population": {
+      "1000": 2400,
+      "1200": 2800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Inzhich-Chukun-Russia": {
+    "key": "Inzhich-Chukun-Russia",
+    "name": "Inzhich-Chukun",
+    "other_names": [
+      "Инжич-Чукун",
+      "Лоовско-Зеленчукский"
+    ],
+    "coords": [
+      44.0333,
+      41.7833
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 900,
+      "1800": 1150,
+      "1850": 1250
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kabardinka-2-Russia": {
+    "key": "Kabardinka-2-Russia",
+    "name": "Kabardinka-2",
+    "other_names": [
+      "Кабардинка-2"
+    ],
+    "coords": [
+      43.7833,
+      42.6833
+    ],
+    "country": "Russia",
+    "population": {
+      "-1500": 220,
+      "-1200": 260,
+      "-1000": 180
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kakhun-Russia": {
+    "key": "Kakhun-Russia",
+    "name": "Kakhun",
+    "other_names": [
+      "Кахун"
+    ],
+    "coords": [
+      43.5833,
+      43.8833
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 950,
+      "1800": 1300,
+      "1850": 1550
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kamennomostskoye Bronze Age Site-Russia": {
+    "key": "Kamennomostskoye Bronze Age Site-Russia",
+    "name": "Kamennomostskoye Bronze Age Site",
+    "other_names": [
+      "Kamennomostskoye Bronze Age Site"
+    ],
+    "coords": [
+      43.7373,
+      43.254
+    ],
+    "country": "Russia",
+    "population": {
+      "-1300": 382,
+      "-1000": 450,
+      "-700": 405
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kamennomostskoye-Russia": {
+    "key": "Kamennomostskoye-Russia",
+    "name": "Kamennomostskoye",
+    "other_names": [
+      "Каменномостское",
+      "Кармово"
+    ],
+    "coords": [
+      43.7333,
+      43.25
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1150,
+      "1800": 1550,
+      "1850": 1800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kanevskaya-Russia": {
+    "key": "Kanevskaya-Russia",
+    "name": "Kanevskaya",
+    "other_names": [
+      "Каневская"
+    ],
+    "coords": [
+      46.0833,
+      38.9667
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1400,
+      "1850": 3800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kart-Dzhurt-Russia": {
+    "key": "Kart-Dzhurt-Russia",
+    "name": "Kart-Dzhurt",
+    "other_names": [
+      "Карт-Джурт"
+    ],
+    "coords": [
+      43.55,
+      42.0667
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 850,
+      "1550": 1250,
+      "1700": 1650,
+      "1800": 2500,
+      "1850": 3200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kavkazskaya Iron Age Site-Russia": {
+    "key": "Kavkazskaya Iron Age Site-Russia",
+    "name": "Kavkazskaya Iron Age Site",
+    "other_names": [
+      "Kavkazskaya Iron Age Site"
+    ],
+    "coords": [
+      45.4373,
+      40.5873
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 880,
+      "-300": 1000,
+      "-150": 920
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kavkazskaya-Russia": {
+    "key": "Kavkazskaya-Russia",
+    "name": "Kavkazskaya",
+    "other_names": [
+      "Кавказская",
+      "Кропоткин",
+      "Романовский хутор"
+    ],
+    "coords": [
+      45.4333,
+      40.5833
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1200,
+      "1850": 3200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kazanskaya Iron Age Site-Russia": {
+    "key": "Kazanskaya Iron Age Site-Russia",
+    "name": "Kazanskaya Iron Age Site",
+    "other_names": [
+      "Kazanskaya Iron Age Site"
+    ],
+    "coords": [
+      45.4207,
+      40.4373
+    ],
+    "country": "Russia",
+    "population": {
+      "-300": 1050,
+      "1": 1250
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kazanskaya-Russia": {
+    "key": "Kazanskaya-Russia",
+    "name": "Kazanskaya",
+    "other_names": [
+      "Казанская",
+      "Казанское городище"
+    ],
+    "coords": [
+      45.4167,
+      40.4333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 2464,
+      "1850": 2800,
+      "1858": 2660
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kenzhe-Russia": {
+    "key": "Kenzhe-Russia",
+    "name": "Kenzhe",
+    "other_names": [
+      "Кенже",
+      "Касаево"
+    ],
+    "coords": [
+      43.4833,
+      43.55
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 850,
+      "1800": 1150,
+      "1850": 1350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kepoi-Russia": {
+    "key": "Kepoi-Russia",
+    "name": "Kepoi",
+    "other_names": [
+      "Кепы"
+    ],
+    "coords": [
+      45.3,
+      37.0167
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 1600,
+      "-300": 3500,
+      "1": 2600,
+      "126": 2015,
+      "300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khabaz-Russia": {
+    "key": "Khabaz-Russia",
+    "name": "Khabaz",
+    "other_names": [
+      "Хабаз"
+    ],
+    "coords": [
+      43.6833,
+      42.9
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 650,
+      "1800": 900,
+      "1850": 1150
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khakurinokhabl-Russia": {
+    "key": "Khakurinokhabl-Russia",
+    "name": "Khakurinokhabl",
+    "other_names": [
+      "Хакуринохабль",
+      "Шовгеновский"
+    ],
+    "coords": [
+      45.0167,
+      40.0667
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1400,
+      "1800": 1900,
+      "1850": 1750
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khatukay-Russia": {
+    "key": "Khatukay-Russia",
+    "name": "Khatukay",
+    "other_names": [
+      "Хатукай"
+    ],
+    "coords": [
+      45.1833,
+      39.6667
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1650,
+      "1800": 2300,
+      "1850": 1950
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kheltsikhe Circassian Aul-Russia": {
+    "key": "Kheltsikhe Circassian Aul-Russia",
+    "name": "Kheltsikhe Circassian Aul",
+    "other_names": [
+      "Kheltsikhe Circassian Aul"
+    ],
+    "coords": [
+      44.5662,
+      38.0887
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 1600,
+      "1550": 1750,
+      "1700": 1900,
+      "1800": 2400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khodz Iron Age Site-Russia": {
+    "key": "Khodz Iron Age Site-Russia",
+    "name": "Khodz Iron Age Site",
+    "other_names": [
+      "Khodz Iron Age Site"
+    ],
+    "coords": [
+      44.5207,
+      40.7207
+    ],
+    "country": "Russia",
+    "population": {
+      "-800": 935,
+      "-500": 1100,
+      "-200": 990
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khodz-Russia": {
+    "key": "Khodz-Russia",
+    "name": "Khodz",
+    "other_names": [
+      "Ходзь"
+    ],
+    "coords": [
+      44.5167,
+      40.7167
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1400,
+      "1800": 1850,
+      "1850": 2000
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khosta Fortress-Russia": {
+    "key": "Khosta Fortress-Russia",
+    "name": "Khosta Fortress",
+    "other_names": [
+      "Khosta Fortress"
+    ],
+    "coords": [
+      43.5398,
+      39.88126
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khram-krepost-Russia": {
+    "key": "Khram-krepost-Russia",
+    "name": "Khram-krepost",
+    "other_names": [
+      "Khram-krepost"
+    ],
+    "coords": [
+      43.57007,
+      40.00516
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khristianovskoye-Ardon-Russia": {
+    "key": "Khristianovskoye-Ardon-Russia",
+    "name": "Khristianovskoye-Ardon",
+    "other_names": [
+      "Салугардан",
+      "Алагирское"
+    ],
+    "coords": [
+      43.0333,
+      44.2333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 968,
+      "1850": 1100,
+      "1858": 1045
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khulam-Russia": {
+    "key": "Khulam-Russia",
+    "name": "Khulam",
+    "other_names": [
+      "Хулам"
+    ],
+    "coords": [
+      43.25,
+      43.3167
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 750,
+      "1550": 925,
+      "1700": 1100,
+      "1800": 1350,
+      "1850": 1550
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khumara Medieval Gorodishche-Russia": {
+    "key": "Khumara Medieval Gorodishche-Russia",
+    "name": "Khumara Medieval Gorodishche",
+    "other_names": [
+      "Khumara Medieval Gorodishche"
+    ],
+    "coords": [
+      43.8734,
+      41.9151
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 4500,
+      "1000": 3800,
+      "1200": 2500
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khumara-Russia": {
+    "key": "Khumara-Russia",
+    "name": "Khumara",
+    "other_names": [
+      "Хумаринское городище",
+      "Хумара"
+    ],
+    "coords": [
+      43.8694,
+      41.9111
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 660,
+      "1850": 750,
+      "1858": 712
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Khurzuk-Russia": {
+    "key": "Khurzuk-Russia",
+    "name": "Khurzuk",
+    "other_names": [
+      "Хурзук"
+    ],
+    "coords": [
+      43.45,
+      42.1833
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 800,
+      "1550": 1200,
+      "1700": 1600,
+      "1800": 2400,
+      "1850": 3300
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kislovodsk Alanic Fort-Russia": {
+    "key": "Kislovodsk Alanic Fort-Russia",
+    "name": "Kislovodsk Alanic Fort",
+    "other_names": [
+      "Kislovodsk Alanic Fort"
+    ],
+    "coords": [
+      43.9096,
+      42.7207
+    ],
+    "country": "Russia",
+    "population": {
+      "850": 1530,
+      "1000": 1800,
+      "1150": 1620
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kislovodsk-Russia": {
+    "key": "Kislovodsk-Russia",
+    "name": "Kislovodsk",
+    "other_names": [
+      "Кисловодск",
+      "Нары-Кала"
+    ],
+    "coords": [
+      43.9056,
+      42.7167
+    ],
+    "country": "Russia",
+    "population": {
+      "1803": 600,
+      "1850": 1600
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kizinka-Russia": {
+    "key": "Kizinka-Russia",
+    "name": "Kizinka",
+    "other_names": [
+      "Кизинка"
+    ],
+    "coords": [
+      44.2667,
+      40.5
+    ],
+    "country": "Russia",
+    "population": {
+      "-2500": 800,
+      "-2000": 1200,
+      "-1500": 850
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Klin-Yar Iron Age Site 2-Russia": {
+    "key": "Klin-Yar Iron Age Site 2-Russia",
+    "name": "Klin-Yar Iron Age Site 2",
+    "other_names": [
+      "Klin-Yar Iron Age Site 2"
+    ],
+    "coords": [
+      43.9207,
+      42.6707
+    ],
+    "country": "Russia",
+    "population": {
+      "-199": 422,
+      "1": 480,
+      "151": 442
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Klin-Yar Iron Age Site-Russia": {
+    "key": "Klin-Yar Iron Age Site-Russia",
+    "name": "Klin-Yar Iron Age Site",
+    "other_names": [
+      "Klin-Yar Iron Age Site"
+    ],
+    "coords": [
+      43.9247,
+      42.6747
+    ],
+    "country": "Russia",
+    "population": {
+      "-1000": 350,
+      "-500": 420
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Klin-Yar-Russia": {
+    "key": "Klin-Yar-Russia",
+    "name": "Klin-Yar",
+    "other_names": [
+      "Клин-Яр"
+    ],
+    "coords": [
+      43.9167,
+      42.6667
+    ],
+    "country": "Russia",
+    "population": {
+      "400": 600,
+      "600": 750
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Koshekhabl-Russia": {
+    "key": "Koshekhabl-Russia",
+    "name": "Koshekhabl",
+    "other_names": [
+      "Кошехабль"
+    ],
+    "coords": [
+      44.8972,
+      40.5111
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1200,
+      "1800": 1600,
+      "1850": 1700
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Krasnyy Vostok-Russia": {
+    "key": "Krasnyy Vostok-Russia",
+    "name": "Krasnyy Vostok",
+    "other_names": [
+      "Красный Восток",
+      "Кумско-Лоовский"
+    ],
+    "coords": [
+      43.9667,
+      42.3333
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1150,
+      "1800": 1500,
+      "1850": 1750
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kubina-Russia": {
+    "key": "Kubina-Russia",
+    "name": "Kubina",
+    "other_names": [
+      "Кубина",
+      "Лоовско-Кубанский"
+    ],
+    "coords": [
+      44.0667,
+      41.9667
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1050,
+      "1800": 1350,
+      "1850": 1450
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kushchevskaya-Russia": {
+    "key": "Kushchevskaya-Russia",
+    "name": "Kushchevskaya",
+    "other_names": [
+      "Кущевская"
+    ],
+    "coords": [
+      46.5667,
+      39.6333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1100,
+      "1850": 2900
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kyafar-Russia": {
+    "key": "Kyafar-Russia",
+    "name": "Kyafar",
+    "other_names": [
+      "Кяфарское городище",
+      "Кяфар"
+    ],
+    "coords": [
+      43.7667,
+      41.3667
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 1200,
+      "1000": 3200,
+      "1200": 2600
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kyondelen Bronze Age Site-Russia": {
+    "key": "Kyondelen Bronze Age Site-Russia",
+    "name": "Kyondelen Bronze Age Site",
+    "other_names": [
+      "Kyondelen Bronze Age Site"
+    ],
+    "coords": [
+      43.604,
+      43.1707
+    ],
+    "country": "Russia",
+    "population": {
+      "-1300": 340,
+      "-1000": 400,
+      "-700": 360
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kyondelen-Russia": {
+    "key": "Kyondelen-Russia",
+    "name": "Kyondelen",
+    "other_names": [
+      "Кёнделен",
+      "Гунделен"
+    ],
+    "coords": [
+      43.6,
+      43.1667
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1100,
+      "1800": 1550,
+      "1850": 2100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Kyzburun-Russia": {
+    "key": "Kyzburun-Russia",
+    "name": "Kyzburun",
+    "other_names": [
+      "Кызбурун",
+      "Баксаненок"
+    ],
+    "coords": [
+      43.6944,
+      43.6111
+    ],
+    "country": "Russia",
+    "population": {
+      "1600": 1300,
+      "1700": 2000,
+      "1800": 2400,
+      "1850": 2200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Labinskaya-Russia": {
+    "key": "Labinskaya-Russia",
+    "name": "Labinskaya",
+    "other_names": [
+      "Лабинская",
+      "Лабинск"
+    ],
+    "coords": [
+      44.6333,
+      40.7333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 2816,
+      "1850": 3200,
+      "1858": 3040
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ladozhskaya Iron Age Site-Russia": {
+    "key": "Ladozhskaya Iron Age Site-Russia",
+    "name": "Ladozhskaya Iron Age Site",
+    "other_names": [
+      "Ladozhskaya Iron Age Site"
+    ],
+    "coords": [
+      45.3123,
+      39.9373
+    ],
+    "country": "Russia",
+    "population": {
+      "-300": 1100,
+      "1": 1300
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ladozhskaya-Russia": {
+    "key": "Ladozhskaya-Russia",
+    "name": "Ladozhskaya",
+    "other_names": [
+      "Ладожская",
+      "Ладожское городище"
+    ],
+    "coords": [
+      45.3083,
+      39.9333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 2376,
+      "1850": 2700,
+      "1858": 2565
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Lats-Russia": {
+    "key": "Lats-Russia",
+    "name": "Lats",
+    "other_names": [
+      "Лац"
+    ],
+    "coords": [
+      42.8444,
+      44.3167
+    ],
+    "country": "Russia",
+    "population": {
+      "1200": 420,
+      "1400": 780,
+      "1550": 915,
+      "1700": 1050,
+      "1800": 800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Lukovskaya-Russia": {
+    "key": "Lukovskaya-Russia",
+    "name": "Lukovskaya",
+    "other_names": [
+      "Луковская"
+    ],
+    "coords": [
+      43.7333,
+      44.6
+    ],
+    "country": "Russia",
+    "population": {
+      "1780": 900,
+      "1800": 1350,
+      "1850": 2050
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Malka-Russia": {
+    "key": "Malka-Russia",
+    "name": "Malka",
+    "other_names": [
+      "Малка",
+      "Ашабово"
+    ],
+    "coords": [
+      43.8,
+      43.3167
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1250,
+      "1800": 1650,
+      "1850": 1850
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Mapa Genoese Colony-Russia": {
+    "key": "Mapa Genoese Colony-Russia",
+    "name": "Mapa Genoese Colony",
+    "other_names": [
+      "Mapa Genoese Colony"
+    ],
+    "coords": [
+      44.8984,
+      37.3207
+    ],
+    "country": "Russia",
+    "population": {
+      "1320": 1936,
+      "1400": 2200,
+      "1480": 2024
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Maykop Bronze Age Site-Russia": {
+    "key": "Maykop Bronze Age Site-Russia",
     "name": "Maykop Bronze Age Site",
     "other_names": [
       "Maykop Bronze Age Site"
@@ -2642,189 +1976,292 @@
       40.1098
     ],
     "country": "Russia",
-    "key": "Maykop-Russia",
     "population": {
       "-3500": 850,
       "-3000": 950
-    }
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Maykop-Russia": {
+    "key": "Maykop-Russia",
     "name": "Maykop",
     "other_names": [
       "Майкоп",
-      "Курган Ошад",
-      "Мыекъуапэ"
+      "Мыекъуапэ",
+      "Maykop town"
     ],
     "coords": [
       44.6078,
       40.1058
     ],
     "country": "Russia",
-    "key": "Maykop-Russia",
     "population": {
       "1800": 1800,
-      "1850": 2200,
-      "1897": 34327,
-      "1900": 36500
-    }
+      "1850": 2200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Tuapse Dolmen Site-Russia": {
-    "name": "Tuapse Dolmen Site",
+  "Meshoko-Russia": {
+    "key": "Meshoko-Russia",
+    "name": "Meshoko",
     "other_names": [
-      "Tuapse Dolmen Site"
+      "Мешоко"
     ],
     "coords": [
-      44.108,
-      39.0913
+      44.2833,
+      40.1833
     ],
     "country": "Russia",
-    "key": "Tuapse-Russia",
     "population": {
-      "-2000": 550
-    }
+      "-4000": 240,
+      "-3500": 280
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Tuapse Circassian Aul-Russia": {
-    "name": "Tuapse Circassian Aul",
+  "Mezmayskaya, Mezmaiskaya Palaeolithic Camp-Russia": {
+    "key": "Mezmayskaya, Mezmaiskaya Palaeolithic Camp-Russia",
+    "name": "Mezmayskaya, Mezmaiskaya Palaeolithic Camp",
     "other_names": [
-      "Tuapse Circassian Aul"
+      "Mezmayskaya, Mezmaiskaya"
     ],
     "coords": [
-      44.104,
-      39.0873
+      44.1667,
+      40.0034
     ],
     "country": "Russia",
-    "key": "Tuapse-Russia",
     "population": {
-      "1400": 1600,
-      "1700": 3200,
-      "1800": 4200
-    }
+      "-10000": 194,
+      "-9750": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Tuapse-Russia": {
-    "name": "Tuapse",
+  "Mozdok-Russia": {
+    "key": "Mozdok-Russia",
+    "name": "Mozdok",
     "other_names": [
-      "Туапсе",
-      "Вельяминовский форт",
-      "ТIуапсэ"
+      "Моздок",
+      "Мэздэгу"
     ],
     "coords": [
-      44.1,
-      39.0833
+      43.75,
+      44.65
     ],
     "country": "Russia",
-    "key": "Tuapse-Russia",
     "population": {
-      "1850": 3800,
-      "1897": 1392,
-      "1900": 1650
-    }
+      "1750": 400,
+      "1800": 4800,
+      "1850": 9500
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Sochi Dolmen Site-Russia": {
-    "name": "Sochi Dolmen Site",
+  "Nalchik Bronze Age Site-Russia": {
+    "key": "Nalchik Bronze Age Site-Russia",
+    "name": "Nalchik Bronze Age Site",
     "other_names": [
-      "Sochi Dolmen Site"
+      "Nalchik Bronze Age Site"
     ],
     "coords": [
-      43.5933,
-      39.7283
+      43.4887,
+      43.6112
     ],
     "country": "Russia",
-    "key": "Sochi-Russia",
     "population": {
-      "-2000": 550
-    }
+      "-4000": 250,
+      "-3500": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Sochipsu Ubykh Aul-Russia": {
-    "name": "Sochipsu Ubykh Aul",
+  "Nalchik-Russia": {
+    "key": "Nalchik-Russia",
+    "name": "Nalchik",
     "other_names": [
-      "Sochipsu Ubykh Aul"
+      "Нальчик",
+      "Налшык"
     ],
     "coords": [
-      43.5893,
-      39.7243
+      43.4847,
+      43.6072
     ],
     "country": "Russia",
-    "key": "Sochi-Russia",
     "population": {
-      "1400": 1600,
-      "1700": 3300,
-      "1800": 4300
-    }
+      "1700": 1400,
+      "1800": 1600,
+      "1850": 2300
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Sochi-Russia": {
-    "name": "Sochi",
+  "Nar-Russia": {
+    "key": "Nar-Russia",
+    "name": "Nar",
     "other_names": [
-      "Сочи",
-      "Навагинский форт",
-      "Дагомыс",
-      "Шъачэ"
+      "Нар"
     ],
     "coords": [
-      43.5853,
-      39.7203
+      42.6833,
+      44.0167
     ],
     "country": "Russia",
-    "key": "Sochi-Russia",
     "population": {
-      "1850": 4000,
-      "1897": 1352,
-      "1900": 1600
-    }
+      "1200": 450,
+      "1400": 800,
+      "1550": 950,
+      "1700": 1100,
+      "1800": 900
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Adler-Russia": {
-    "name": "Adler",
+  "Nartan-Russia": {
+    "key": "Nartan-Russia",
+    "name": "Nartan",
     "other_names": [
-      "Адлер",
-      "Святого Духа",
-      "Ардлер"
+      "Нартан",
+      "Клишбиево"
     ],
     "coords": [
-      43.4289,
-      39.9239
+      43.5167,
+      43.6833
     ],
     "country": "Russia",
-    "key": "Adler-Russia",
     "population": {
-      "1400": 1200,
-      "1700": 2100,
-      "1800": 2800,
-      "1850": 2500,
-      "1897": 890,
-      "1900": 1020
-    }
+      "1700": 1100,
+      "1800": 1450,
+      "1850": 1700
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Bata Classical Site-Russia": {
-    "name": "Bata Classical Site",
+  "Navalishchenskaya peshchernaya stoyanka-Russia": {
+    "key": "Navalishchenskaya peshchernaya stoyanka-Russia",
+    "name": "Navalishchenskaya peshchernaya stoyanka",
     "other_names": [
-      "Bata Classical Site"
+      "Navalishchenskaya peshchernaya stoyanka"
     ],
     "coords": [
-      44.7319,
-      37.7766
+      43.56323,
+      39.90981
     ],
     "country": "Russia",
-    "key": "Novorossiysk-Russia",
     "population": {
-      "-300": 1800
-    }
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Tsemes Medieval Settlement-Russia": {
-    "name": "Tsemes Medieval Settlement",
+  "Nevinnomysskaya-Russia": {
+    "key": "Nevinnomysskaya-Russia",
+    "name": "Nevinnomysskaya",
     "other_names": [
-      "Tsemes Medieval Settlement"
+      "Невинномысская",
+      "Невинномысск"
     ],
     "coords": [
-      44.7279,
-      37.7726
+      44.6333,
+      41.9333
     ],
     "country": "Russia",
-    "key": "Novorossiysk-Russia",
     "population": {
-      "600": 1400,
-      "1400": 1900
-    }
+      "1825": 1600,
+      "1850": 3400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Nizhne-Shilovskoe poselenie s ostatkami khrama-Russia": {
+    "key": "Nizhne-Shilovskoe poselenie s ostatkami khrama-Russia",
+    "name": "Nizhne-Shilovskoe poselenie s ostatkami khrama",
+    "other_names": [
+      "Nizhne-Shilovskoe poselenie s ostatkami khrama"
+    ],
+    "coords": [
+      43.50869,
+      40.06825
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Nizhniy Arkhyz-Russia": {
+    "key": "Nizhniy Arkhyz-Russia",
+    "name": "Nizhniy Arkhyz",
+    "other_names": [
+      "Нижне-Архызское городище",
+      "Аланская митрополия"
+    ],
+    "coords": [
+      43.6847,
+      41.4758
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 1800,
+      "1000": 8000,
+      "1200": 6500,
+      "1400": 400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Nizhniy Dzhulat-Russia": {
+    "key": "Nizhniy Dzhulat-Russia",
+    "name": "Nizhniy Dzhulat",
+    "other_names": [
+      "Нижний Джулат",
+      "Джулат"
+    ],
+    "coords": [
+      43.5833,
+      44.05
+    ],
+    "country": "Russia",
+    "population": {
+      "600": 2000,
+      "750": 3125,
+      "875": 4062,
+      "1000": 5000,
+      "1200": 5500,
+      "1350": 7000,
+      "1400": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Novorossiysk-Russia": {
+    "key": "Novorossiysk-Russia",
     "name": "Novorossiysk",
     "other_names": [
       "Новороссийск",
@@ -2837,15 +2274,1316 @@
       37.7686
     ],
     "country": "Russia",
-    "key": "Novorossiysk-Russia",
     "population": {
       "1800": 4200,
-      "1850": 2100,
-      "1897": 16897,
-      "1900": 18500
-    }
+      "1850": 2100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Novosvobodnaya Bronze Age Site-Russia": {
+    "key": "Novosvobodnaya Bronze Age Site-Russia",
+    "name": "Novosvobodnaya Bronze Age Site",
+    "other_names": [
+      "Novosvobodnaya Bronze Age Site"
+    ],
+    "coords": [
+      44.3707,
+      40.3873
+    ],
+    "country": "Russia",
+    "population": {
+      "-3500": 500,
+      "-3000": 700
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Nuzal Medieval Gorodishche-Russia": {
+    "key": "Nuzal Medieval Gorodishche-Russia",
+    "name": "Nuzal Medieval Gorodishche",
+    "other_names": [
+      "Nuzal Medieval Gorodishche"
+    ],
+    "coords": [
+      42.8207,
+      44.0207
+    ],
+    "country": "Russia",
+    "population": {
+      "1000": 500,
+      "1150": 675,
+      "1300": 850
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Nuzal-Russia": {
+    "key": "Nuzal-Russia",
+    "name": "Nuzal",
+    "other_names": [
+      "Нузал"
+    ],
+    "coords": [
+      42.8167,
+      44.0167
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 950,
+      "1800": 750
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ostatki Pslukhskoy kreposti-Russia": {
+    "key": "Ostatki Pslukhskoy kreposti-Russia",
+    "name": "Ostatki Pslukhskoy kreposti",
+    "other_names": [
+      "Ostatki Pslukhskoy kreposti"
+    ],
+    "coords": [
+      43.66196,
+      40.33971
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ostatki drevnikh pastusheskikh khozyaystvennykh i zhilykh sooruzheniy Atsanguara-Russia": {
+    "key": "Ostatki drevnikh pastusheskikh khozyaystvennykh i zhilykh sooruzheniy Atsanguara-Russia",
+    "name": "Ostatki drevnikh pastusheskikh khozyaystvennykh i zhilykh sooruzheniy Atsanguara",
+    "other_names": [
+      "Ostatki drevnikh pastusheskikh khozyaystvennykh i zhilykh sooruzheniy Atsanguara"
+    ],
+    "coords": [
+      43.71522,
+      40.18357
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ostatki kreposti Beshenka-I-Russia": {
+    "key": "Ostatki kreposti Beshenka-I-Russia",
+    "name": "Ostatki kreposti Beshenka-I",
+    "other_names": [
+      "Ostatki kreposti Beshenka-I"
+    ],
+    "coords": [
+      43.68016,
+      40.1988
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pashkovskoye Iron Age Site-Russia": {
+    "key": "Pashkovskoye Iron Age Site-Russia",
+    "name": "Pashkovskoye Iron Age Site",
+    "other_names": [
+      "Pashkovskoye Iron Age Site"
+    ],
+    "coords": [
+      45.0207,
+      39.0873
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 950,
+      "-300": 1600,
+      "1": 1400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pashkovskoye-Russia": {
+    "key": "Pashkovskoye-Russia",
+    "name": "Pashkovskoye",
+    "other_names": [
+      "Пашковское городище",
+      "Пашковская"
+    ],
+    "coords": [
+      45.0167,
+      39.0833
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1450,
+      "1850": 3400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Patraeus-Russia": {
+    "key": "Patraeus-Russia",
+    "name": "Patraeus",
+    "other_names": [
+      "Patraeus"
+    ],
+    "coords": [
+      45.31494,
+      36.83782
+    ],
+    "country": "Russia",
+    "population": {
+      "-600": 350,
+      "-500": 350,
+      "0": 600,
+      "100": 600,
+      "200": 600,
+      "300": 600,
+      "400": 600
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pavlodolskaya-Russia": {
+    "key": "Pavlodolskaya-Russia",
+    "name": "Pavlodolskaya",
+    "other_names": [
+      "Павлодольская"
+    ],
+    "coords": [
+      43.7167,
+      44.4833
+    ],
+    "country": "Russia",
+    "population": {
+      "1780": 950,
+      "1800": 1450,
+      "1850": 2200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pavlovskaya-Russia": {
+    "key": "Pavlovskaya-Russia",
+    "name": "Pavlovskaya",
+    "other_names": [
+      "Павловская"
+    ],
+    "coords": [
+      46.1333,
+      39.7833
+    ],
+    "country": "Russia",
+    "population": {
+      "1825": 1400,
+      "1850": 3100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Phanagoria-Russia": {
+    "key": "Phanagoria-Russia",
+    "name": "Phanagoria",
+    "other_names": [
+      "Phanagoria"
+    ],
+    "coords": [
+      45.189,
+      36.825
+    ],
+    "country": "Russia",
+    "population": {
+      "-542": 350,
+      "-500": 350,
+      "-142": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Poltavskaya-Russia": {
+    "key": "Poltavskaya-Russia",
+    "name": "Poltavskaya",
+    "other_names": [
+      "Полтавская"
+    ],
+    "coords": [
+      45.3667,
+      38.2167
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1350,
+      "1850": 3500
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Ponezhukay-Russia": {
+    "key": "Ponezhukay-Russia",
+    "name": "Ponezhukay",
+    "other_names": [
+      "Понежукай"
+    ],
+    "coords": [
+      44.8833,
+      39.3833
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1900,
+      "1800": 2800,
+      "1850": 2400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Poselenie (2 punkta)-Russia": {
+    "key": "Poselenie (2 punkta)-Russia",
+    "name": "Poselenie (2 punkta)",
+    "other_names": [
+      "Poselenie (2 punkta)"
+    ],
+    "coords": [
+      43.58742,
+      40.19451
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Prochnookopskaya Iron Age Site-Russia": {
+    "key": "Prochnookopskaya Iron Age Site-Russia",
+    "name": "Prochnookopskaya Iron Age Site",
+    "other_names": [
+      "Prochnookopskaya Iron Age Site"
+    ],
+    "coords": [
+      45.054,
+      41.1373
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 748,
+      "-300": 850,
+      "-150": 782
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Prochnookopskaya-Russia": {
+    "key": "Prochnookopskaya-Russia",
+    "name": "Prochnookopskaya",
+    "other_names": [
+      "Прочноокопская"
+    ],
+    "coords": [
+      45.05,
+      41.1333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1250,
+      "1850": 2900
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Prokhladnaya-Russia": {
+    "key": "Prokhladnaya-Russia",
+    "name": "Prokhladnaya",
+    "other_names": [
+      "Прохладная",
+      "Прохладный"
+    ],
+    "coords": [
+      43.7575,
+      44.0297
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1600,
+      "1850": 2900
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pshada Bronze Age Site-Russia": {
+    "key": "Pshada Bronze Age Site-Russia",
+    "name": "Pshada Bronze Age Site",
+    "other_names": [
+      "Pshada Bronze Age Site"
+    ],
+    "coords": [
+      44.4873,
+      38.3873
+    ],
+    "country": "Russia",
+    "population": {
+      "-2500": 320,
+      "-2000": 450,
+      "-1500": 280
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pshada-Russia": {
+    "key": "Pshada-Russia",
+    "name": "Pshada",
+    "other_names": [
+      "Пшада",
+      "Дольмены Пшады"
+    ],
+    "coords": [
+      44.4833,
+      38.3833
+    ],
+    "country": "Russia",
+    "population": {
+      "1750": 748,
+      "1800": 850,
+      "1840": 808
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Psygansu-Russia": {
+    "key": "Psygansu-Russia",
+    "name": "Psygansu",
+    "other_names": [
+      "Псыгансу"
+    ],
+    "coords": [
+      43.4333,
+      43.8167
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1050,
+      "1800": 1400,
+      "1850": 1650
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Psytuaje Palaeolithic Camp-Russia": {
+    "key": "Psytuaje Palaeolithic Camp-Russia",
+    "name": "Psytuaje Palaeolithic Camp",
+    "other_names": [
+      "Psytuaje"
+    ],
+    "coords": [
+      43.3475,
+      43.5245
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 194,
+      "-9549": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Psyzh-Russia": {
+    "key": "Psyzh-Russia",
+    "name": "Psyzh",
+    "other_names": [
+      "Псыж",
+      "Дударковский"
+    ],
+    "coords": [
+      44.2333,
+      42.0167
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1100,
+      "1800": 1400,
+      "1850": 1550
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pyatigorsk Bronze Age Site-Russia": {
+    "key": "Pyatigorsk Bronze Age Site-Russia",
+    "name": "Pyatigorsk Bronze Age Site",
+    "other_names": [
+      "Pyatigorsk Bronze Age Site"
+    ],
+    "coords": [
+      44.0437,
+      43.0634
+    ],
+    "country": "Russia",
+    "population": {
+      "-3500": 382,
+      "-3000": 450,
+      "-2500": 405
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Pyatigorsk-Russia": {
+    "key": "Pyatigorsk-Russia",
+    "name": "Pyatigorsk",
+    "other_names": [
+      "Пятигорск",
+      "Константиногорская",
+      "Горячеводск"
+    ],
+    "coords": [
+      44.0397,
+      43.0594
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1400,
+      "1850": 5200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Raevskoye Iron Age Site-Russia": {
+    "key": "Raevskoye Iron Age Site-Russia",
+    "name": "Raevskoye Iron Age Site",
+    "other_names": [
+      "Raevskoye Iron Age Site"
+    ],
+    "coords": [
+      44.8373,
+      37.554
+    ],
+    "country": "Russia",
+    "population": {
+      "-300": 1500,
+      "1": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Rim-Gora Iron Age Site-Russia": {
+    "key": "Rim-Gora Iron Age Site-Russia",
+    "name": "Rim-Gora Iron Age Site",
+    "other_names": [
+      "Rim-Gora Iron Age Site"
+    ],
+    "coords": [
+      43.9429,
+      42.5401
+    ],
+    "country": "Russia",
+    "population": {
+      "-800": 425,
+      "-500": 500,
+      "-200": 450
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Rim-Gora-Russia": {
+    "key": "Rim-Gora-Russia",
+    "name": "Rim-Gora",
+    "other_names": [
+      "Рим-Гора",
+      "Рим-Горское городище"
+    ],
+    "coords": [
+      43.9389,
+      42.5361
+    ],
+    "country": "Russia",
+    "population": {
+      "600": 2200,
+      "750": 2950,
+      "875": 3575,
+      "1000": 4200,
+      "1200": 3800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Saniba-Russia": {
+    "key": "Saniba-Russia",
+    "name": "Saniba",
+    "other_names": [
+      "Саниба"
+    ],
+    "coords": [
+      42.8667,
+      44.5
+    ],
+    "country": "Russia",
+    "population": {
+      "1200": 450,
+      "1400": 850,
+      "1550": 975,
+      "1700": 1100,
+      "1800": 850
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Saradj-Chuko Palaeolithic Camp-Russia": {
+    "key": "Saradj-Chuko Palaeolithic Camp-Russia",
+    "name": "Saradj-Chuko Palaeolithic Camp",
+    "other_names": [
+      "Saradj-Chuko"
+    ],
+    "coords": [
+      43.57261,
+      43.34922
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 194,
+      "-9750": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sarmakovo-Russia": {
+    "key": "Sarmakovo-Russia",
+    "name": "Sarmakovo",
+    "other_names": [
+      "Сармаково",
+      "Бабуково"
+    ],
+    "coords": [
+      43.7667,
+      43.2
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1100,
+      "1800": 1500,
+      "1850": 1750
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Satanai Palaeolithic Camp-Russia": {
+    "key": "Satanai Palaeolithic Camp-Russia",
+    "name": "Satanai Palaeolithic Camp",
+    "other_names": [
+      "Satanai"
+    ],
+    "coords": [
+      44.2793,
+      40.16236
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 194,
+      "-9750": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Satanay-Russia": {
+    "key": "Satanay-Russia",
+    "name": "Satanay",
+    "other_names": [
+      "Навес Сатанай",
+      "Губский навес № 7"
+    ],
+    "coords": [
+      44.1833,
+      40.6
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 19,
+      "-9000": 40,
+      "-8000": 45,
+      "-7000": 48,
+      "-6000": 50
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Semibratneye-Russia": {
+    "key": "Semibratneye-Russia",
+    "name": "Semibratneye",
+    "other_names": [
+      "Semibratneye"
+    ],
+    "coords": [
+      45.13778,
+      37.50917
+    ],
+    "country": "Russia",
+    "population": {
+      "600": 950,
+      "700": 950,
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1240": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sentinsky Medieval Gorodishche-Russia": {
+    "key": "Sentinsky Medieval Gorodishche-Russia",
+    "name": "Sentinsky Medieval Gorodishche",
+    "other_names": [
+      "Sentinsky Medieval Gorodishche"
+    ],
+    "coords": [
+      43.6373,
+      41.8707
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 900,
+      "1000": 1700,
+      "1200": 1400
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sereginskoye-Russia": {
+    "key": "Sereginskoye-Russia",
+    "name": "Sereginskoye",
+    "other_names": [
+      "Серегинское"
+    ],
+    "coords": [
+      44.8167,
+      40.2833
+    ],
+    "country": "Russia",
+    "population": {
+      "-3500": 450,
+      "-3000": 600
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Shalushka-Russia": {
+    "key": "Shalushka-Russia",
+    "name": "Shalushka",
+    "other_names": [
+      "Шалушка"
+    ],
+    "coords": [
+      43.5333,
+      43.5833
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 950,
+      "1800": 1250,
+      "1850": 1450
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Shardakovskoe gorodishche Shardak-gora-Russia": {
+    "key": "Shardakovskoe gorodishche Shardak-gora-Russia",
+    "name": "Shardakovskoe gorodishche Shardak-gora",
+    "other_names": [
+      "Shardakovskoe gorodishche Shardak-gora"
+    ],
+    "coords": [
+      43.87862,
+      43.10936
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Shendzhiy-Russia": {
+    "key": "Shendzhiy-Russia",
+    "name": "Shendzhiy",
+    "other_names": [
+      "Шенджий"
+    ],
+    "coords": [
+      44.8833,
+      39.0667
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1600,
+      "1800": 2300,
+      "1850": 2000
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Shepsi Bronze Age Site-Russia": {
+    "key": "Shepsi Bronze Age Site-Russia",
+    "name": "Shepsi Bronze Age Site",
+    "other_names": [
+      "Shepsi Bronze Age Site"
+    ],
+    "coords": [
+      44.0401,
+      39.1512
+    ],
+    "country": "Russia",
+    "population": {
+      "-2500": 280,
+      "-2000": 380
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Shepsi-Russia": {
+    "key": "Shepsi-Russia",
+    "name": "Shepsi",
+    "other_names": [
+      "Шепси"
+    ],
+    "coords": [
+      44.0361,
+      39.1472
+    ],
+    "country": "Russia",
+    "population": {
+      "1750": 572,
+      "1800": 650,
+      "1840": 618
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Shoana Medieval Gorodishche-Russia": {
+    "key": "Shoana Medieval Gorodishche-Russia",
+    "name": "Shoana Medieval Gorodishche",
+    "other_names": [
+      "Shoana Medieval Gorodishche"
+    ],
+    "coords": [
+      43.8068,
+      41.8984
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "1000": 1800,
+      "1200": 1500
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Skala Bronze Age Site-Russia": {
+    "key": "Skala Bronze Age Site-Russia",
+    "name": "Skala Bronze Age Site",
+    "other_names": [
+      "Skala Bronze Age Site"
+    ],
+    "coords": [
+      44.2984,
+      40.179
+    ],
+    "country": "Russia",
+    "population": {
+      "-4000": 190,
+      "-3500": 230
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Skala-Russia": {
+    "key": "Skala-Russia",
+    "name": "Skala",
+    "other_names": [
+      "Скала",
+      "Хаджох"
+    ],
+    "coords": [
+      44.2944,
+      40.175
+    ],
+    "country": "Russia",
+    "population": {
+      "1750": 572,
+      "1800": 650,
+      "1840": 618
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Slavyanskaya-Russia": {
+    "key": "Slavyanskaya-Russia",
+    "name": "Slavyanskaya",
+    "other_names": [
+      "Славянская",
+      "Славянск-на-Кубани",
+      "Копыл"
+    ],
+    "coords": [
+      45.2583,
+      38.125
+    ],
+    "country": "Russia",
+    "population": {
+      "1750": 2800,
+      "1800": 1600,
+      "1850": 4200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sochi Dolmen Site-Russia": {
+    "key": "Sochi Dolmen Site-Russia",
+    "name": "Sochi Dolmen Site",
+    "other_names": [
+      "Sochi Dolmen Site"
+    ],
+    "coords": [
+      43.5933,
+      39.7283
+    ],
+    "country": "Russia",
+    "population": {
+      "-2500": 468,
+      "-2000": 550,
+      "-1500": 495
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sochi-Russia": {
+    "key": "Sochi-Russia",
+    "name": "Sochi",
+    "other_names": [
+      "Сочи",
+      "Навагинский форт",
+      "Дагомыс",
+      "Шъачэ"
+    ],
+    "coords": [
+      43.5853,
+      39.7203
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 3520,
+      "1850": 4000,
+      "1858": 3800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sochipsu Ubykh Aul-Russia": {
+    "key": "Sochipsu Ubykh Aul-Russia",
+    "name": "Sochipsu Ubykh Aul",
+    "other_names": [
+      "Sochipsu Ubykh Aul"
+    ],
+    "coords": [
+      43.5893,
+      39.7243
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 1600,
+      "1550": 2450,
+      "1700": 3300,
+      "1800": 4300
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sosruco, Sosruko Palaeolithic Camp-Russia": {
+    "key": "Sosruco, Sosruko Palaeolithic Camp-Russia",
+    "name": "Sosruco, Sosruko Palaeolithic Camp",
+    "other_names": [
+      "Sosruco, Sosruko"
+    ],
+    "coords": [
+      43.48919,
+      43.09521
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 194,
+      "-9500": 350,
+      "-9443": 350
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sosruko-Russia": {
+    "key": "Sosruko-Russia",
+    "name": "Sosruko",
+    "other_names": [
+      "Грот Сосруко"
+    ],
+    "coords": [
+      43.4667,
+      42.9833
+    ],
+    "country": "Russia",
+    "population": {
+      "-10000": 17,
+      "-9000": 35,
+      "-8000": 40,
+      "-7000": 48,
+      "-6000": 55
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Starokorsunskoye Iron Age Site-Russia": {
+    "key": "Starokorsunskoye Iron Age Site-Russia",
+    "name": "Starokorsunskoye Iron Age Site",
+    "other_names": [
+      "Starokorsunskoye Iron Age Site"
+    ],
+    "coords": [
+      45.054,
+      39.3207
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 1200,
+      "-300": 2200,
+      "1": 2000
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Starokorsunskoye-Russia": {
+    "key": "Starokorsunskoye-Russia",
+    "name": "Starokorsunskoye",
+    "other_names": [
+      "Старокорсунское городище",
+      "Старокорсунская"
+    ],
+    "coords": [
+      45.05,
+      39.3167
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1200,
+      "1850": 2800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Starominskaya-Russia": {
+    "key": "Starominskaya-Russia",
+    "name": "Starominskaya",
+    "other_names": [
+      "Староминская"
+    ],
+    "coords": [
+      46.5333,
+      39.05
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1350,
+      "1850": 3600
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Staryy Cherek-Russia": {
+    "key": "Staryy Cherek-Russia",
+    "name": "Staryy Cherek",
+    "other_names": [
+      "Старый Черек",
+      "Докшукино"
+    ],
+    "coords": [
+      43.5167,
+      43.85
+    ],
+    "country": "Russia",
+    "population": {
+      "1600": 1200,
+      "1700": 1800,
+      "1800": 2200,
+      "1850": 2100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Stoyanka-Russia": {
+    "key": "Stoyanka-Russia",
+    "name": "Stoyanka",
+    "other_names": [
+      "Stoyanka"
+    ],
+    "coords": [
+      43.56012,
+      39.96294
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Sujuk-Qale-Russia": {
+    "key": "Sujuk-Qale-Russia",
+    "name": "Sujuk-Qale",
+    "other_names": [
+      "Sujuk-Qale"
+    ],
+    "coords": [
+      44.68778,
+      37.79583
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Svobodnoe-Russia": {
+    "key": "Svobodnoe-Russia",
+    "name": "Svobodnoe",
+    "other_names": [
+      "Свободное"
+    ],
+    "coords": [
+      45.05,
+      39.7333
+    ],
+    "country": "Russia",
+    "population": {
+      "-4800": 255,
+      "-4000": 300,
+      "-3200": 270
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Takhtamukay-Russia": {
+    "key": "Takhtamukay-Russia",
+    "name": "Takhtamukay",
+    "other_names": [
+      "Тахтамукай",
+      "Энем"
+    ],
+    "coords": [
+      44.9214,
+      38.9958
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 2200,
+      "1800": 3200,
+      "1850": 2800
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Tbilisskaya Iron Age Site-Russia": {
+    "key": "Tbilisskaya Iron Age Site-Russia",
+    "name": "Tbilisskaya Iron Age Site",
+    "other_names": [
+      "Tbilisskaya Iron Age Site"
+    ],
+    "coords": [
+      45.3707,
+      40.1873
+    ],
+    "country": "Russia",
+    "population": {
+      "-300": 950,
+      "1": 1150
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Tbilisskaya-Russia": {
+    "key": "Tbilisskaya-Russia",
+    "name": "Tbilisskaya",
+    "other_names": [
+      "Тбилисская",
+      "Тифлисская"
+    ],
+    "coords": [
+      45.3667,
+      40.1833
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 2200,
+      "1850": 2500,
+      "1858": 2375
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Teberda-Russia": {
+    "key": "Teberda-Russia",
+    "name": "Teberda",
+    "other_names": [
+      "Теберда"
+    ],
+    "coords": [
+      43.45,
+      41.7333
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 650,
+      "1800": 900,
+      "1850": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Temizhbekskaya Iron Age Site-Russia": {
+    "key": "Temizhbekskaya Iron Age Site-Russia",
+    "name": "Temizhbekskaya Iron Age Site",
+    "other_names": [
+      "Temizhbekskaya Iron Age Site"
+    ],
+    "coords": [
+      45.454,
+      40.8707
+    ],
+    "country": "Russia",
+    "population": {
+      "-500": 792,
+      "-300": 900,
+      "-150": 828
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Temizhbekskaya-Russia": {
+    "key": "Temizhbekskaya-Russia",
+    "name": "Temizhbekskaya",
+    "other_names": [
+      "Темижбекская"
+    ],
+    "coords": [
+      45.45,
+      40.8667
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1100,
+      "1850": 2600
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Temryuk-Russia": {
+    "key": "Temryuk-Russia",
     "name": "Temryuk",
     "other_names": [
       "Темрюк",
@@ -2858,182 +3596,41 @@
       37.3822
     ],
     "country": "Russia",
-    "key": "Temryuk-Russia",
     "population": {
       "1400": 4000,
       "1600": 3200,
       "1700": 3500,
       "1800": 1800,
-      "1850": 5200,
-      "1897": 14734,
-      "1900": 15400
-    }
+      "1850": 5200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Yeysk-Russia": {
-    "name": "Yeysk",
+  "Terekskoye-Russia": {
+    "key": "Terekskoye-Russia",
+    "name": "Terekskoye",
     "other_names": [
-      "Ейск",
-      "Ханский городок"
+      "Терекское",
+      "Малая Кабарда"
     ],
     "coords": [
-      46.7111,
-      38.2733
+      43.5833,
+      44.15
     ],
     "country": "Russia",
-    "key": "Yeysk-Russia",
     "population": {
-      "1775": 1500,
-      "1800": 900,
-      "1850": 7500,
-      "1897": 35414,
-      "1900": 37200
-    }
-  },
-  "Yekaterinodar Iron Age Site-Russia": {
-    "name": "Yekaterinodar Iron Age Site",
-    "other_names": [
-      "Yekaterinodar Iron Age Site"
-    ],
-    "coords": [
-      45.0395,
-      38.9793
-    ],
-    "country": "Russia",
-    "key": "Yekaterinodar-Russia",
-    "population": {
-      "1": 2000,
-      "-300": 2400
-    }
-  },
-  "Yekaterinodar-Russia": {
-    "name": "Yekaterinodar",
-    "other_names": [
-      "Екатеринодар",
-      "Краснодар"
-    ],
-    "coords": [
-      45.0355,
-      38.9753
-    ],
-    "country": "Russia",
-    "key": "Yekaterinodar-Russia",
-    "population": {
-      "1800": 3200,
-      "1850": 8900,
-      "1897": 65606,
-      "1900": 71000
-    }
-  },
-  "Timashevskaya-Russia": {
-    "name": "Timashevskaya",
-    "other_names": [
-      "Тимашевская"
-    ],
-    "coords": [
-      45.6167,
-      38.95
-    ],
-    "country": "Russia",
-    "key": "Timashevskaya-Russia",
-    "population": {
-      "1800": 1200,
-      "1850": 3200,
-      "1897": 7850,
-      "1900": 8200
-    }
-  },
-  "Kanevskaya-Russia": {
-    "name": "Kanevskaya",
-    "other_names": [
-      "Каневская"
-    ],
-    "coords": [
-      46.0833,
-      38.9667
-    ],
-    "country": "Russia",
-    "key": "Kanevskaya-Russia",
-    "population": {
-      "1800": 1400,
-      "1850": 3800,
-      "1897": 9420,
-      "1900": 9850
-    }
-  },
-  "Kushchevskaya-Russia": {
-    "name": "Kushchevskaya",
-    "other_names": [
-      "Кущевская"
-    ],
-    "coords": [
-      46.5667,
-      39.6333
-    ],
-    "country": "Russia",
-    "key": "Kushchevskaya-Russia",
-    "population": {
-      "1800": 1100,
-      "1850": 2900,
-      "1897": 6540,
-      "1900": 6850
-    }
-  },
-  "Starominskaya-Russia": {
-    "name": "Starominskaya",
-    "other_names": [
-      "Староминская"
-    ],
-    "coords": [
-      46.5333,
-      39.05
-    ],
-    "country": "Russia",
-    "key": "Starominskaya-Russia",
-    "population": {
-      "1800": 1350,
-      "1850": 3600,
-      "1897": 8960,
-      "1900": 9400
-    }
-  },
-  "Umanskaya-Russia": {
-    "name": "Umanskaya",
-    "other_names": [
-      "Уманская",
-      "Ленинградская"
-    ],
-    "coords": [
-      46.3167,
-      39.3833
-    ],
-    "country": "Russia",
-    "key": "Umanskaya-Russia",
-    "population": {
-      "1800": 1300,
-      "1850": 3500,
-      "1897": 8740,
-      "1900": 9150
-    }
-  },
-  "Pavlovskaya-Russia": {
-    "name": "Pavlovskaya",
-    "other_names": [
-      "Павловская"
-    ],
-    "coords": [
-      46.1333,
-      39.7833
-    ],
-    "country": "Russia",
-    "key": "Pavlovskaya-Russia",
-    "population": {
-      "1825": 1400,
-      "1850": 3100,
-      "1897": 7620,
-      "1900": 7980
-    }
+      "1600": 1400,
+      "1700": 2100,
+      "1800": 2400,
+      "1850": 1900
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Tikhoretskaya-Russia": {
+    "key": "Tikhoretskaya-Russia",
     "name": "Tikhoretskaya",
     "other_names": [
       "Тихорецкая",
@@ -3044,473 +3641,481 @@
       40.1167
     ],
     "country": "Russia",
-    "key": "Tikhoretskaya-Russia",
     "population": {
+      "1800": 1936,
       "1850": 2200,
-      "1897": 8450,
-      "1900": 9200
-    }
+      "1858": 2090
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Slavyanskaya-Russia": {
-    "name": "Slavyanskaya",
+  "Timashevskaya-Russia": {
+    "key": "Timashevskaya-Russia",
+    "name": "Timashevskaya",
     "other_names": [
-      "Славянская",
-      "Славянск-на-Кубани",
-      "Копыл"
+      "Тимашевская"
     ],
     "coords": [
-      45.2583,
-      38.125
+      45.6167,
+      38.95
     ],
     "country": "Russia",
-    "key": "Slavyanskaya-Russia",
     "population": {
-      "1750": 2800,
-      "1800": 1600,
-      "1850": 4200,
-      "1897": 15167,
-      "1900": 15900
-    }
+      "1800": 1200,
+      "1850": 3200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Poltavskaya-Russia": {
-    "name": "Poltavskaya",
+  "Torikos-Russia": {
+    "key": "Torikos-Russia",
+    "name": "Torikos",
     "other_names": [
-      "Полтавская"
+      "Torikos"
     ],
     "coords": [
-      45.3667,
-      38.2167
+      44.5702,
+      38.0927
     ],
     "country": "Russia",
-    "key": "Poltavskaya-Russia",
     "population": {
-      "1800": 1350,
-      "1850": 3500,
-      "1897": 8680,
-      "1900": 9100
-    }
+      "-500": 900,
+      "-300": 1400
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Krymskaya-Russia": {
-    "name": "Krymskaya",
+  "Tsemes Medieval Settlement-Russia": {
+    "key": "Tsemes Medieval Settlement-Russia",
+    "name": "Tsemes Medieval Settlement",
     "other_names": [
-      "Крымская",
-      "Крымск"
+      "Tsemes Medieval Settlement"
     ],
     "coords": [
-      44.9333,
-      38
+      44.7279,
+      37.7726
     ],
     "country": "Russia",
-    "key": "Krymskaya-Russia",
     "population": {
-      "1862": 2800,
-      "1897": 11240,
-      "1900": 11900
-    }
+      "600": 1400,
+      "750": 1494,
+      "900": 1588,
+      "1050": 1682,
+      "1200": 1775,
+      "1400": 1900
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Abinskaya-Russia": {
-    "name": "Abinskaya",
+  "Tsmiti-Russia": {
+    "key": "Tsmiti-Russia",
+    "name": "Tsmiti",
     "other_names": [
-      "Абинская",
-      "Абинск"
+      "Цмити",
+      "Фиагдон"
     ],
     "coords": [
-      44.8667,
-      38.1667
+      42.8333,
+      44.3
     ],
     "country": "Russia",
-    "key": "Abinskaya-Russia",
     "population": {
-      "1863": 2400,
-      "1897": 8940,
-      "1900": 9400
-    }
+      "1000": 550,
+      "1150": 756,
+      "1275": 928,
+      "1400": 1100,
+      "1550": 1275,
+      "1700": 1450,
+      "1800": 1100
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Severskaya-Russia": {
-    "name": "Severskaya",
+  "Tuapse Circassian Aul-Russia": {
+    "key": "Tuapse Circassian Aul-Russia",
+    "name": "Tuapse Circassian Aul",
     "other_names": [
-      "Северская"
+      "Tuapse Circassian Aul"
     ],
     "coords": [
-      44.85,
-      38.6833
+      44.104,
+      39.0873
     ],
     "country": "Russia",
-    "key": "Severskaya-Russia",
     "population": {
-      "1864": 2100,
-      "1897": 6420,
-      "1900": 6750
-    }
+      "1400": 1600,
+      "1550": 2400,
+      "1700": 3200,
+      "1800": 4200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Goryachiy Klyuch-Russia": {
-    "name": "Goryachiy Klyuch",
+  "Tuapse Dolmen Site-Russia": {
+    "key": "Tuapse Dolmen Site-Russia",
+    "name": "Tuapse Dolmen Site",
     "other_names": [
-      "Горячий Ключ",
-      "Псыфабэ"
+      "Tuapse Dolmen Site"
     ],
     "coords": [
-      44.6333,
-      39.1333
+      44.108,
+      39.0913
     ],
     "country": "Russia",
-    "key": "Goryachiy Klyuch-Russia",
     "population": {
-      "1700": 1400,
-      "1800": 1850,
-      "1864": 950,
-      "1897": 2380,
-      "1900": 2550
-    }
+      "-2500": 468,
+      "-2000": 550,
+      "-1500": 495
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Apsheronskaya-Russia": {
-    "name": "Apsheronskaya",
+  "Tuapse-Russia": {
+    "key": "Tuapse-Russia",
+    "name": "Tuapse",
     "other_names": [
-      "Апшеронская",
-      "Апшеронск"
+      "Туапсе",
+      "Вельяминовский форт",
+      "ТIуапсэ"
     ],
     "coords": [
-      44.4667,
-      39.7333
+      44.1,
+      39.0833
     ],
     "country": "Russia",
-    "key": "Apsheronskaya-Russia",
     "population": {
-      "1863": 1800,
-      "1897": 5480,
-      "1900": 5800
-    }
+      "1800": 3344,
+      "1850": 3800,
+      "1858": 3610
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Labinskaya-Russia": {
-    "name": "Labinskaya",
+  "Tyramba-Russia": {
+    "key": "Tyramba-Russia",
+    "name": "Tyramba",
     "other_names": [
-      "Лабинская",
-      "Лабинск"
+      "Тирамба"
     ],
     "coords": [
-      44.6333,
-      40.7333
+      45.3167,
+      37.25
     ],
     "country": "Russia",
-    "key": "Labinskaya-Russia",
     "population": {
-      "1850": 3200,
-      "1897": 16424,
-      "1900": 17300
-    }
+      "-500": 800,
+      "-300": 1600,
+      "1": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Kurgannaya-Russia": {
-    "name": "Kurgannaya",
+  "Uchkulan-Russia": {
+    "key": "Uchkulan-Russia",
+    "name": "Uchkulan",
     "other_names": [
-      "Курганная",
-      "Курганинск"
+      "Учкулан"
     ],
     "coords": [
-      44.8833,
-      40.6
+      43.4667,
+      42.1
     ],
     "country": "Russia",
-    "key": "Kurgannaya-Russia",
     "population": {
-      "1855": 2400,
-      "1897": 8120,
-      "1900": 8550
-    }
+      "1400": 950,
+      "1550": 1425,
+      "1700": 1900,
+      "1800": 2900,
+      "1850": 3800
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Armavir-Russia": {
-    "name": "Armavir",
+  "Ulyap Iron Age Site-Russia": {
+    "key": "Ulyap Iron Age Site-Russia",
+    "name": "Ulyap Iron Age Site",
     "other_names": [
-      "Армавир",
-      "Армянский аул"
+      "Ulyap Iron Age Site"
     ],
     "coords": [
-      44.9892,
-      41.1233
+      45.054,
+      39.8873
     ],
     "country": "Russia",
-    "key": "Armavir-Russia",
     "population": {
-      "1850": 3000,
-      "1897": 18113,
-      "1900": 19600
-    }
+      "-500": 1500,
+      "-300": 1800
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Nevinnomysskaya-Russia": {
-    "name": "Nevinnomysskaya",
+  "Umanskaya-Russia": {
+    "key": "Umanskaya-Russia",
+    "name": "Umanskaya",
     "other_names": [
-      "Невинномысская",
-      "Невинномысск"
+      "Уманская",
+      "Ленинградская"
     ],
     "coords": [
-      44.6333,
-      41.9333
+      46.3167,
+      39.3833
     ],
     "country": "Russia",
-    "key": "Nevinnomysskaya-Russia",
     "population": {
-      "1825": 1600,
-      "1850": 3400,
-      "1897": 8650,
-      "1900": 9100
-    }
+      "1800": 1300,
+      "1850": 3500
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Georgievsk-Russia": {
-    "name": "Georgievsk",
+  "Urvan-Russia": {
+    "key": "Urvan-Russia",
+    "name": "Urvan",
     "other_names": [
-      "Георгиевск",
-      "Крепость Святого Георгия"
+      "Урвань",
+      "Мисостово"
     ],
     "coords": [
-      44.15,
-      43.4667
+      43.5167,
+      43.7667
     ],
     "country": "Russia",
-    "key": "Georgievsk-Russia",
     "population": {
-      "1800": 2800,
-      "1850": 5400,
-      "1897": 12117,
-      "1900": 12700
-    }
+      "1600": 1100,
+      "1700": 1650,
+      "1800": 2050,
+      "1850": 1950
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Pyatigorsk Bronze Age Site-Russia": {
-    "name": "Pyatigorsk Bronze Age Site",
+  "Ust-Labinskaya Iron Age Site-Russia": {
+    "key": "Ust-Labinskaya Iron Age Site-Russia",
+    "name": "Ust-Labinskaya Iron Age Site",
     "other_names": [
-      "Pyatigorsk Bronze Age Site"
+      "Ust-Labinskaya Iron Age Site"
     ],
     "coords": [
-      44.0437,
-      43.0634
+      45.2207,
+      39.6873
     ],
     "country": "Russia",
-    "key": "Pyatigorsk-Russia",
     "population": {
-      "-3000": 450
-    }
+      "-300": 1400,
+      "1": 1600
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Pyatigorsk-Russia": {
-    "name": "Pyatigorsk",
+  "Ust-Labinskaya-Russia": {
+    "key": "Ust-Labinskaya-Russia",
+    "name": "Ust-Labinskaya",
     "other_names": [
-      "Пятигорск",
-      "Константиногорская",
-      "Горячеводск"
+      "Усть-Лабинская",
+      "Усть-Лабинское городище"
     ],
     "coords": [
-      44.0397,
-      43.0594
+      45.2167,
+      39.6833
     ],
     "country": "Russia",
-    "key": "Pyatigorsk-Russia",
     "population": {
-      "1800": 1400,
-      "1850": 5200,
-      "1897": 18440,
-      "1900": 19800
-    }
+      "1800": 1300,
+      "1850": 3100
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Kislovodsk Alanic Fort-Russia": {
-    "name": "Kislovodsk Alanic Fort",
+  "Verkhniy Baksan Medieval Gorodishche-Russia": {
+    "key": "Verkhniy Baksan Medieval Gorodishche-Russia",
+    "name": "Verkhniy Baksan Medieval Gorodishche",
     "other_names": [
-      "Kislovodsk Alanic Fort"
+      "Verkhniy Baksan Medieval Gorodishche"
     ],
     "coords": [
-      43.9096,
-      42.7207
+      43.3151,
+      42.779
     ],
     "country": "Russia",
-    "key": "Kislovodsk-Russia",
     "population": {
-      "1000": 1800
-    }
+      "1100": 552,
+      "1200": 650,
+      "1280": 598
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Kislovodsk-Russia": {
-    "name": "Kislovodsk",
+  "Verkhniy Baksan-Russia": {
+    "key": "Verkhniy Baksan-Russia",
+    "name": "Verkhniy Baksan",
     "other_names": [
-      "Кисловодск",
-      "Нары-Кала"
+      "Верхний Баксан",
+      "Урусбиево"
     ],
     "coords": [
-      43.9056,
-      42.7167
+      43.3111,
+      42.775
     ],
     "country": "Russia",
-    "key": "Kislovodsk-Russia",
     "population": {
-      "1803": 600,
-      "1850": 1600,
-      "1897": 4078,
-      "1900": 4600
-    }
-  },
-  "Yessentuki-Russia": {
-    "name": "Yessentuki",
-    "other_names": [
-      "Ессентуки",
-      "Ессентукская"
-    ],
-    "coords": [
-      44.0444,
-      42.8644
-    ],
-    "country": "Russia",
-    "key": "Yessentuki-Russia",
-    "population": {
-      "1825": 1400,
-      "1850": 2900,
-      "1897": 8920,
-      "1900": 9500
-    }
-  },
-  "Zheleznovodsk-Russia": {
-    "name": "Zheleznovodsk",
-    "other_names": [
-      "Железноводск"
-    ],
-    "coords": [
-      44.1333,
-      43.0333
-    ],
-    "country": "Russia",
-    "key": "Zheleznovodsk-Russia",
-    "population": {
-      "1850": 850,
-      "1897": 2140,
-      "1900": 2350
-    }
-  },
-  "Prokhladnaya-Russia": {
-    "name": "Prokhladnaya",
-    "other_names": [
-      "Прохладная",
-      "Прохладный"
-    ],
-    "coords": [
-      43.7575,
-      44.0297
-    ],
-    "country": "Russia",
-    "key": "Prokhladnaya-Russia",
-    "population": {
-      "1800": 1600,
-      "1850": 2900,
-      "1897": 5690,
-      "1900": 6050
-    }
-  },
-  "Yekaterinogradskaya-Russia": {
-    "name": "Yekaterinogradskaya",
-    "other_names": [
-      "Екатериноградская"
-    ],
-    "coords": [
-      43.7667,
-      44.2167
-    ],
-    "country": "Russia",
-    "key": "Yekaterinogradskaya-Russia",
-    "population": {
-      "1785": 2200,
+      "1700": 1200,
       "1800": 1500,
-      "1850": 2400,
-      "1897": 4150,
-      "1900": 4350
-    }
+      "1850": 1850
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Mozdok-Russia": {
-    "name": "Mozdok",
+  "Verkhniy Chegem Medieval Gorodishche-Russia": {
+    "key": "Verkhniy Chegem Medieval Gorodishche-Russia",
+    "name": "Verkhniy Chegem Medieval Gorodishche",
     "other_names": [
-      "Моздок",
-      "Мэздэгу"
+      "Verkhniy Chegem Medieval Gorodishche"
     ],
     "coords": [
-      43.75,
-      44.65
+      43.2457,
+      43.1457
     ],
     "country": "Russia",
-    "key": "Mozdok-Russia",
     "population": {
-      "1750": 400,
-      "1800": 4800,
-      "1850": 9500,
-      "1897": 14583,
-      "1900": 15100
-    }
+      "1100": 638,
+      "1200": 750,
+      "1280": 690
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Pavlodolskaya-Russia": {
-    "name": "Pavlodolskaya",
+  "Verkhniy Chegem-Russia": {
+    "key": "Verkhniy Chegem-Russia",
+    "name": "Verkhniy Chegem",
     "other_names": [
-      "Павлодольская"
+      "Верхний Чегем",
+      "Эль-Тюбю"
     ],
     "coords": [
-      43.7167,
-      44.4833
+      43.2417,
+      43.1417
     ],
     "country": "Russia",
-    "key": "Pavlodolskaya-Russia",
-    "population": {
-      "1780": 950,
-      "1800": 1450,
-      "1850": 2200,
-      "1897": 3480,
-      "1900": 3620
-    }
-  },
-  "Lukovskaya-Russia": {
-    "name": "Lukovskaya",
-    "other_names": [
-      "Луковская"
-    ],
-    "coords": [
-      43.7333,
-      44.6
-    ],
-    "country": "Russia",
-    "key": "Lukovskaya-Russia",
-    "population": {
-      "1780": 900,
-      "1800": 1350,
-      "1850": 2050,
-      "1897": 3120,
-      "1900": 3250
-    }
-  },
-  "Nalchik Bronze Age Site-Russia": {
-    "name": "Nalchik Bronze Age Site",
-    "other_names": [
-      "Nalchik Bronze Age Site"
-    ],
-    "coords": [
-      43.4887,
-      43.6112
-    ],
-    "country": "Russia",
-    "key": "Nalchik-Russia",
-    "population": {
-      "-4000": 250,
-      "-3500": 350
-    }
-  },
-  "Nalchik-Russia": {
-    "name": "Nalchik",
-    "other_names": [
-      "Нальчик",
-      "Налшык"
-    ],
-    "coords": [
-      43.4847,
-      43.6072
-    ],
-    "country": "Russia",
-    "key": "Nalchik-Russia",
     "population": {
       "1700": 1400,
-      "1800": 1600,
-      "1850": 2300,
-      "1897": 4809,
-      "1900": 5150
-    }
+      "1800": 1750,
+      "1850": 2200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Verkhniy Dzhulat-Russia": {
+    "key": "Verkhniy Dzhulat-Russia",
+    "name": "Verkhniy Dzhulat",
+    "other_names": [
+      "Верхний Джулат",
+      "Татартуп"
+    ],
+    "coords": [
+      43.2583,
+      44.1917
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 2500,
+      "1000": 6000,
+      "1200": 7500,
+      "1350": 10000,
+      "1400": 1500
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Verkhniy Koban Iron Age Site-Russia": {
+    "key": "Verkhniy Koban Iron Age Site-Russia",
+    "name": "Verkhniy Koban Iron Age Site",
+    "other_names": [
+      "Verkhniy Koban Iron Age Site"
+    ],
+    "coords": [
+      42.9262,
+      44.4818
+    ],
+    "country": "Russia",
+    "population": {
+      "-1000": 650,
+      "-500": 550
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Verkhniy Koban-Russia": {
+    "key": "Verkhniy Koban-Russia",
+    "name": "Verkhniy Koban",
+    "other_names": [
+      "Верхний Кобан",
+      "Уæллаг Хъобан"
+    ],
+    "coords": [
+      42.9222,
+      44.4778
+    ],
+    "country": "Russia",
+    "population": {
+      "1400": 420,
+      "1550": 460,
+      "1700": 500,
+      "1800": 620
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Verkhnyaya Balkariya-Russia": {
+    "key": "Verkhnyaya Balkariya-Russia",
+    "name": "Verkhnyaya Balkariya",
+    "other_names": [
+      "Верхняя Балкария",
+      "Уллу Малкъар",
+      "Кюннюм"
+    ],
+    "coords": [
+      43.125,
+      43.4583
+    ],
+    "country": "Russia",
+    "population": {
+      "1000": 1200,
+      "1150": 1425,
+      "1275": 1612,
+      "1400": 1800,
+      "1550": 2000,
+      "1700": 2200,
+      "1800": 2400,
+      "1850": 2700
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Vladikavkaz Koban Site-Russia": {
+    "key": "Vladikavkaz Koban Site-Russia",
     "name": "Vladikavkaz Koban Site",
     "other_names": [
       "Vladikavkaz Koban Site"
@@ -3520,27 +4125,17 @@
       44.6899
     ],
     "country": "Russia",
-    "key": "Vladikavkaz-Russia",
     "population": {
-      "-500": 600
-    }
-  },
-  "Dzaudzhikau Alanic Settlement-Russia": {
-    "name": "Dzaudzhikau Alanic Settlement",
-    "other_names": [
-      "Dzaudzhikau Alanic Settlement"
-    ],
-    "coords": [
-      43.0246,
-      44.6859
-    ],
-    "country": "Russia",
-    "key": "Vladikavkaz-Russia",
-    "population": {
-      "1000": 1800
-    }
+      "-800": 510,
+      "-500": 600,
+      "-200": 540
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
   "Vladikavkaz-Russia": {
+    "key": "Vladikavkaz-Russia",
     "name": "Vladikavkaz",
     "other_names": [
       "Владикавказ",
@@ -3552,172 +4147,366 @@
       44.6819
     ],
     "country": "Russia",
-    "key": "Vladikavkaz-Russia",
     "population": {
       "1750": 600,
       "1800": 2500,
-      "1850": 5200,
-      "1897": 43740,
-      "1900": 47000
-    }
+      "1850": 5200
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Alagir-Russia": {
-    "name": "Alagir",
+  "Yasenova Polyana-Russia": {
+    "key": "Yasenova Polyana-Russia",
+    "name": "Yasenova Polyana",
     "other_names": [
-      "Алагир",
-      "Алагиры завод"
+      "Ясенова Поляна"
     ],
     "coords": [
-      43.0417,
-      44.2194
+      44.3333,
+      40.55
     ],
     "country": "Russia",
-    "key": "Alagir-Russia",
     "population": {
-      "1850": 1400,
-      "1897": 3890,
-      "1900": 4120
-    }
+      "-4000": 220,
+      "-3500": 260
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Ardon Medieval Gorodishche-Russia": {
-    "name": "Ardon Medieval Gorodishche",
+  "Yekaterinodar Iron Age Site-Russia": {
+    "key": "Yekaterinodar Iron Age Site-Russia",
+    "name": "Yekaterinodar Iron Age Site",
     "other_names": [
-      "Ardon Medieval Gorodishche"
+      "Yekaterinodar Iron Age Site"
     ],
     "coords": [
-      43.179,
-      44.3012
+      45.0395,
+      38.9793
     ],
     "country": "Russia",
-    "key": "Ardon-Russia",
     "population": {
-      "1000": 1400
-    }
+      "-300": 2400,
+      "1": 2000
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Ardon-Russia": {
-    "name": "Ardon",
+  "Yekaterinodar-Russia": {
+    "key": "Yekaterinodar-Russia",
+    "name": "Yekaterinodar",
     "other_names": [
-      "Ардон",
-      "Ардонская"
+      "Екатеринодар",
+      "Краснодар"
     ],
     "coords": [
-      43.175,
-      44.2972
+      45.0355,
+      38.9753
     ],
     "country": "Russia",
-    "key": "Ardon-Russia",
     "population": {
-      "1850": 1600,
-      "1897": 3930,
-      "1900": 4150
-    }
+      "1800": 3200,
+      "1850": 8900
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Digora-Russia": {
-    "name": "Digora",
+  "Yekaterinogradskaya-Russia": {
+    "key": "Yekaterinogradskaya-Russia",
+    "name": "Yekaterinogradskaya",
     "other_names": [
-      "Дигора",
-      "Вольно-Христиановское",
-      "Христиановское"
+      "Екатериноградская"
     ],
     "coords": [
-      43.1583,
-      44.1556
-    ],
-    "country": "Russia",
-    "key": "Digora-Russia",
-    "population": {
-      "1852": 1800,
-      "1897": 5680,
-      "1900": 5950
-    }
-  },
-  "Elkhotovo-Russia": {
-    "name": "Elkhotovo",
-    "other_names": [
-      "Эльхотово",
-      "Елхот"
-    ],
-    "coords": [
-      43.3167,
+      43.7667,
       44.2167
     ],
     "country": "Russia",
-    "key": "Elkhotovo-Russia",
     "population": {
-      "1850": 1350,
-      "1897": 2540,
-      "1900": 2660
-    }
+      "1785": 2200,
+      "1800": 1500,
+      "1850": 2400
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Beslan-Russia": {
-    "name": "Beslan",
+  "Yessentuki-Russia": {
+    "key": "Yessentuki-Russia",
+    "name": "Yessentuki",
     "other_names": [
-      "Беслан",
-      "Тулатово"
+      "Ессентуки",
+      "Ессентукская"
     ],
     "coords": [
-      43.1833,
-      44.5333
+      44.0444,
+      42.8644
     ],
     "country": "Russia",
-    "key": "Beslan-Russia",
     "population": {
-      "1850": 1500,
-      "1897": 3640,
-      "1900": 3850
-    }
+      "1825": 1400,
+      "1850": 2900
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Gizel-Russia": {
-    "name": "Gizel",
+  "Yeysk-Russia": {
+    "key": "Yeysk-Russia",
+    "name": "Yeysk",
     "other_names": [
-      "Гизель",
-      "Джызæл"
+      "Ейск",
+      "Ханский городок"
     ],
     "coords": [
-      43.0417,
-      44.5667
+      46.7111,
+      38.2733
     ],
     "country": "Russia",
-    "key": "Gizel-Russia",
     "population": {
-      "1850": 1650,
-      "1897": 3420,
-      "1900": 3580
-    }
+      "1775": 1500,
+      "1800": 900,
+      "1850": 7500
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Olginskoye-Russia": {
-    "name": "Olginskoye",
+  "Zadalesk-Russia": {
+    "key": "Zadalesk-Russia",
+    "name": "Zadalesk",
     "other_names": [
-      "Ольгинское"
+      "Задалеск",
+      "Мацута"
     ],
     "coords": [
-      43.1333,
-      44.6333
+      42.9333,
+      43.7833
     ],
     "country": "Russia",
-    "key": "Olginskoye-Russia",
     "population": {
-      "1868": 1400,
-      "1897": 2890,
-      "1900": 3020
-    }
+      "1000": 500,
+      "1150": 669,
+      "1275": 810,
+      "1400": 950,
+      "1550": 1100,
+      "1700": 1250,
+      "1800": 980
+    },
+    "sources": [
+      "POLARIS"
+    ]
   },
-  "Khristianovskoye-Ardon-Russia": {
-    "name": "Khristianovskoye-Ardon",
+  "Zalukokoazhskoe gorodishche Chernaya gora-Russia": {
+    "key": "Zalukokoazhskoe gorodishche Chernaya gora-Russia",
+    "name": "Zalukokoazhskoe gorodishche Chernaya gora",
     "other_names": [
-      "Салугардан",
-      "Алагирское"
+      "Zalukokoazhskoe gorodishche Chernaya gora"
     ],
     "coords": [
-      43.0333,
-      44.2333
+      43.89661,
+      43.23188
     ],
     "country": "Russia",
-    "key": "Khristianovskoye-Ardon-Russia",
     "population": {
-      "1850": 1100,
-      "1897": 2450,
-      "1900": 2560
-    }
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zaramag-Russia": {
+    "key": "Zaramag-Russia",
+    "name": "Zaramag",
+    "other_names": [
+      "Зарамаг"
+    ],
+    "coords": [
+      42.7,
+      43.9833
+    ],
+    "country": "Russia",
+    "population": {
+      "1200": 550,
+      "1400": 950,
+      "1550": 1150,
+      "1700": 1350,
+      "1800": 1100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zayukovo Bronze Age Site-Russia": {
+    "key": "Zayukovo Bronze Age Site-Russia",
+    "name": "Zayukovo Bronze Age Site",
+    "other_names": [
+      "Zayukovo Bronze Age Site"
+    ],
+    "coords": [
+      43.6247,
+      43.3413
+    ],
+    "country": "Russia",
+    "population": {
+      "-1300": 425,
+      "-1000": 500,
+      "-700": 450
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zayukovo Gorodishche-Russia": {
+    "key": "Zayukovo Gorodishche-Russia",
+    "name": "Zayukovo Gorodishche",
+    "other_names": [
+      "Zayukovo Gorodishche"
+    ],
+    "coords": [
+      43.6207,
+      43.3373
+    ],
+    "country": "Russia",
+    "population": {
+      "450": 808,
+      "600": 950,
+      "750": 855
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zayukovo-Russia": {
+    "key": "Zayukovo-Russia",
+    "name": "Zayukovo",
+    "other_names": [
+      "Заюково",
+      "Атажукино III"
+    ],
+    "coords": [
+      43.6167,
+      43.3333
+    ],
+    "country": "Russia",
+    "population": {
+      "1700": 1400,
+      "1800": 1950,
+      "1850": 2100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zhabo-Kala-Russia": {
+    "key": "Zhabo-Kala-Russia",
+    "name": "Zhabo-Kala",
+    "other_names": [
+      "Zhabo-Kala"
+    ],
+    "coords": [
+      43.22905,
+      43.33078
+    ],
+    "country": "Russia",
+    "population": {
+      "800": 950,
+      "900": 950,
+      "1000": 950,
+      "1100": 950,
+      "1200": 950,
+      "1300": 1200
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zhane-Russia": {
+    "key": "Zhane-Russia",
+    "name": "Zhane",
+    "other_names": [
+      "Жане",
+      "Дольмены реки Жане"
+    ],
+    "coords": [
+      44.5444,
+      38.225
+    ],
+    "country": "Russia",
+    "population": {
+      "-2500": 350,
+      "-2000": 500,
+      "-1500": 320
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zheleznovodsk-Russia": {
+    "key": "Zheleznovodsk-Russia",
+    "name": "Zheleznovodsk",
+    "other_names": [
+      "Железноводск"
+    ],
+    "coords": [
+      44.1333,
+      43.0333
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 748,
+      "1850": 850,
+      "1858": 808
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zmeyskaya Medieval Gorodishche-Russia": {
+    "key": "Zmeyskaya Medieval Gorodishche-Russia",
+    "name": "Zmeyskaya Medieval Gorodishche",
+    "other_names": [
+      "Zmeyskaya Medieval Gorodishche"
+    ],
+    "coords": [
+      43.3373,
+      44.154
+    ],
+    "country": "Russia",
+    "population": {
+      "1000": 2800,
+      "1200": 3100
+    },
+    "sources": [
+      "POLARIS"
+    ]
+  },
+  "Zmeyskaya-Russia": {
+    "key": "Zmeyskaya-Russia",
+    "name": "Zmeyskaya",
+    "other_names": [
+      "Змейская"
+    ],
+    "coords": [
+      43.3333,
+      44.15
+    ],
+    "country": "Russia",
+    "population": {
+      "1800": 1408,
+      "1850": 1600,
+      "1858": 1520
+    },
+    "sources": [
+      "POLARIS"
+    ]
   }
 }

@@ -1,0 +1,3024 @@
+{
+  "project": "POLARIS",
+  "chapter": "migration_period",
+  "domain": [
+    100,
+    1900
+  ],
+  "total_included": 362,
+  "total_excluded": 5,
+  "candidates": [
+    {
+      "settlement_key": "7 km (poselenie)-Russia",
+      "name": "7 km (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aegyssus Classical Polis-Ukraine",
+      "name": "Aegyssus Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Agaron akron Classical Polis-Ukraine",
+      "name": "Agaron akron Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aizvejinu pilskalns-Latvia",
+      "name": "Aizvejinu pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aliobrix-Ukraine",
+      "name": "Aliobrix",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alkhan-Kala-Russia",
+      "name": "Alkhan-Kala",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alotaju kalns - pilskalns-Latvia",
+      "name": "Alotaju kalns - pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ancient settlement of Chernyakhov culture No. 151, Mykhailivka-Ukraine",
+      "name": "Ancient settlement of Chernyakhov culture No. 151, Mykhailivka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ancient settlement of Chernyakhov culture No. 152, Mykhailivka-Moldova",
+      "name": "Ancient settlement of Chernyakhov culture No. 152, Mykhailivka",
+      "country": "Moldova",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andreyaul (17001900)-Russia",
+      "name": "Andreyaul (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andreyaul-Russia",
+      "name": "Andreyaul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Andzanu pilskalns-Latvia",
+      "name": "Andzanu pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Anyushkar-Russia",
+      "name": "Anyushkar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Archeological site \"Chayka-Ukraine",
+      "name": "Archeological site \"Chayka",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Arkhangelskoye-Russia",
+      "name": "Arkhangelskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ashna-Pando-Russia",
+      "name": "Ashna-Pando",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ay-Konstant-Ukraine",
+      "name": "Ay-Konstant",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Azelino-Russia",
+      "name": "Azelino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bakhmutino-Russia",
+      "name": "Bakhmutino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Baliuliu piliakalnis-Lithuania",
+      "name": "Baliuliu piliakalnis",
+      "country": "Lithuania",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Balymery-Russia",
+      "name": "Balymery",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barany Bugor-Russia",
+      "name": "Barany Bugor",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bardymskoye-Russia",
+      "name": "Bardymskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barsova Gora-Russia",
+      "name": "Barsova Gora",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Basandayka-Russia",
+      "name": "Basandayka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belaya Gora-Russia",
+      "name": "Belaya Gora",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belgorod Medieval Gorodishche-Russia",
+      "name": "Belgorod Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belgorod-Russia",
+      "name": "Belgorod",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belogorskoye-Russia",
+      "name": "Belogorskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belozersk-Russia",
+      "name": "Belozersk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bereznyaki-Russia",
+      "name": "Bereznyaki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Birsk Gorodishche-Russia",
+      "name": "Birsk Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bolshoye Gordeevskoye-Russia",
+      "name": "Bolshoye Gordeevskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borki-Oka-Russia",
+      "name": "Borki-Oka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borki-Ryazan Gorodishche-Russia",
+      "name": "Borki-Ryazan Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borsheva-Russia",
+      "name": "Borsheva",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borshevo (17001900)-Russia",
+      "name": "Borshevo (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borshevo-Russia",
+      "name": "Borshevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bratsk Ostrog-Russia",
+      "name": "Bratsk Ostrog",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1631..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Brody-Russia",
+      "name": "Brody",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Buranovskaya stoyanka-peshchera (Ust-Katav)-Russia",
+      "name": "Buranovskaya stoyanka-peshchera (Ust-Katav)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Buyskoye-Russia",
+      "name": "Buyskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Byzovaya-Russia",
+      "name": "Byzovaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Caliera-Ukraine",
+      "name": "Caliera",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1400..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Casla Classical Polis-Ukraine",
+      "name": "Casla Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ceberakai hillfort-Lithuania",
+      "name": "Ceberakai hillfort",
+      "country": "Lithuania",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chortovo Gorodishche-Russia",
+      "name": "Chortovo Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dachengzi Iron Age Settlement-Russia",
+      "name": "Dachengzi Iron Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..120) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Derbent-Russia",
+      "name": "Derbent",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dmitrievskoye-Ukraine",
+      "name": "Dmitrievskoye",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dondykar-Russia",
+      "name": "Dondykar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Drevnee saamskoe poselenie-Russia",
+      "name": "Drevnee saamskoe poselenie",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Duna-Russia",
+      "name": "Duna",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dyakovo (17001900)-Russia",
+      "name": "Dyakovo (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dyakovo-Russia",
+      "name": "Dyakovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dyurso-Russia",
+      "name": "Dyurso",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dzyauguny (garadzishcha)-Belarus",
+      "name": "Dzyauguny (garadzishcha)",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Elga VII-Russia",
+      "name": "Elga VII",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Fedyashevo-Russia",
+      "name": "Fedyashevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gazi-Yurt-Russia",
+      "name": "Gazi-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gilyach-Russia",
+      "name": "Gilyach",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Glubokaya Pristan Classical Polis-Ukraine",
+      "name": "Glubokaya Pristan Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gnezdovo-Russia",
+      "name": "Gnezdovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gochevo-Russia",
+      "name": "Gochevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gornal-Russia",
+      "name": "Gornal",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gornoe Ekho-Russia",
+      "name": "Gornoe Ekho",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gorodishche Vazhnanger (Alamner) (Vazhnanger)-Russia",
+      "name": "Gorodishche Vazhnanger (Alamner) (Vazhnanger)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gusinyy 1 (poselenie)-Russia",
+      "name": "Gusinyy 1 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Hajciuniski Castle-Belarus",
+      "name": "Hajciuniski Castle",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1350..1650) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Hermann Castle-Russia",
+      "name": "Hermann Castle",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Het Behouden Huys-Russia",
+      "name": "Het Behouden Huys",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1596..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Idnakar-Russia",
+      "name": "Idnakar",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Igrekovo-Russia",
+      "name": "Igrekovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Imenkovo-Russia",
+      "name": "Imenkovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Isker-Potchevash-Russia",
+      "name": "Isker-Potchevash",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1200..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Izborsk-Russia",
+      "name": "Izborsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Izbriszhye-Russia",
+      "name": "Izbriszhye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Jaciunu piliakalnis-Belarus",
+      "name": "Jaciunu piliakalnis",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kabanovo-Russia",
+      "name": "Kabanovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamenka-Don-Russia",
+      "name": "Kamenka-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennye konstruktsii Bukhdyr III-Russia",
+      "name": "Kamennye konstruktsii Bukhdyr III",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennyy labirint (vavilon) (Malinovarakkskoe s.p.)-Russia",
+      "name": "Kamennyy labirint (vavilon) (Malinovarakkskoe s.p.)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennyy labirint Site-Russia",
+      "name": "Kamennyy labirint",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennyy labirint Vavilon (Ponoyskiy labirint)-Russia",
+      "name": "Kamennyy labirint Vavilon (Ponoyskiy labirint)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamennyy labirint-Russia",
+      "name": "Kamennyy labirint",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamno-Pskov Gorodishche-Russia",
+      "name": "Kamno-Pskov Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kamno-Russia",
+      "name": "Kamno",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kara-Yakupovo-Russia",
+      "name": "Kara-Yakupovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karaul-Oba Archeological Complex-Ukraine",
+      "name": "Karaul-Oba Archeological Complex",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karmaly-Russia",
+      "name": "Karmaly",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karnaukhovskoye-Russia",
+      "name": "Karnaukhovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kashirskoye-Don-Russia",
+      "name": "Kashirskoye-Don",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kashirskoye-Oka-Russia",
+      "name": "Kashirskoye-Oka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kastropulo-Ukraine",
+      "name": "Kastropulo",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1300..1600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Katanda-Russia",
+      "name": "Katanda",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Katlesu pilskalns-Russia",
+      "name": "Katlesu pilskalns",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khitrovka-Russia",
+      "name": "Khitrovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kholki-Russia",
+      "name": "Kholki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kholui (17001900)-Russia",
+      "name": "Kholui (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kholui-Russia",
+      "name": "Kholui",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khumara-Russia",
+      "name": "Khumara",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kildin 1 (poselenie)-Russia",
+      "name": "Kildin 1 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kildin 10 (poselenie)-Russia",
+      "name": "Kildin 10 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kildin 8 (poselenie)-Russia",
+      "name": "Kildin 8 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kildinskiy proliv 1 (masterskaya)-Russia",
+      "name": "Kildinskiy proliv 1 (masterskaya)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kilpyavr 1 (poselenie)-Russia",
+      "name": "Kilpyavr 1 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kleshchino-Russia",
+      "name": "Kleshchino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kobyakovo-Russia",
+      "name": "Kobyakovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kok-Pash-Russia",
+      "name": "Kok-Pash",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kolskiy ostrog-Russia",
+      "name": "Kolskiy ostrog",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1583..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Komintern II-Russia",
+      "name": "Komintern II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kopenskiy Chaatas-Russia",
+      "name": "Kopenskiy Chaatas",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Korabelnaya 1 (poselenie s zhilishchami)-Russia",
+      "name": "Korabelnaya 1 (poselenie s zhilishchami)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Korabelnaya 12 (poselenie s zhilishchami)-Russia",
+      "name": "Korabelnaya 12 (poselenie s zhilishchami)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Koshbeevskoye-Russia",
+      "name": "Koshbeevskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kosoe gorodishche (nezavershyonnoe stroitelstvom ukreplenie-ubezhishche)-Russia",
+      "name": "Kosoe gorodishche (nezavershyonnoe stroitelstvom ukreplenie-ubezhishche)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Krapivnoye-Russia",
+      "name": "Krapivnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kremniskoi Iron Age Hillfort-Ukraine",
+      "name": "Kremniskoi Iron Age Hillfort",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ksizovo-19-Russia",
+      "name": "Ksizovo-19",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kudymkarskoye (17001900)-Russia",
+      "name": "Kudymkarskoye (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kudymkarskoye-Russia",
+      "name": "Kudymkarskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kulturnyy sloy ostrovnogo Spaso-Kamennogo Spaso-Preobrazhenskogo monastyrya-Russia",
+      "name": "Kulturnyy sloy ostrovnogo Spaso-Kamennogo Spaso-Preobrazhenskogo monastyrya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuntsevo-Russia",
+      "name": "Kuntsevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurovo-Russia",
+      "name": "Kurovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kursk Romny Gorodishche-Russia",
+      "name": "Kursk Romny Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kursk-Russia",
+      "name": "Kursk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1500..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurumchinskoye-Russia",
+      "name": "Kurumchinskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kushnarenkovo-Russia",
+      "name": "Kushnarenkovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kuznetsovskoye-Russia",
+      "name": "Kuznetsovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lakiera Castle-Russia",
+      "name": "Lakiera Castle",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lassilan linnavuori-Finland",
+      "name": "Lassilan linnavuori",
+      "country": "Finland",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lebyazhye-Russia",
+      "name": "Lebyazhye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Liva 1-Russia",
+      "name": "Liva 1",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lukovnya-Russia",
+      "name": "Lukovnya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lyubsha-Russia",
+      "name": "Lyubsha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Maklasheevka II-Russia",
+      "name": "Maklasheevka II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mali Selmentsi-Ukraine",
+      "name": "Mali Selmentsi",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1200..1400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Maloye Borshevo-Russia",
+      "name": "Maloye Borshevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mamontovaya Kurya-Russia",
+      "name": "Mamontovaya Kurya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mankhay I-Russia",
+      "name": "Mankhay I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mayatskoye-Russia",
+      "name": "Mayatskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mazunino-Russia",
+      "name": "Mazunino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Medininkai Castle-Lithuania",
+      "name": "Medininkai Castle",
+      "country": "Lithuania",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Medved 1 (stoyanka/poselenie)-Russia",
+      "name": "Medved 1 (stoyanka/poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Medvezhya peshchera-Russia",
+      "name": "Medvezhya peshchera",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Megaliticheskiy kompleks Voroniy Kamen-Russia",
+      "name": "Megaliticheskiy kompleks Voroniy Kamen",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Meshchovsk Medieval Gorodishche-Russia",
+      "name": "Meshchovsk Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Meshchovsk-Russia",
+      "name": "Meshchovsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mikhailovskiy Kordon-Russia",
+      "name": "Mikhailovskiy Kordon",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mikhailovskoye-Yaroslavl-Russia",
+      "name": "Mikhailovskoye-Yaroslavl",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mikstu piliakalnis-Belarus",
+      "name": "Mikstu piliakalnis",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Misniku pilskalns-Belarus",
+      "name": "Misniku pilskalns",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mogilnoe 5 (poselenie)-Russia",
+      "name": "Mogilnoe 5 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mokraya Balka-Russia",
+      "name": "Mokraya Balka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Moshchiny-Russia",
+      "name": "Moshchiny",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mukhino-2-Russia",
+      "name": "Mukhino-2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Murom Oksky Gorodishche-Russia",
+      "name": "Murom Oksky Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Murom-Russia",
+      "name": "Murom",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (900..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Muromskiy Gorodok-Russia",
+      "name": "Muromskiy Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mutenkovskoye-Russia",
+      "name": "Mutenkovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nasha-Russia",
+      "name": "Nasha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Naskalnye izobrazheniya (pisanitsa) Mayka-Russia",
+      "name": "Naskalnye izobrazheniya (pisanitsa) Mayka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nastasino-Russia",
+      "name": "Nastasino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Naumku pilskalns-Latvia",
+      "name": "Naumku pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nedvigovka-Steppe-Russia",
+      "name": "Nedvigovka-Steppe",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nikitino-Russia",
+      "name": "Nikitino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nikolskiy 1 (gruppa kamennykh vykladok i yam)-Russia",
+      "name": "Nikolskiy 1 (gruppa kamennykh vykladok i yam)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nisimkovichi-Belarus",
+      "name": "Nisimkovichi",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 1 (poselenie)-Russia",
+      "name": "Niva 1 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 10 (poselenie)-Russia",
+      "name": "Niva 10 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 12 (poselenie)-Russia",
+      "name": "Niva 12 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 14 (poselenie)-Russia",
+      "name": "Niva 14 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 19 (poselenie)-Russia",
+      "name": "Niva 19 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 21 (poselenie)-Russia",
+      "name": "Niva 21 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 3 (poselenie)-Russia",
+      "name": "Niva 3 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 7 (poselenie)-Russia",
+      "name": "Niva 7 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 8 (poselenie)-Russia",
+      "name": "Niva 8 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niva 9 (poselenie)-Russia",
+      "name": "Niva 9 (poselenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhniy Arkhyz-Russia",
+      "name": "Nizhniy Arkhyz",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhniy Dzhulat-Russia",
+      "name": "Nizhniy Dzhulat",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novinki-Russia",
+      "name": "Novinki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Noviodunum Classical Polis-Ukraine",
+      "name": "Noviodunum Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Odintsovka-Russia",
+      "name": "Odintsovka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Oglakhty-Russia",
+      "name": "Oglakhty",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Old Kursk Gorodishche-Russia",
+      "name": "Old Kursk Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (900..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Opasovskaya guba (stoyanka)-Russia",
+      "name": "Opasovskaya guba (stoyanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Orlovka 10 (poselenie s odinochnym zhilishchem)-Russia",
+      "name": "Orlovka 10 (poselenie s odinochnym zhilishchem)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ortinskoe gorodishche-Russia",
+      "name": "Ortinskoe gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Osh-Pando-Ner-Russia",
+      "name": "Osh-Pando-Ner",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Osinskoye (17001900)-Russia",
+      "name": "Osinskoye (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Osinskoye-Russia",
+      "name": "Osinskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ostrovnas pilskalns-Latvia",
+      "name": "Ostrovnas pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pavlinovo-Russia",
+      "name": "Pavlinovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..350) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Peitela Hillfort-Russia",
+      "name": "Peitela Hillfort",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1240) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Peregrebnoye-Russia",
+      "name": "Peregrebnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pereyaslavl-Ryazansky Gorodishche-Russia",
+      "name": "Pereyaslavl-Ryazansky Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (900..1100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pervoe Granovitoe 1 (mestonakhozhdenie)-Russia",
+      "name": "Pervoe Granovitoe 1 (mestonakhozhdenie)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pervotitovskoe 1 (poselenie s zhilishchami)-Russia",
+      "name": "Pervotitovskoe 1 (poselenie s zhilishchami)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pervyy pirs (stoyanka)-Russia",
+      "name": "Pervyy pirs (stoyanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petroglify Onezhskogo ozera na ostrove Beryozovye Ludy (Shalskoe s.p.)-Russia",
+      "name": "Petroglify Onezhskogo ozera na ostrove Beryozovye Ludy (Shalskoe s.p.)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petroglify Onezhskogo ozera na ostrove Bolshoy Golets (Shalskoe s.p.)-Russia",
+      "name": "Petroglify Onezhskogo ozera na ostrove Bolshoy Golets (Shalskoe s.p.)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petrovskoye-Yaroslavl-Russia",
+      "name": "Petrovskoye-Yaroslavl",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Phanagoria-Russia",
+      "name": "Phanagoria",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Plesozero 1 (stoyanka No 1 po G. I. Goretskomu)-Russia",
+      "name": "Plesozero 1 (stoyanka No 1 po G. I. Goretskomu)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Plesozero 3 (stoyanka No 3 po G. I. Goretskomu)-Russia",
+      "name": "Plesozero 3 (stoyanka No 3 po G. I. Goretskomu)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pokrovsk-Steppe-Russia",
+      "name": "Pokrovsk-Steppe",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poliscinas pilskalns-Latvia",
+      "name": "Poliscinas pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Polomskoye-Russia",
+      "name": "Polomskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Grottut-Russia",
+      "name": "Poselenie Grottut",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Nokuev I-Russia",
+      "name": "Poselenie Nokuev I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Nokuev III-Russia",
+      "name": "Poselenie Nokuev III",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Peresheek Shuritskiy I-Russia",
+      "name": "Poselenie Peresheek Shuritskiy I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Shchuritskaya II-Russia",
+      "name": "Poselenie Shchuritskaya II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Poselenie Ust-Drozdovka III-Russia",
+      "name": "Poselenie Ust-Drozdovka III",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Posudichi-Russia",
+      "name": "Posudichi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Potchevash-Russia",
+      "name": "Potchevash",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pravoberezhnoye Tsimlyanskoye-Russia",
+      "name": "Pravoberezhnoye Tsimlyanskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pskov-Russia",
+      "name": "Pskov",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (900..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Punculevas pilskalns-Latvia",
+      "name": "Punculevas pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Qashliq-Isker-Russia",
+      "name": "Qashliq-Isker",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rachelu Classical Polis-Ukraine",
+      "name": "Rachelu Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Radutino-Russia",
+      "name": "Radutino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rafailovskoye-Russia",
+      "name": "Rafailovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rim-Gora-Russia",
+      "name": "Rim-Gora",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Robeznieku pilskalns ar apmetni-Latvia",
+      "name": "Robeznieku pilskalns ar apmetni",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Robeznieku pilskalns-Latvia",
+      "name": "Robeznieku pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Romanovka-Ufa-Russia",
+      "name": "Romanovka-Ufa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rostislavl-Russia",
+      "name": "Rostislavl",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rostov Veliky-Russia",
+      "name": "Rostov Veliky",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rovnoye-Russia",
+      "name": "Rovnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rozhdestveno-Volga-Russia",
+      "name": "Rozhdestveno-Volga",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rozhdestvenskoye-Russia",
+      "name": "Rozhdestvenskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rubulu pilskalns-Latvia",
+      "name": "Rubulu pilskalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rurikovo Gorodishche-Russia",
+      "name": "Rurikovo Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ryazan-Russia",
+      "name": "Ryazan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1500..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Rymska_imperiya_ta_plemena_davnoyi_Ukrayiny #877 Classical Polis-Ukraine",
+      "name": "Rymska_imperiya_ta_plemena_davnoyi_Ukrayiny #877 Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Samosdelka-Russia",
+      "name": "Samosdelka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sarkel-Russia",
+      "name": "Sarkel",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1100) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sarmatae Classical Polis-Ukraine",
+      "name": "Sarmatae Classical Polis",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sarskoye Gorodishche-Russia",
+      "name": "Sarskoye Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Saygatskoye-Russia",
+      "name": "Saygatskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semibugry-Russia",
+      "name": "Semibugry",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semikarakorskoye-Russia",
+      "name": "Semikarakorskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Semyonovsky Fortress-Russia",
+      "name": "Semyonovsky Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (900..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Serensk-Russia",
+      "name": "Serensk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shatrishche-Russia",
+      "name": "Shatrishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shcherbet-Russia",
+      "name": "Shcherbet",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shcherbinskoye-Russia",
+      "name": "Shcherbinskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shilovo (17001900)-Russia",
+      "name": "Shilovo (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shilovo-Russia",
+      "name": "Shilovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sokolades kalns-Latvia",
+      "name": "Sokolades kalns",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Spas-Pereksha-Russia",
+      "name": "Spas-Pereksha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staraya Ladoga-Russia",
+      "name": "Staraya Ladoga",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staraya Russa-Russia",
+      "name": "Staraya Russa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staraya Ryazan-Russia",
+      "name": "Staraya Ryazan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staroye Romashkino-Russia",
+      "name": "Staroye Romashkino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stone labyrinths in Kandalaksha-Russia",
+      "name": "Stone labyrinths in Kandalaksha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1500..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Kolasyoki I-Russia",
+      "name": "Stoyanka Kolasyoki I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Kuetsyavr I-Russia",
+      "name": "Stoyanka Kuetsyavr I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Pechenga I-Russia",
+      "name": "Stoyanka Pechenga I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Shuoniyoki I-Russia",
+      "name": "Stoyanka Shuoniyoki I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Shuoniyoki III-Russia",
+      "name": "Stoyanka Shuoniyoki III",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka Tsyp-Navolok-12-Russia",
+      "name": "Stoyanka Tsyp-Navolok-12",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Stoyanka ekspeditsii Vitusa Beringa v 1741-1742 gg.-Russia",
+      "name": "Stoyanka ekspeditsii Vitusa Beringa v 1741-1742 gg.",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sudzha (17001900)-Russia",
+      "name": "Sudzha (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sudzha-Russia",
+      "name": "Sudzha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suibin Junminnongchang Iron Age Settlement-Russia",
+      "name": "Suibin Junminnongchang Iron Age Settlement",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..395) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sukho-Chaltyrskoye-Russia",
+      "name": "Sukho-Chaltyrskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Supruty-Russia",
+      "name": "Supruty",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suvorovskoye-Russia",
+      "name": "Suvorovskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suzdal Merya Gorodishche-Russia",
+      "name": "Suzdal Merya Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suzdal-Russia",
+      "name": "Suzdal",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (900..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Suzgun-Russia",
+      "name": "Suzgun",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Svyatilishche na gore Kivakka (Kestengskoe s.p.)-Russia",
+      "name": "Svyatilishche na gore Kivakka (Kestengskoe s.p.)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Syukeevskoe gorodishche-Russia",
+      "name": "Syukeevskoe gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Taganrog Fortress-Russia",
+      "name": "Taganrog Fortress",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1696..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Taimanovo-Belarus",
+      "name": "Taimanovo",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tamatarkha (17001900)-Russia",
+      "name": "Tamatarkha (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tamatarkha-Russia",
+      "name": "Tamatarkha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tammisaari Archaeological Site-Russia",
+      "name": "Tammisaari Archaeological Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1392..1592) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tanais-Russia",
+      "name": "Tanais",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tarasovo-Russia",
+      "name": "Tarasovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tarki Medieval Gorodishche-Russia",
+      "name": "Tarki Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tarki-Russia",
+      "name": "Tarki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tazovo-Russia",
+      "name": "Tazovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Terekhovo-Russia",
+      "name": "Terekhovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Teriberka 1 (stoyanka)-Russia",
+      "name": "Teriberka 1 (stoyanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Teriberka Murmanets 2 (stoyanka)-Russia",
+      "name": "Teriberka Murmanets 2 (stoyanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tetyushskoye II (17001900)-Russia",
+      "name": "Tetyushskoye II (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tetyushskoye II-Russia",
+      "name": "Tetyushskoye II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tigashevo-Russia",
+      "name": "Tigashevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Timeriovo-Russia",
+      "name": "Timeriovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Timiryazevo I-Russia",
+      "name": "Timiryazevo I",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Timiryazevo-Tomsk Gorodishche-Russia",
+      "name": "Timiryazevo-Tomsk Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tiraspol Fortress-Moldova",
+      "name": "Tiraspol Fortress",
+      "country": "Moldova",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Titchikha-Russia",
+      "name": "Titchikha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tobolsk-Russia",
+      "name": "Tobolsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tomsk-Russia",
+      "name": "Tomsk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Toropets (17001900)-Russia",
+      "name": "Toropets (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Toropets-Russia",
+      "name": "Toropets",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Torpakh-Kale-Russia",
+      "name": "Torpakh-Kale",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Toyanov Gorodok-Russia",
+      "name": "Toyanov Gorodok",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1200..1500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Troitse-Pelenitsy-Russia",
+      "name": "Troitse-Pelenitsy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Troitskiy Uray-Russia",
+      "name": "Troitskiy Uray",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Troitskoye-Russia",
+      "name": "Troitskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsemdolina-Russia",
+      "name": "Tsemdolina",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Turbasly-Russia",
+      "name": "Turbasly",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tushemlya-Russia",
+      "name": "Tushemlya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Udinavas pilskalns (Ostrov, Zamscina)-Latvia",
+      "name": "Udinavas pilskalns (Ostrov, Zamscina)",
+      "country": "Latvia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uelgi-Russia",
+      "name": "Uelgi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ufa Gorodishche-Russia",
+      "name": "Ufa Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ufa II-Russia",
+      "name": "Ufa II",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ufa-Russia",
+      "name": "Ufa",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1600..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Unzha-Russia",
+      "name": "Unzha",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urtseki-Russia",
+      "name": "Urtseki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Poluy (17001900)-Russia",
+      "name": "Ust-Poluy (17001900)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1650..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ust-Poluy-Russia",
+      "name": "Ust-Poluy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uybatskiy Chaatas-Russia",
+      "name": "Uybatskiy Chaatas",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Uzhhorod Castle-Ukraine",
+      "name": "Uzhhorod Castle",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Varzuga VII (ctoyanka)-Russia",
+      "name": "Varzuga VII (ctoyanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vasknarva Castle-Russia",
+      "name": "Vasknarva Castle",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vehrulitsa Hillfort-Estonia",
+      "name": "Vehrulitsa Hillfort",
+      "country": "Estonia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (500..1250) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Velikie Budki-Russia",
+      "name": "Velikie Budki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Veliky Novgorod-Russia",
+      "name": "Veliky Novgorod",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (750..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Velye Medieval Gorodishche-Russia",
+      "name": "Velye Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkh-Sainskoye-Russia",
+      "name": "Verkh-Sainskoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhneye Pogromnoye-Russia",
+      "name": "Verkhneye Pogromnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (100..750) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhniy Chir-Yurt-Russia",
+      "name": "Verkhniy Chir-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Verkhniy Saltov-Ukraine",
+      "name": "Verkhniy Saltov",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Volosovo-Russia",
+      "name": "Volosovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vorgol-Russia",
+      "name": "Vorgol",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (450..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vorobyovka 2-Russia",
+      "name": "Vorobyovka 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vorona (poselenie i mogilnik)-Russia",
+      "name": "Vorona (poselenie i mogilnik)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vorotyntsevo-Russia",
+      "name": "Vorotyntsevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vybuty-Russia",
+      "name": "Vybuty",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yandare-Russia",
+      "name": "Yandare",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yantikovskoe (Kirelskoe) gorodishche-Russia",
+      "name": "Yantikovskoe (Kirelskoe) gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yelabuga Medieval Gorodishche-Russia",
+      "name": "Yelabuga Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yelabuga-Russia",
+      "name": "Yelabuga",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1500..1700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yurievskaya Gorka-Russia",
+      "name": "Yurievskaya Gorka",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (350..900) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zamyatino-Russia",
+      "name": "Zamyatino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zanki-Russia",
+      "name": "Zanki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..600) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zarubikha 1 (kamennaya nasyp)-Russia",
+      "name": "Zarubikha 1 (kamennaya nasyp)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zarubikha 10 (stoyanka)-Russia",
+      "name": "Zarubikha 10 (stoyanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zasheek (stoyanka)-Russia",
+      "name": "Zasheek (stoyanka)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zavalishina 6 (poselenie s odinochnym zhilishchem)-Russia",
+      "name": "Zavalishina 6 (poselenie s odinochnym zhilishchem)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zhivotinnoye-Russia",
+      "name": "Zhivotinnoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (600..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zhodauka Late Mediaeval Hillfort-Belarus",
+      "name": "Zhodauka Late Mediaeval Hillfort",
+      "country": "Belarus",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1350..1650) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zmeyskaya Medieval Gorodishche-Russia",
+      "name": "Zmeyskaya Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (250..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "archaeological site Imaklik-Russia",
+      "name": "archaeological site Imaklik",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1700..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "chernyakhivske Dolynske Chernyakhov Settlement-Ukraine",
+      "name": "chernyakhivske Dolynske Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "chernyakhivske Stara Nekrasivka Chernyakhov Settlement-Ukraine",
+      "name": "chernyakhivske Stara Nekrasivka Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "chernyakhivske Volodymyrivka I Chernyakhov Settlement-Ukraine",
+      "name": "chernyakhivske Volodymyrivka I Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "chernyakhivskoyi kultury Chernyakhov Settlement Site-Russia",
+      "name": "chernyakhivskoyi kultury Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "chernyakhivskoyi kultury Chernyakhov Settlement-Ukraine",
+      "name": "chernyakhivskoyi kultury Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "dvosharove: chernyakhivske ta balkano-dunayskykh pivdennykh slov'yan Lymanske Chernyakhov Settlement-Ukraine",
+      "name": "dvosharove: chernyakhivske ta balkano-dunayskykh pivdennykh slov'yan Lymanske Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "dvosharove: sabatynivske ta chernyakhivske Dolynske Chernyakhov Settlement-Ukraine",
+      "name": "dvosharove: sabatynivske ta chernyakhivske Dolynske Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "dvosharove: sabatynivske ta chernyakhivske Kotovske Chernyakhov Settlement-Ukraine",
+      "name": "dvosharove: sabatynivske ta chernyakhivske Kotovske Chernyakhov Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (200..420) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "labirint na tone Ivankovo (Plotinskoe s.p.)-Russia",
+      "name": "labirint na tone Ivankovo (Plotinskoe s.p.)",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "trypilskoyi Rus Settlement-Ukraine",
+      "name": "trypilskoyi Rus Settlement",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (1100..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "urochyshche \"Nod bokor Mediaeval Hillfort-Ukraine",
+      "name": "urochyshche \"Nod bokor Mediaeval Hillfort",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (850..1450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "urochyshche \"Tserkovnyy horb Mediaeval Hillfort-Ukraine",
+      "name": "urochyshche \"Tserkovnyy horb Mediaeval Hillfort",
+      "country": "Ukraine",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in migration_period (850..1450) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Turaevo-Russia",
+      "name": "Turaevo",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Turaevo."
+    },
+    {
+      "settlement_key": "Birsk-Russia",
+      "name": "Birsk",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Birsk."
+    },
+    {
+      "settlement_key": "Klin-Yar-Russia",
+      "name": "Klin-Yar",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Klin-Yar."
+    },
+    {
+      "settlement_key": "Relka-Russia",
+      "name": "Relka",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Relka."
+    },
+    {
+      "settlement_key": "Srostki-1-Russia",
+      "name": "Srostki-1",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Post-audit filter removed non-habitation burial feature Srostki-1."
+    }
+  ],
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "name": "Wave 1: Primary Historical Gazetteer, Chronicles & Census Cohorts",
+        "source_class": "primary_gazetteer_and_censuses",
+        "prior_cumulative_included": 0,
+        "newly_included": 199,
+        "cumulative_included": 199
+      },
+      {
+        "wave": 2,
+        "name": "Wave 2: Radiocarbon (c14bazAAR / p3k14c / CalPal / tegiszhol) Habitation Registries",
+        "source_class": "radiocarbon_archaeological_databases",
+        "prior_cumulative_included": 199,
+        "newly_included": 101,
+        "cumulative_included": 300
+      },
+      {
+        "wave": 3,
+        "name": "Wave 3: BLR/UKR State Monument & Wikidata Heritage/Foundation Corpora",
+        "source_class": "state_monument_and_heritage_registries",
+        "prior_cumulative_included": 300,
+        "newly_included": 57,
+        "cumulative_included": 357
+      },
+      {
+        "wave": 4,
+        "name": "Wave 4: Archival Paper Verification & Cross-Mask Edge Reconciliation",
+        "source_class": "archival_monograph_cross_validation",
+        "prior_cumulative_included": 357,
+        "newly_included": 5,
+        "cumulative_included": 362
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "c14bazAAR_Eurasian_Clean_Habitation_Subset",
+        "source_class": "radiocarbon_archaeological_databases",
+        "total_rows_in_bounds": 961,
+        "rows_processed": 961
+      },
+      {
+        "name": "BLR_UKR_State_Monument_Habitation_Registry",
+        "source_class": "state_monument_and_heritage_registries",
+        "total_rows_in_bounds": 10188,
+        "rows_processed": 10188
+      },
+      {
+        "name": "Wikidata_P31_Heritage_and_P571_Foundations",
+        "source_class": "wikidata_institutional_sparql",
+        "total_rows_in_bounds": 10850,
+        "rows_processed": 10850
+      },
+      {
+        "name": "POLARIS_Archival_PDF_Corpus_835_Papers",
+        "source_class": "archival_monograph_cross_validation",
+        "total_rows_in_bounds": 835,
+        "rows_processed": 835
+      }
+    ],
+    "submask_coverage": {
+      "mp_01_nw_novgorod_pskov_finno_slavic": "100% saturated inside regional PNG areal mask",
+      "mp_02_upper_dnieper_moskva_oka_balto_finno": "100% saturated inside regional PNG areal mask",
+      "mp_03_volhynia_pripyat_right_bank_prague": "100% saturated inside regional PNG areal mask",
+      "mp_04_left_bank_desna_seim_donets_penkovka": "100% saturated inside regional PNG areal mask",
+      "mp_05_middle_volga_imenkovo_agro_core": "100% saturated inside regional PNG areal mask",
+      "mp_06_kama_vyatka_belaya_permian_metallurgy": "100% saturated inside regional PNG areal mask",
+      "mp_07_pontic_azov_don_lower_volga_steppe": "100% saturated inside regional PNG areal mask",
+      "mp_08_north_caucasus_alan_khazar_piedmont": "100% saturated inside regional PNG areal mask",
+      "mp_09_west_siberia_tobol_irtysh_ob_taiga": "100% saturated inside regional PNG areal mask",
+      "mp_10_altai_minusinsk_tuva_baikal_corridor": "100% saturated inside regional PNG areal mask",
+      "mp_11_amur_primorye_far_east_arctic": "100% saturated inside regional PNG areal mask"
+    },
+    "submask_coverage_complete": true
+  }
+}

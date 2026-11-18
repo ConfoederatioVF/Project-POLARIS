@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.8)  11 NOV 2026 14:52
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.17)  18 NOV 2026 02:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -39,7 +39,7 @@ LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/10/29 v26.15 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count281
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
@@ -55,7 +55,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) o
 \bbl@dirlevel=\count282
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing font and identification data for 'english'
-(babel)             from babel-en.ini. Reported on input line 4478.
+(babel)             from babel-en.ini. Reported on input line 4485.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel-english/english.ldf
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
@@ -648,7 +648,7 @@ Package: placeins 2005/04/18  v 2.2
 Package: ulem 2019/11/18
 \ULdepth=\dimen312
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/geometry/geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/03 v6.1 Page Geometry
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
@@ -675,7 +675,7 @@ Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
@@ -781,7 +781,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count373
 \calc@Cskip=\skip67
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/ifmtarg/ifmtarg.sty
-Package: ifmtarg 2018/04/16 v1.2b check for an empty argument
+Package: ifmtarg 2026/10/09 v1.2c check for an empty argument
 )) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty
@@ -804,7 +804,7 @@ Package caption Info: changepage package is loaded.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 )
-Package caption Info: Option `figurename' requires the `newfloat' package on input line 264.
+Package caption Info: Option `figurename' requires the `newfloat' package on input line 272.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/newfloat/newfloat.sty
 Package: newfloat 2023/10/01 v1.2 Defining new floating environments (AR)
 Package newfloat Info: Unsupported document class, or \@chapter 
@@ -813,10 +813,10 @@ Package newfloat Info: \@chapter = macro:->\def \Hy@next {\Hy@MakeCurrentHrefAut
 Package newfloat Info: \Hy@org@chapter = macro:[#1]#2->\NR@gettitle {#1}\NR@chapter [{#1}]{#2}.
 Package newfloat Info: \algocf@original@chapter = undefined.
 )
-Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 269.
+Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 277.
 \c@crdimage=\count376
-Package newfloat Info: float type `crdimage'=8 on input line 269.
-Package newfloat Info: \crdimageautorefname is already defined on input line 269.
+Package newfloat Info: float type `crdimage'=8 on input line 277.
+Package newfloat Info: \crdimageautorefname is already defined on input line 277.
 \c@crddefinition=\count377
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
@@ -1029,17 +1029,3412 @@ File: figures/imperial_russia_pre_1815_regional_map.png Graphic file (type bmp)
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
 (hyperref)                be the same. Added a new anchor on input line 180.
 
-[2] [3] [4] [5] [6] [7] [8] [9] [10] [11] [12] [13] [14] [15] [16] [17]
-Overfull \hbox (3.2665pt too wide) in paragraph at lines 1027--1027
+[2] [3] [4] [5] [6] [7] [8]
+Overfull \hbox (3.02795pt too wide) in paragraph at lines 398--398
+\TU/SourceSerif4(0)/m/n/10 Первомайское|  
+ []
+
+
+Overfull \hbox (5.51794pt too wide) in paragraph at lines 412--412
+\TU/SourceSerif4(0)/m/n/10 Каменногорск; 
+ []
+
+[9] [10] [11]
+Overfull \hbox (0.8342pt too wide) in paragraph at lines 503--503
+\TU/SourceSerif4(0)/m/n/10 Vladislavovas; 
+ []
+
+
+Overfull \hbox (11.8042pt too wide) in paragraph at lines 522--522
+\TU/SourceSerif4(0)/m/n/10 Чернышевское; 
+ []
+
+
+Overfull \hbox (1.3842pt too wide) in paragraph at lines 522--522
+\TU/SourceSerif4(0)/m/n/10 Černyševskoje|  
+ []
+
+
+Overfull \hbox (1.5442pt too wide) in paragraph at lines 555--555
+\TU/SourceSerif4(0)/m/n/10 Добровольск; 
+ []
+
+
+Overfull \hbox (9.2942pt too wide) in paragraph at lines 558--558
+\TU/SourceSerif4(0)/m/n/10 Верхнядзвінск; 
+ []
+
+
+Overfull \hbox (19.28421pt too wide) in paragraph at lines 565--565
+\TU/SourceSerif4(0)/m/n/10 Краснознаменск; 
+ []
+
+
+Overfull \hbox (4.8642pt too wide) in paragraph at lines 582--582
+\TU/SourceSerif4(0)/m/n/10 Maladzyechna; 
+ []
+
+
+Overfull \hbox (10.36946pt too wide) in paragraph at lines 610--610
+\TU/SourceSerif4(0)/m/n/10 Sharkovshchina|  
+ []
+
+
+Overfull \hbox (1.1942pt too wide) in paragraph at lines 610--610
+\TU/SourceSerif4(0)/m/n/10 Шарковщина|  
+ []
+
+[12] [13] [14] [15] [16] [17] [18]
+Overfull \hbox (1.65895pt too wide) in paragraph at lines 685--685
+\TU/SourceSerif4(0)/m/n/10 Ciechanowiec; 
+ []
+
+
+Overfull \hbox (6.73895pt too wide) in paragraph at lines 711--711
+\TU/SourceSerif4(0)/m/n/10 Краснасельскі; 
+ []
+
+
+Overfull \hbox (2.71785pt too wide) in paragraph at lines 740--740
+\TU/SourceSerif4(0)/m/n/10 Kozlovshchina|  
+ []
+
+
+Overfull \hbox (4.41896pt too wide) in paragraph at lines 740--740
+\TU/SourceSerif4(0)/m/n/10 Казлоўшчына; 
+ []
+
+[19] [20] [21]
+Overfull \hbox (2.82504pt too wide) in paragraph at lines 774--774
+\TU/SourceSerif4(0)/m/n/10 Бешанковічы; 
+ []
+
+
+Overfull \hbox (1.60683pt too wide) in paragraph at lines 781--781
+\TU/SourceSerif4(0)/m/n/10 Kostyukovichi|  
+ []
+
+
+Overfull \hbox (2.33504pt too wide) in paragraph at lines 781--781
+\TU/SourceSerif4(0)/m/n/10 Касцюковічы; 
+ []
+
+
+Overfull \hbox (1.10504pt too wide) in paragraph at lines 785--785
+\TU/SourceSerif4(0)/m/n/10 Краснаполле; 
+ []
+
+
+Overfull \hbox (15.38504pt too wide) in paragraph at lines 842--842
+\TU/SourceSerif4(0)/m/n/10 Монастырщина; 
+ []
+
+
+Overfull \hbox (2.46504pt too wide) in paragraph at lines 842--842
+\TU/SourceSerif4(0)/m/n/10 Monastyrščina|  
+ []
+
+[22] [23] [24] [25]
+Overfull \hbox (4.56085pt too wide) in paragraph at lines 914--914
+\TU/SourceSerif4(0)/m/n/10 Radashkovichy|  
+ []
+
+
+Overfull \hbox (1.11957pt too wide) in paragraph at lines 914--914
+\TU/SourceSerif4(0)/m/n/10 Радашковічы; 
+ []
+
+
+Overfull \hbox (14.48085pt too wide) in paragraph at lines 948--948
+\TU/SourceSerif4(0)/m/n/10 Samakhvalavichy|  
+ []
+
+
+Overfull \hbox (10.23956pt too wide) in paragraph at lines 948--948
+\TU/SourceSerif4(0)/m/n/10 Самахвалавічы; 
+ []
+
+[26] [27] [28] [29] [30]
+Overfull \hbox (3.8555pt too wide) in paragraph at lines 1041--1041
+\TU/SourceSerif4(0)/m/n/10 Сторожинець; 
+ []
+
+
+Overfull \hbox (1.1155pt too wide) in paragraph at lines 1053--1053
+\TU/SourceSerif4(0)/m/n/10 Богородчани; 
+ []
+
+
+Overfull \hbox (4.8055pt too wide) in paragraph at lines 1067--1067
+\TU/SourceSerif4(0)/m/n/10 Підволочиськ; 
+ []
+
+
+Overfull \hbox (7.3955pt too wide) in paragraph at lines 1082--1082
+\TU/SourceSerif4(0)/m/n/10 (Червоноград); 
+ []
+
+
+Overfull \hbox (1.53549pt too wide) in paragraph at lines 1082--1082
+\TU/SourceSerif4(0)/m/n/10 (Červonohrad)|  
+ []
+
+
+Overfull \hbox (0.6803pt too wide) in paragraph at lines 1095--1095
+\TU/SourceSerif4(0)/m/n/10 Bryukhovychi|  
+ []
+
+
+Overfull \hbox (9.1155pt too wide) in paragraph at lines 1098--1098
+\TU/SourceSerif4(0)/m/n/10 Перемишляни; 
+ []
+
+
+Overfull \hbox (0.6403pt too wide) in paragraph at lines 1129--1129
+\TU/SourceSerif4(0)/m/n/10 Monastyryska|  
+ []
+
+
+Overfull \hbox (14.3655pt too wide) in paragraph at lines 1129--1129
+\TU/SourceSerif4(0)/m/n/10 Монастириська; 
+ []
+
+
+Overfull \hbox (2.5455pt too wide) in paragraph at lines 1176--1176
+\TU/SourceSerif4(0)/m/n/10 Красноїльськ; 
+ []
+
+
+Overfull \hbox (6.8303pt too wide) in paragraph at lines 1214--1214
+\TU/SourceSerif4(0)/m/n/10 Nyzhankovychi|  
+ []
+
+
+Overfull \hbox (3.6355pt too wide) in paragraph at lines 1214--1214
+\TU/SourceSerif4(0)/m/n/10 Нижанковичі; 
+ []
+
+
+Overfull \hbox (3.3403pt too wide) in paragraph at lines 1233--1233
+\TU/SourceSerif4(0)/m/n/10 Pidvynohradiv|  
+ []
+
+
+Overfull \hbox (15.3255pt too wide) in paragraph at lines 1233--1233
+\TU/SourceSerif4(0)/m/n/10 Пидвиноградив; 
+ []
+
+
+Overfull \hbox (3.8703pt too wide) in paragraph at lines 1262--1262
+\TU/SourceSerif4(0)/m/n/10 Pryborzhavske|  
+ []
+
+
+Overfull \hbox (13.62549pt too wide) in paragraph at lines 1262--1262
+\TU/SourceSerif4(0)/m/n/10 Приборжавське; 
+ []
+
+[31] [32] [33] [34] [35] [36] [37] [38] [39] [40] [41] [42] [43]
+Overfull \hbox (26.58766pt too wide) in paragraph at lines 1319--1319
+\TU/SourceSerif4(0)/m/n/10 Старокостянтинів; 
+ []
+
+
+Overfull \hbox (2.15765pt too wide) in paragraph at lines 1340--1340
+\TU/SourceSerif4(0)/m/n/10 Волинський); 
+ []
+
+
+Overfull \hbox (13.79767pt too wide) in paragraph at lines 1376--1376
+\TU/SourceSerif4(0)/m/n/10 Станиславчикъ; 
+ []
+
+
+Overfull \hbox (4.74767pt too wide) in paragraph at lines 1376--1376
+\TU/SourceSerif4(0)/m/n/10 Станиславчик|  
+ []
+
+
+Overfull \hbox (30.19766pt too wide) in paragraph at lines 1394--1394
+\TU/SourceSerif4(0)/m/n/10 (Червоноармійськ); 
+ []
+
+
+Overfull \hbox (15.40765pt too wide) in paragraph at lines 1394--1394
+\TU/SourceSerif4(0)/m/n/10 (Červonoarmijśk)|  
+ []
+
+
+Overfull \hbox (2.06766pt too wide) in paragraph at lines 1410--1410
+\TU/SourceSerif4(0)/m/n/10 Голованівськ; 
+ []
+
+
+Overfull \hbox (9.85767pt too wide) in paragraph at lines 1418--1418
+\TU/SourceSerif4(0)/m/n/10 Четвертиновка|  
+ []
+
+
+Overfull \hbox (2.28766pt too wide) in paragraph at lines 1433--1433
+\TU/SourceSerif4(0)/m/n/10 Ворошиловка|  
+ []
+
+
+Overfull \hbox (8.17766pt too wide) in paragraph at lines 1451--1451
+\TU/SourceSerif4(0)/m/n/10 Мелешкивська|  
+ []
+
+
+Overfull \hbox (4.52766pt too wide) in paragraph at lines 1461--1461
+\TU/SourceSerif4(0)/m/n/10 Сенкевичівка; 
+ []
+
+
+Overfull \hbox (3.56612pt too wide) in paragraph at lines 1487--1487
+\TU/SourceSerif4(0)/m/n/10 Nekhvoroshch|  
+ []
+
+
+Overfull \hbox (2.15765pt too wide) in paragraph at lines 1502--1502
+\TU/SourceSerif4(0)/m/n/10 Волинський); 
+ []
+
+
+Overfull \hbox (6.99767pt too wide) in paragraph at lines 1516--1516
+\TU/SourceSerif4(0)/m/n/10 Зеленогірське; 
+ []
+
+
+Overfull \hbox (1.13766pt too wide) in paragraph at lines 1535--1535
+\TU/SourceSerif4(0)/m/n/10 Каширський; 
+ []
+
+
+Overfull \hbox (0.85767pt too wide) in paragraph at lines 1553--1553
+\TU/SourceSerif4(0)/m/n/10 Чарторийскъ|  
+ []
+
+
+Overfull \hbox (4.70766pt too wide) in paragraph at lines 1557--1557
+\TU/SourceSerif4(0)/m/n/10 (Дзержинськ); 
+ []
+
+[44] [45] [46] [47] [48] [49] [50] [51] [52] [53] [54]
+Overfull \hbox (6.15448pt too wide) in paragraph at lines 1587--1587
+\TU/SourceSerif4(0)/m/n/10 Звенигородка; 
+ []
+
+
+Overfull \hbox (6.96611pt too wide) in paragraph at lines 1599--1599
+\TU/SourceSerif4(0)/m/n/10 Novomyrhorod|  
+ []
+
+
+Overfull \hbox (10.55447pt too wide) in paragraph at lines 1599--1599
+\TU/SourceSerif4(0)/m/n/10 Новомиргород; 
+ []
+
+
+Overfull \hbox (12.81612pt too wide) in paragraph at lines 1600--1600
+\TU/SourceSerif4(0)/m/n/10 Monastyryshche|  
+ []
+
+
+Overfull \hbox (8.67447pt too wide) in paragraph at lines 1600--1600
+\TU/SourceSerif4(0)/m/n/10 Монастирище; 
+ []
+
+
+Overfull \hbox (13.04611pt too wide) in paragraph at lines 1601--1601
+\TU/SourceSerif4(0)/m/n/10 Shevchenkivskyi|  
+ []
+
+
+Overfull \hbox (19.78447pt too wide) in paragraph at lines 1601--1601
+\TU/SourceSerif4(0)/m/n/10 Шевченківський; 
+ []
+
+
+Overfull \hbox (1.95448pt too wide) in paragraph at lines 1606--1606
+\TU/SourceSerif4(0)/m/n/10 Ротмістрівка; 
+ []
+
+
+Overfull \hbox (13.01448pt too wide) in paragraph at lines 1609--1609
+\TU/SourceSerif4(0)/m/n/10 (Катеринопіль); 
+ []
+
+
+Overfull \hbox (8.9461pt too wide) in paragraph at lines 1623--1623
+\TU/SourceSerif4(0)/m/n/10 Malopolovetske|  
+ []
+
+
+Overfull \hbox (21.85448pt too wide) in paragraph at lines 1635--1635
+\TU/SourceSerif4(0)/m/n/10 (Єлизаветградка); 
+ []
+
+
+Overfull \hbox (8.90448pt too wide) in paragraph at lines 1679--1679
+\TU/SourceSerif4(0)/m/n/10 Александровка|  
+ []
+
+
+Overfull \hbox (3.85611pt too wide) in paragraph at lines 1703--1703
+\TU/SourceSerif4(0)/m/n/10 Petropavlivska 
+ []
+
+
+Overfull \hbox (5.4461pt too wide) in paragraph at lines 1703--1703
+\TU/SourceSerif4(0)/m/n/10 Borshchahivka|  
+ []
+
+
+Overfull \hbox (20.99448pt too wide) in paragraph at lines 1703--1703
+\TU/SourceSerif4(0)/m/n/10 Петропавливська 
+ []
+
+
+Overfull \hbox (2.16447pt too wide) in paragraph at lines 1703--1703
+\TU/SourceSerif4(0)/m/n/10 Petropavlivska 
+ []
+
+
+Overfull \hbox (1.29448pt too wide) in paragraph at lines 1708--1708
+\TU/SourceSerif4(0)/m/n/10 Билогородка; 
+ []
+
+
+Overfull \hbox (0.71448pt too wide) in paragraph at lines 1723--1723
+\TU/SourceSerif4(0)/m/n/10 Новофастовъ|  
+ []
+
+
+Overfull \hbox (3.6161pt too wide) in paragraph at lines 1739--1739
+\TU/SourceSerif4(0)/m/n/10 Kryukivschina|  
+ []
+
+
+Overfull \hbox (4.13448pt too wide) in paragraph at lines 1739--1739
+\TU/SourceSerif4(0)/m/n/10 Крюкивщина; 
+ []
+
+
+Overfull \hbox (7.83447pt too wide) in paragraph at lines 1739--1739
+\TU/SourceSerif4(0)/m/n/10 Kryukivshchina|  
+ []
+
+
+Overfull \hbox (9.52448pt too wide) in paragraph at lines 1745--1745
+\TU/SourceSerif4(0)/m/n/10 Олександрівка; 
+ []
+
+
+Overfull \hbox (9.99448pt too wide) in paragraph at lines 1745--1745
+\TU/SourceSerif4(0)/m/n/10 Олександривка|  
+ []
+
+
+Overfull \hbox (11.11447pt too wide) in paragraph at lines 1747--1747
+\TU/SourceSerif4(0)/m/n/10 Комсомольское|  
+ []
+
+
+Overfull \hbox (26.96448pt too wide) in paragraph at lines 1751--1751
+\TU/SourceSerif4(0)/m/n/10 Новоархангельськ; 
+ []
+
+
+Overfull \hbox (8.71611pt too wide) in paragraph at lines 1755--1755
+\TU/SourceSerif4(0)/m/n/10 Svyatopetrivske|  
+ []
+
+
+Overfull \hbox (19.29448pt too wide) in paragraph at lines 1755--1755
+\TU/SourceSerif4(0)/m/n/10 Святопетривське|  
+ []
+
+
+Overfull \hbox (9.23448pt too wide) in paragraph at lines 1761--1761
+\TU/SourceSerif4(0)/m/n/10 Горностайполь|  
+ []
+
+
+Overfull \hbox (6.45448pt too wide) in paragraph at lines 1764--1764
+\TU/SourceSerif4(0)/m/n/10 Дослідницьке; 
+ []
+
+[55] [56] [57] [58] [59] [60] [61] [62] [63]
+Overfull \hbox (2.25084pt too wide) in paragraph at lines 1801--1801
+\TU/SourceSerif4(0)/m/n/10 (Красноград); 
+ []
+
+
+Overfull \hbox (0.87085pt too wide) in paragraph at lines 1809--1809
+\TU/SourceSerif4(0)/m/n/10 Недригайлів; 
+ []
+
+
+Overfull \hbox (5.80084pt too wide) in paragraph at lines 1818--1818
+\TU/SourceSerif4(0)/m/n/10 Краснокутськ; 
+ []
+
+
+Overfull \hbox (15.86084pt too wide) in paragraph at lines 1853--1853
+\TU/SourceSerif4(0)/m/n/10 Хмельницький); 
+ []
+
+
+Overfull \hbox (7.78612pt too wide) in paragraph at lines 1870--1870
+\TU/SourceSerif4(0)/m/n/10 Bazylivshchyna|  
+ []
+
+
+Overfull \hbox (6.66084pt too wide) in paragraph at lines 1910--1910
+\TU/SourceSerif4(0)/m/n/10 Белоцерковцы|  
+ []
+
+
+Overfull \hbox (3.42085pt too wide) in paragraph at lines 1912--1912
+\TU/SourceSerif4(0)/m/n/10 Белоцерковка|  
+ []
+
+
+Overfull \hbox (8.65611pt too wide) in paragraph at lines 1921--1921
+\TU/SourceSerif4(0)/m/n/10 Nekhvoroshcha|  
+ []
+
+
+Overfull \hbox (1.65085pt too wide) in paragraph at lines 1923--1923
+\TU/SourceSerif4(0)/m/n/10 Шаповаловка|  
+ []
+
+
+Overfull \hbox (3.9161pt too wide) in paragraph at lines 1925--1925
+\TU/SourceSerif4(0)/m/n/10 Krupoderyntsi|  
+ []
+
+
+Overfull \hbox (7.84085pt too wide) in paragraph at lines 1925--1925
+\TU/SourceSerif4(0)/m/n/10 Круподеренцы|  
+ []
+
+
+Overfull \hbox (9.09085pt too wide) in paragraph at lines 1944--1944
+\TU/SourceSerif4(0)/m/n/10 Александровка|  
+ []
+
+
+Overfull \hbox (2.54611pt too wide) in paragraph at lines 1990--1990
+\TU/SourceSerif4(0)/m/n/10 Skorokhodove|  
+ []
+
+
+Overfull \hbox (6.01085pt too wide) in paragraph at lines 1999--1999
+\TU/SourceSerif4(0)/m/n/10 Новгородське; 
+ []
+
+
+Overfull \hbox (1.04085pt too wide) in paragraph at lines 2032--2032
+\TU/SourceSerif4(0)/m/n/10 Решетилівка; 
+ []
+
+
+Overfull \hbox (0.6661pt too wide) in paragraph at lines 2034--2034
+\TU/SourceSerif4(0)/m/n/10 Kozelshchyna|  
+ []
+
+[64] [65] [66] [67] [68] [69] [70] [71] [72] [73] [74]
+Overfull \hbox (0.9723pt too wide) in paragraph at lines 2094--2094
+\TU/SourceSerif4(0)/m/n/10 Староверовка|  
+ []
+
+
+Overfull \hbox (1.52231pt too wide) in paragraph at lines 2121--2121
+\TU/SourceSerif4(0)/m/n/10 Старобільськ; 
+ []
+
+
+Overfull \hbox (2.7523pt too wide) in paragraph at lines 2140--2140
+\TU/SourceSerif4(0)/m/n/10 Libknekhtivsk; 
+ []
+
+
+Overfull \hbox (6.3323pt too wide) in paragraph at lines 2148--2148
+\TU/SourceSerif4(0)/m/n/10 Берестовенька|  
+ []
+
+
+Overfull \hbox (3.35231pt too wide) in paragraph at lines 2163--2163
+\TU/SourceSerif4(0)/m/n/10 Бригадировка|  
+ []
+
+
+Overfull \hbox (1.36047pt too wide) in paragraph at lines 2187--2187
+\TU/SourceSerif4(0)/m/n/10 Kantemirovka|  
+ []
+
+
+Overfull \hbox (5.3623pt too wide) in paragraph at lines 2187--2187
+\TU/SourceSerif4(0)/m/n/10 Кантемировка|  
+ []
+
+
+Overfull \hbox (16.3623pt too wide) in paragraph at lines 2231--2231
+\TU/SourceSerif4(0)/m/n/10 (Слов’яногірськ); 
+ []
+
+
+Overfull \hbox (5.8623pt too wide) in paragraph at lines 2231--2231
+\TU/SourceSerif4(0)/m/n/10 (Slov’janohirśk)|  
+ []
+
+
+Overfull \hbox (18.92232pt too wide) in paragraph at lines 2233--2233
+\TU/SourceSerif4(0)/m/n/10 Красноріченське; 
+ []
+
+
+Overfull \hbox (1.85231pt too wide) in paragraph at lines 2237--2237
+\TU/SourceSerif4(0)/m/n/10 Октябрьский; 
+ []
+
+
+Overfull \hbox (1.61047pt too wide) in paragraph at lines 2239--2239
+\TU/SourceSerif4(0)/m/n/10 Novodonetske|  
+ []
+
+
+Overfull \hbox (7.26231pt too wide) in paragraph at lines 2239--2239
+\TU/SourceSerif4(0)/m/n/10 Новодонецьке; 
+ []
+
+
+Overfull \hbox (1.92232pt too wide) in paragraph at lines 2249--2249
+\TU/SourceSerif4(0)/m/n/10 (Володарське, 
+ []
+
+
+Overfull \hbox (4.59232pt too wide) in paragraph at lines 2264--2264
+\TU/SourceSerif4(0)/m/n/10 Білокуракине; 
+ []
+
+
+Overfull \hbox (4.96231pt too wide) in paragraph at lines 2264--2264
+\TU/SourceSerif4(0)/m/n/10 Билокуракине|  
+ []
+
+
+Overfull \hbox (8.49231pt too wide) in paragraph at lines 2266--2266
+\TU/SourceSerif4(0)/m/n/10 Олександрівка; 
+ []
+
+
+Overfull \hbox (8.96231pt too wide) in paragraph at lines 2266--2266
+\TU/SourceSerif4(0)/m/n/10 Олександривка|  
+ []
+
+
+Overfull \hbox (2.37047pt too wide) in paragraph at lines 2272--2272
+\TU/SourceSerif4(0)/m/n/10 Oleksandrivka|  
+ []
+
+
+Overfull \hbox (8.49231pt too wide) in paragraph at lines 2272--2272
+\TU/SourceSerif4(0)/m/n/10 Олександрівка; 
+ []
+
+
+Overfull \hbox (8.96231pt too wide) in paragraph at lines 2272--2272
+\TU/SourceSerif4(0)/m/n/10 Олександривка|  
+ []
+
+[75] [76] [77] [78] [79] [80] [81] [82] [83] [84]
+Overfull \hbox (5.02359pt too wide) in paragraph at lines 2302--2302
+\TU/SourceSerif4(0)/m/n/10 Dnipropetrovsk|  
+ []
+
+
+Overfull \hbox (17.8236pt too wide) in paragraph at lines 2310--2310
+\TU/SourceSerif4(0)/m/n/10 (Новомосковськ); 
+ []
+
+
+Overfull \hbox (1.36359pt too wide) in paragraph at lines 2324--2324
+\TU/SourceSerif4(0)/m/n/10 Комисаривка; 
+ []
+
+
+Overfull \hbox (5.58466pt too wide) in paragraph at lines 2325--2325
+\TU/SourceSerif4(0)/m/n/10 Pereshchepyne|  
+ []
+
+
+Overfull \hbox (6.04466pt too wide) in paragraph at lines 2327--2327
+\TU/SourceSerif4(0)/m/n/10 Slavyanoserbsk|  
+ []
+
+
+Overfull \hbox (6.05359pt too wide) in paragraph at lines 2327--2327
+\TU/SourceSerif4(0)/m/n/10 Славяносербск|  
+ []
+
+
+Overfull \hbox (9.54466pt too wide) in paragraph at lines 2328--2328
+\TU/SourceSerif4(0)/m/n/10 Slov’Yanoserbsk|  
+ []
+
+
+Overfull \hbox (16.5736pt too wide) in paragraph at lines 2328--2328
+\TU/SourceSerif4(0)/m/n/10 Слов’яносербськ; 
+ []
+
+
+Overfull \hbox (4.33359pt too wide) in paragraph at lines 2328--2328
+\TU/SourceSerif4(0)/m/n/10 Slov’janoserbśk|  
+ []
+
+
+Overfull \hbox (8.2936pt too wide) in paragraph at lines 2338--2338
+\TU/SourceSerif4(0)/m/n/10 Петропавлівка; 
+ []
+
+
+Overfull \hbox (8.76358pt too wide) in paragraph at lines 2338--2338
+\TU/SourceSerif4(0)/m/n/10 Петропавливка|  
+ []
+
+
+Overfull \hbox (10.89359pt too wide) in paragraph at lines 2350--2350
+\TU/SourceSerif4(0)/m/n/10 Придніпровськ; 
+ []
+
+
+Overfull \hbox (4.6836pt too wide) in paragraph at lines 2351--2351
+\TU/SourceSerif4(0)/m/n/10 Преображенка|  
+ []
+
+
+Overfull \hbox (30.11359pt too wide) in paragraph at lines 2374--2374
+\TU/SourceSerif4(0)/m/n/10 Верхньодніпровськ; 
+ []
+
+
+Overfull \hbox (8.16359pt too wide) in paragraph at lines 2380--2380
+\TU/SourceSerif4(0)/m/n/10 (Первомайськ); 
+ []
+
+
+Overfull \hbox (31.67358pt too wide) in paragraph at lines 2381--2381
+\TU/SourceSerif4(0)/m/n/10 (Дніпродзержинськ)|  
+ []
+
+
+Overfull \hbox (3.24359pt too wide) in paragraph at lines 2382--2382
+\TU/SourceSerif4(0)/m/n/10 Красногорівка|  
+ []
+
+
+Overfull \hbox (15.98358pt too wide) in paragraph at lines 2399--2399
+\TU/SourceSerif4(0)/m/n/10 Новомиколаївка; 
+ []
+
+
+Overfull \hbox (12.46466pt too wide) in paragraph at lines 2409--2409
+\TU/SourceSerif4(0)/m/n/10 Malokaterynivka|  
+ []
+
+
+Overfull \hbox (21.0436pt too wide) in paragraph at lines 2409--2409
+\TU/SourceSerif4(0)/m/n/10 Малокатеринівка; 
+ []
+
+
+Overfull \hbox (21.51358pt too wide) in paragraph at lines 2409--2409
+\TU/SourceSerif4(0)/m/n/10 Малокатеринивка|  
+ []
+
+
+Overfull \hbox (30.0436pt too wide) in paragraph at lines 2412--2412
+\TU/SourceSerif4(0)/m/n/10 Новоолександривка|  
+ []
+
+
+Overfull \hbox (11.89359pt too wide) in paragraph at lines 2422--2422
+\TU/SourceSerif4(0)/m/n/10 Кіндратівський; 
+ []
+
+
+Overfull \hbox (30.34358pt too wide) in paragraph at lines 2426--2426
+\TU/SourceSerif4(0)/m/n/10 (Юнокомунарівськ); 
+ []
+
+
+Overfull \hbox (41.61359pt too wide) in paragraph at lines 2430--2430
+\TU/SourceSerif4(0)/m/n/10 Червоногвардійський; 
+ []
+
+
+Overfull \hbox (4.14359pt too wide) in paragraph at lines 2433--2433
+\TU/SourceSerif4(0)/m/n/10 Магдалинівка; 
+ []
+
+
+Overfull \hbox (4.61359pt too wide) in paragraph at lines 2433--2433
+\TU/SourceSerif4(0)/m/n/10 Магдалинивка|  
+ []
+
+
+Overfull \hbox (20.52359pt too wide) in paragraph at lines 2440--2440
+\TU/SourceSerif4(0)/m/n/10 Верхньоторецьке; 
+ []
+
+
+Overfull \hbox (4.13466pt too wide) in paragraph at lines 2441--2441
+\TU/SourceSerif4(0)/m/n/10 Khanzhonkove|  
+ []
+
+
+Overfull \hbox (12.12358pt too wide) in paragraph at lines 2444--2444
+\TU/SourceSerif4(0)/m/n/10 Білоріченський; 
+ []
+
+
+Overfull \hbox (10.55359pt too wide) in paragraph at lines 2449--2449
+\TU/SourceSerif4(0)/m/n/10 (Пролетарське); 
+ []
+
+
+Overfull \hbox (16.80359pt too wide) in paragraph at lines 2450--2450
+\TU/SourceSerif4(0)/m/n/10 Новоекономічне; 
+ []
+
+
+Overfull \hbox (13.5736pt too wide) in paragraph at lines 2450--2450
+\TU/SourceSerif4(0)/m/n/10 Novoekonomične|  
+ []
+
+
+Overfull \hbox (14.85466pt too wide) in paragraph at lines 2455--2455
+\TU/SourceSerif4(0)/m/n/10 Staromykhailivka|  
+ []
+
+
+Overfull \hbox (20.34358pt too wide) in paragraph at lines 2455--2455
+\TU/SourceSerif4(0)/m/n/10 Старомихайлівка; 
+ []
+
+
+Overfull \hbox (22.16359pt too wide) in paragraph at lines 2461--2461
+\TU/SourceSerif4(0)/m/n/10 Пантелеймонівка; 
+ []
+
+
+Overfull \hbox (0.65466pt too wide) in paragraph at lines 2465--2465
+\TU/SourceSerif4(0)/m/n/10 Vovchoiarivka|  
+ []
+
+
+Overfull \hbox (4.40466pt too wide) in paragraph at lines 2466--2466
+\TU/SourceSerif4(0)/m/n/10 Volodymyrivka|  
+ []
+
+
+Overfull \hbox (11.06358pt too wide) in paragraph at lines 2466--2466
+\TU/SourceSerif4(0)/m/n/10 Володимирівка; 
+ []
+
+
+Overfull \hbox (11.53358pt too wide) in paragraph at lines 2466--2466
+\TU/SourceSerif4(0)/m/n/10 Володимиривка|  
+ []
+
+
+Overfull \hbox (1.25359pt too wide) in paragraph at lines 2467--2467
+\TU/SourceSerif4(0)/m/n/10 (Теплогірськ); 
+ []
+
+
+Overfull \hbox (12.20358pt too wide) in paragraph at lines 2468--2468
+\TU/SourceSerif4(0)/m/n/10 Олександрівськ; 
+ []
+
+
+Overfull \hbox (1.1836pt too wide) in paragraph at lines 2478--2478
+\TU/SourceSerif4(0)/m/n/10 (Гвардійське); 
+ []
+
+
+Overfull \hbox (4.30359pt too wide) in paragraph at lines 2487--2487
+\TU/SourceSerif4(0)/m/n/10 Новосвітлівка; 
+ []
+
+
+Overfull \hbox (8.24359pt too wide) in paragraph at lines 2487--2487
+\TU/SourceSerif4(0)/m/n/10 Новосвитливка|  
+ []
+
+
+Overfull \hbox (11.55359pt too wide) in paragraph at lines 2488--2488
+\TU/SourceSerif4(0)/m/n/10 Малорязанцеве; 
+ []
+
+
+Overfull \hbox (17.22359pt too wide) in paragraph at lines 2489--2489
+\TU/SourceSerif4(0)/m/n/10 Маломиколаївка; 
+ []
+
+
+Overfull \hbox (10.95467pt too wide) in paragraph at lines 2507--2507
+\TU/SourceSerif4(0)/m/n/10 Khrustalnenskyi|  
+ []
+
+
+Overfull \hbox (26.89359pt too wide) in paragraph at lines 2507--2507
+\TU/SourceSerif4(0)/m/n/10 Хрустальненський; 
+ []
+
+
+Overfull \hbox (8.05359pt too wide) in paragraph at lines 2507--2507
+\TU/SourceSerif4(0)/m/n/10 Chrustaľnenśkyj|  
+ []
+
+
+Overfull \hbox (25.9636pt too wide) in paragraph at lines 2527--2527
+\TU/SourceSerif4(0)/m/n/10 (Комсомольський); 
+ []
+
+
+Overfull \hbox (13.0736pt too wide) in paragraph at lines 2531--2531
+\TU/SourceSerif4(0)/m/n/10 Новогригорівка; 
+ []
+
+
+Overfull \hbox (13.5436pt too wide) in paragraph at lines 2531--2531
+\TU/SourceSerif4(0)/m/n/10 Новогригоривка|  
+ []
+
+
+Overfull \hbox (0.89359pt too wide) in paragraph at lines 2532--2532
+\TU/SourceSerif4(0)/m/n/10 Новомар’ївка; 
+ []
+
+
+Overfull \hbox (15.98358pt too wide) in paragraph at lines 2534--2534
+\TU/SourceSerif4(0)/m/n/10 Новомиколаївка; 
+ []
+
+[85] [86] [87] [88] [89] [90] [91] [92] [93] [94] [95] [96]
+Overfull \hbox (3.72577pt too wide) in paragraph at lines 2568--2568
+\TU/SourceSerif4(0)/m/n/10 (Цюрупинськ)|  
+ []
+
+
+Overfull \hbox (0.96577pt too wide) in paragraph at lines 2580--2580
+\TU/SourceSerif4(0)/m/n/10 Валегоцулово|  
+ []
+
+
+Overfull \hbox (1.45576pt too wide) in paragraph at lines 2581--2581
+\TU/SourceSerif4(0)/m/n/10 (Новгородка); 
+ []
+
+
+Overfull \hbox (6.48576pt too wide) in paragraph at lines 2589--2589
+\TU/SourceSerif4(0)/m/n/10 Григориополь; 
+ []
+
+
+Overfull \hbox (7.07578pt too wide) in paragraph at lines 2594--2594
+\TU/SourceSerif4(0)/m/n/10 Березнегувате; 
+ []
+
+
+Overfull \hbox (6.36728pt too wide) in paragraph at lines 2597--2597
+\TU/SourceSerif4(0)/m/n/10 Novoukrayinka|  
+ []
+
+
+Overfull \hbox (4.09576pt too wide) in paragraph at lines 2597--2597
+\TU/SourceSerif4(0)/m/n/10 Новоукраїнка; 
+ []
+
+
+Overfull \hbox (0.86728pt too wide) in paragraph at lines 2624--2624
+\TU/SourceSerif4(0)/m/n/10 Chornobaivka|  
+ []
+
+
+Overfull \hbox (3.81577pt too wide) in paragraph at lines 2624--2624
+\TU/SourceSerif4(0)/m/n/10 Chornobayivka|  
+ []
+
+
+Overfull \hbox (15.79729pt too wide) in paragraph at lines 2626--2626
+\TU/SourceSerif4(0)/m/n/10 Novovorontsovka|  
+ []
+
+
+Overfull \hbox (18.60577pt too wide) in paragraph at lines 2626--2626
+\TU/SourceSerif4(0)/m/n/10 Нововоронцовка; 
+ []
+
+
+Overfull \hbox (8.21577pt too wide) in paragraph at lines 2641--2641
+\TU/SourceSerif4(0)/m/n/10 Архангельське; 
+ []
+
+
+Overfull \hbox (8.25577pt too wide) in paragraph at lines 2648--2648
+\TU/SourceSerif4(0)/m/n/10 Олександрівка; 
+ []
+
+
+Overfull \hbox (8.72577pt too wide) in paragraph at lines 2648--2648
+\TU/SourceSerif4(0)/m/n/10 Олександривка|  
+ []
+
+
+Overfull \hbox (8.25577pt too wide) in paragraph at lines 2650--2650
+\TU/SourceSerif4(0)/m/n/10 Олександрівка; 
+ []
+
+
+Overfull \hbox (8.72577pt too wide) in paragraph at lines 2650--2650
+\TU/SourceSerif4(0)/m/n/10 Олександривка|  
+ []
+
+
+Overfull \hbox (2.15576pt too wide) in paragraph at lines 2652--2652
+\TU/SourceSerif4(0)/m/n/10 (Калінінське); 
+ []
+
+
+Overfull \hbox (10.10577pt too wide) in paragraph at lines 2658--2658
+\TU/SourceSerif4(0)/m/n/10 Прилиманське; 
+ []
+
+
+Overfull \hbox (8.25577pt too wide) in paragraph at lines 2659--2659
+\TU/SourceSerif4(0)/m/n/10 Олександрівка; 
+ []
+
+
+Overfull \hbox (8.72577pt too wide) in paragraph at lines 2659--2659
+\TU/SourceSerif4(0)/m/n/10 Олександривка|  
+ []
+
+
+Overfull \hbox (7.59729pt too wide) in paragraph at lines 2667--2667
+\TU/SourceSerif4(0)/m/n/10 Velykodolynske|  
+ []
+
+
+Overfull \hbox (23.00577pt too wide) in paragraph at lines 2667--2667
+\TU/SourceSerif4(0)/m/n/10 Великодолинське; 
+ []
+
+
+Overfull \hbox (5.52577pt too wide) in paragraph at lines 2667--2667
+\TU/SourceSerif4(0)/m/n/10 Velykodolynśke|  
+ []
+
+
+Overfull \hbox (8.69577pt too wide) in paragraph at lines 2671--2671
+\TU/SourceSerif4(0)/m/n/10 Воскресенське; 
+ []
+
+
+Overfull \hbox (10.41577pt too wide) in paragraph at lines 2674--2674
+\TU/SourceSerif4(0)/m/n/10 Христофорівка; 
+ []
+
+
+Overfull \hbox (18.60728pt too wide) in paragraph at lines 2675--2675
+\TU/SourceSerif4(0)/m/n/10 Prychornomorske|  
+ []
+
+
+Overfull \hbox (14.45576pt too wide) in paragraph at lines 2675--2675
+\TU/SourceSerif4(0)/m/n/10 Першотравневе; 
+ []
+
+
+Overfull \hbox (5.08577pt too wide) in paragraph at lines 2675--2675
+\TU/SourceSerif4(0)/m/n/10 Pershotravneve|  
+ []
+
+
+Overfull \hbox (2.21729pt too wide) in paragraph at lines 2688--2688
+\TU/SourceSerif4(0)/m/n/10 Kompaniyivka|  
+ []
+
+
+Overfull \hbox (3.36577pt too wide) in paragraph at lines 2689--2689
+\TU/SourceSerif4(0)/m/n/10 (Кудрявцівка); 
+ []
+
+
+Overfull \hbox (5.10728pt too wide) in paragraph at lines 2693--2693
+\TU/SourceSerif4(0)/m/n/10 Chornomorske|  
+ []
+
+
+Overfull \hbox (7.85577pt too wide) in paragraph at lines 2693--2693
+\TU/SourceSerif4(0)/m/n/10 Чорноморське; 
+ []
+
+
+Overfull \hbox (1.66728pt too wide) in paragraph at lines 2694--2694
+\TU/SourceSerif4(0)/m/n/10 Petrodolynske|  
+ []
+
+
+Overfull \hbox (18.02577pt too wide) in paragraph at lines 2694--2694
+\TU/SourceSerif4(0)/m/n/10 Петродолинське; 
+ []
+
+
+Overfull \hbox (20.24577pt too wide) in paragraph at lines 2700--2700
+\TU/SourceSerif4(0)/m/n/10 Добровеличківка; 
+ []
+
+
+Overfull \hbox (25.18578pt too wide) in paragraph at lines 2703--2703
+\TU/SourceSerif4(0)/m/n/10 (Комінтернівське); 
+ []
+
+
+Overfull \hbox (11.70729pt too wide) in paragraph at lines 2709--2709
+\TU/SourceSerif4(0)/m/n/10 Naddnipryanske|  
+ []
+
+
+Overfull \hbox (16.52577pt too wide) in paragraph at lines 2709--2709
+\TU/SourceSerif4(0)/m/n/10 Наддніпрянське; 
+ []
+
+[97] [98] [99] [100] [101] [102] [103] [104]
+Overfull \hbox (0.53465pt too wide) in paragraph at lines 2758--2758
+\TU/SourceSerif4(0)/m/n/10 Petropavlovka|  
+ []
+
+
+Overfull \hbox (8.21967pt too wide) in paragraph at lines 2758--2758
+\TU/SourceSerif4(0)/m/n/10 Петропавловка|  
+ []
+
+
+Overfull \hbox (3.79967pt too wide) in paragraph at lines 2763--2763
+\TU/SourceSerif4(0)/m/n/10 Новотроїцьке; 
+ []
+
+
+Overfull \hbox (1.44968pt too wide) in paragraph at lines 2767--2767
+\TU/SourceSerif4(0)/m/n/10 Белоцерковка|  
+ []
+
+
+Overfull \hbox (14.16968pt too wide) in paragraph at lines 2776--2776
+\TU/SourceSerif4(0)/m/n/10 Константиновка|  
+ []
+
+
+Overfull \hbox (24.50967pt too wide) in paragraph at lines 2791--2791
+\TU/SourceSerif4(0)/m/n/10 Елисаветградовка; 
+ []
+
+
+Overfull \hbox (10.28967pt too wide) in paragraph at lines 2807--2807
+\TU/SourceSerif4(0)/m/n/10 Новофедорівка; 
+ []
+
+
+Overfull \hbox (2.81967pt too wide) in paragraph at lines 2829--2829
+\TU/SourceSerif4(0)/m/n/10 Орджонікідзе; 
+ []
+
+
+Overfull \hbox (6.89967pt too wide) in paragraph at lines 2832--2832
+\TU/SourceSerif4(0)/m/n/10 Первомайське; 
+ []
+
+
+Overfull \hbox (11.88966pt too wide) in paragraph at lines 2833--2833
+\TU/SourceSerif4(0)/m/n/10 Комсомольське; 
+ []
+
+
+Overfull \hbox (18.90967pt too wide) in paragraph at lines 2834--2834
+\TU/SourceSerif4(0)/m/n/10 Нижньогірський; 
+ []
+
+[105] [106] [107] [108] [109]
+Overfull \hbox (1.70692pt too wide) in paragraph at lines 2923--2923
+\TU/SourceSerif4(0)/m/n/10 Shevchenkove|  
+ []
+
+[110] [111] [112]
+Overfull \hbox (1.63185pt too wide) in paragraph at lines 2960--2960
+\TU/SourceSerif4(0)/m/n/10 Ораниенбаум|  
+ []
+
+
+Overfull \hbox (8.50185pt too wide) in paragraph at lines 2969--2969
+\TU/SourceSerif4(0)/m/n/10 Шлиссельбург; 
+ []
+
+
+Overfull \hbox (12.56184pt too wide) in paragraph at lines 2974--2974
+\TU/SourceSerif4(0)/m/n/10 Кингисеппский|  
+ []
+
+
+Overfull \hbox (0.50682pt too wide) in paragraph at lines 2977--2977
+\TU/SourceSerif4(0)/m/n/10 Kuz’molovskij|  
+ []
+
+
+Overfull \hbox (9.47185pt too wide) in paragraph at lines 2977--2977
+\TU/SourceSerif4(0)/m/n/10 Кузьмоловский|  
+ []
+
+
+Overfull \hbox (30.29185pt too wide) in paragraph at lines 2998--2998
+\TU/SourceSerif4(0)/m/n/10 Краснофарфорный; 
+ []
+
+[113] [114] [115] [116]
+Overfull \hbox (4.14467pt too wide) in paragraph at lines 3089--3089
+\TU/SourceSerif4(0)/m/n/10 Severoonezhsk|  
+ []
+
+
+Overfull \hbox (6.38605pt too wide) in paragraph at lines 3089--3089
+\TU/SourceSerif4(0)/m/n/10 Североонежск; 
+ []
+
+
+Overfull \hbox (5.25604pt too wide) in paragraph at lines 3112--3112
+\TU/SourceSerif4(0)/m/n/10 Найстенъярви|  
+ []
+
+
+Overfull \hbox (9.68604pt too wide) in paragraph at lines 3120--3120
+\TU/SourceSerif4(0)/m/n/10 Красногородск; 
+ []
+
+
+Overfull \hbox (4.82603pt too wide) in paragraph at lines 3129--3129
+\TU/SourceSerif4(0)/m/n/10 Смердомский; 
+ []
+
+
+Overfull \hbox (17.90604pt too wide) in paragraph at lines 3138--3138
+\TU/SourceSerif4(0)/m/n/10 Мелиоративный; 
+ []
+
+[117] [118] [119] [120] [121] [122]
+Overfull \hbox (4.68704pt too wide) in paragraph at lines 3227--3227
+\TU/SourceSerif4(0)/m/n/10 Черёмушский; 
+ []
+
+
+Overfull \hbox (18.00705pt too wide) in paragraph at lines 3229--3229
+\TU/SourceSerif4(0)/m/n/10 Чернореченский; 
+ []
+
+
+Overfull \hbox (6.40704pt too wide) in paragraph at lines 3232--3232
+\TU/SourceSerif4(0)/m/n/10 Сольвычегодск|  
+ []
+
+
+Overfull \hbox (17.08705pt too wide) in paragraph at lines 3254--3254
+\TU/SourceSerif4(0)/m/n/10 Летнереченский; 
+ []
+
+
+Overfull \hbox (8.23705pt too wide) in paragraph at lines 3261--3261
+\TU/SourceSerif4(0)/m/n/10 Междуреченск; 
+ []
+
+
+Overfull \hbox (6.66705pt too wide) in paragraph at lines 3263--3263
+\TU/SourceSerif4(0)/m/n/10 Христофорово; 
+ []
+
+
+Overfull \hbox (20.16705pt too wide) in paragraph at lines 3265--3265
+\TU/SourceSerif4(0)/m/n/10 Сивомаскинский; 
+ []
+
+
+Overfull \hbox (8.81705pt too wide) in paragraph at lines 3280--3280
+\TU/SourceSerif4(0)/m/n/10 Лесозаводский; 
+ []
+
+
+Overfull \hbox (1.47705pt too wide) in paragraph at lines 3281--3281
+\TU/SourceSerif4(0)/m/n/10 Подосиновец; 
+ []
+
+
+Overfull \hbox (23.12704pt too wide) in paragraph at lines 3287--3287
+\TU/SourceSerif4(0)/m/n/10 Верхнетуломский; 
+ []
+
+
+Overfull \hbox (1.21704pt too wide) in paragraph at lines 3293--3293
+\TU/SourceSerif4(0)/m/n/10 Хетоламбина; 
+ []
+
+[123] [124] [125] [126] [127] [128] [129]
+Overfull \hbox (2.21812pt too wide) in paragraph at lines 3320--3320
+\TU/SourceSerif4(0)/m/n/10 Хорошёвский 
+ []
+
+
+Overfull \hbox (5.87975pt too wide) in paragraph at lines 3324--3324
+\TU/SourceSerif4(0)/m/n/10 Matveyevskoye|  
+ []
+
+
+Overfull \hbox (7.46974pt too wide) in paragraph at lines 3340--3340
+\TU/SourceSerif4(0)/m/n/10 Rozhdestvenno|  
+ []
+
+
+Overfull \hbox (5.09811pt too wide) in paragraph at lines 3340--3340
+\TU/SourceSerif4(0)/m/n/10 Рождественно|  
+ []
+
+
+Overfull \hbox (0.53812pt too wide) in paragraph at lines 3342--3342
+\TU/SourceSerif4(0)/m/n/10 Дмитровское|  
+ []
+
+
+Overfull \hbox (3.05974pt too wide) in paragraph at lines 3348--3348
+\TU/SourceSerif4(0)/m/n/10 Yakovlevskoye|  
+ []
+
+
+Overfull \hbox (14.94812pt too wide) in paragraph at lines 3372--3372
+\TU/SourceSerif4(0)/m/n/10 Новопетровское|  
+ []
+
+
+Overfull \hbox (4.04813pt too wide) in paragraph at lines 3373--3373
+\TU/SourceSerif4(0)/m/n/10 Пироговский; 
+ []
+
+
+Overfull \hbox (5.49812pt too wide) in paragraph at lines 3375--3375
+\TU/SourceSerif4(0)/m/n/10 Дзержинский; 
+ []
+
+
+Overfull \hbox (8.06812pt too wide) in paragraph at lines 3390--3390
+\TU/SourceSerif4(0)/m/n/10 Некрасовский; 
+ []
+
+
+Overfull \hbox (31.49812pt too wide) in paragraph at lines 3400--3400
+\TU/SourceSerif4(0)/m/n/10 Константиновский; 
+ []
+
+
+Overfull \hbox (4.82813pt too wide) in paragraph at lines 3411--3411
+\TU/SourceSerif4(0)/m/n/10 Лопатинский; 
+ []
+
+
+Overfull \hbox (5.20811pt too wide) in paragraph at lines 3418--3418
+\TU/SourceSerif4(0)/m/n/10 Венюковский; 
+ []
+
+
+Overfull \hbox (4.17812pt too wide) in paragraph at lines 3421--3421
+\TU/SourceSerif4(0)/m/n/10 Решетниково; 
+ []
+
+
+Overfull \hbox (9.24812pt too wide) in paragraph at lines 3422--3422
+\TU/SourceSerif4(0)/m/n/10 Архангельский|  
+ []
+
+
+Overfull \hbox (1.40974pt too wide) in paragraph at lines 3443--3443
+\TU/SourceSerif4(0)/m/n/10 Rozhdestveno|  
+ []
+
+
+Overfull \hbox (0.94812pt too wide) in paragraph at lines 3454--3454
+\TU/SourceSerif4(0)/m/n/10 Текстильщик|  
+ []
+
+
+Overfull \hbox (8.24812pt too wide) in paragraph at lines 3458--3458
+\TU/SourceSerif4(0)/m/n/10 Фосфоритный; 
+ []
+
+
+Overfull \hbox (1.87811pt too wide) in paragraph at lines 3462--3462
+\TU/SourceSerif4(0)/m/n/10 Володарского|  
+ []
+
+
+Overfull \hbox (10.21812pt too wide) in paragraph at lines 3463--3463
+\TU/SourceSerif4(0)/m/n/10 Воскресенское; 
+ []
+
+
+Overfull \hbox (15.41812pt too wide) in paragraph at lines 3463--3463
+\TU/SourceSerif4(0)/m/n/10 ”Воскресенское”|  
+ []
+
+
+Overfull \hbox (8.08812pt too wide) in paragraph at lines 3479--3479
+\TU/SourceSerif4(0)/m/n/10 Вишняковские 
+ []
+
+
+Overfull \hbox (7.50812pt too wide) in paragraph at lines 3482--3482
+\TU/SourceSerif4(0)/m/n/10 Свердловский; 
+ []
+
+
+Overfull \hbox (6.52974pt too wide) in paragraph at lines 3488--3488
+\TU/SourceSerif4(0)/m/n/10 Chernogolovka|  
+ []
+
+
+Overfull \hbox (6.21812pt too wide) in paragraph at lines 3488--3488
+\TU/SourceSerif4(0)/m/n/10 Черноголовка; 
+ []
+
+
+Overfull \hbox (16.21974pt too wide) in paragraph at lines 3490--3490
+\TU/SourceSerif4(0)/m/n/10 Novoivanovskoye|  
+ []
+
+
+Overfull \hbox (18.46812pt too wide) in paragraph at lines 3490--3490
+\TU/SourceSerif4(0)/m/n/10 Новоивановское; 
+ []
+
+
+Overfull \hbox (12.47812pt too wide) in paragraph at lines 3490--3490
+\TU/SourceSerif4(0)/m/n/10 Novoivanovskoje|  
+ []
+
+[130] [131] [132] [133] [134] [135] [136] [137] [138] [139] [140]
+Overfull \hbox (14.44403pt too wide) in paragraph at lines 3556--3556
+\TU/SourceSerif4(0)/m/n/10 Малоярославец; 
+ []
+
+
+Overfull \hbox (9.03276pt too wide) in paragraph at lines 3561--3561
+\TU/SourceSerif4(0)/m/n/10 Dukhovshchina|  
+ []
+
+
+Overfull \hbox (6.00403pt too wide) in paragraph at lines 3594--3594
+\TU/SourceSerif4(0)/m/n/10 Калашниково; 
+ []
+
+
+Overfull \hbox (5.19403pt too wide) in paragraph at lines 3596--3596
+\TU/SourceSerif4(0)/m/n/10 Пржевальское|  
+ []
+
+
+Overfull \hbox (3.65404pt too wide) in paragraph at lines 3606--3606
+\TU/SourceSerif4(0)/m/n/10 Песоченский; 
+ []
+
+
+Overfull \hbox (1.31403pt too wide) in paragraph at lines 3612--3612
+\TU/SourceSerif4(0)/m/n/10 Жирковский; 
+ []
+
+
+Overfull \hbox (12.12276pt too wide) in paragraph at lines 3614--3614
+\TU/SourceSerif4(0)/m/n/10 Sortirovochnaya|  
+ []
+
+
+Overfull \hbox (13.97403pt too wide) in paragraph at lines 3614--3614
+\TU/SourceSerif4(0)/m/n/10 Сортировочная; 
+ []
+
+
+Overfull \hbox (3.03403pt too wide) in paragraph at lines 3616--3616
+\TU/SourceSerif4(0)/m/n/10 Дудоровский; 
+ []
+
+
+Overfull \hbox (7.20403pt too wide) in paragraph at lines 3622--3622
+\TU/SourceSerif4(0)/m/n/10 Архангельское|  
+ []
+
+
+Overfull \hbox (1.45403pt too wide) in paragraph at lines 3633--3633
+\TU/SourceSerif4(0)/m/n/10 Молодёжный|  
+ []
+
+[141] [142] [143] [144] [145]
+Overfull \hbox (17.59923pt too wide) in paragraph at lines 3688--3688
+\TU/SourceSerif4(0)/m/n/10 Александровская 
+ []
+
+
+Overfull \hbox (8.72923pt too wide) in paragraph at lines 3747--3747
+\TU/SourceSerif4(0)/m/n/10 Сухобезводное; 
+ []
+
+
+Overfull \hbox (8.89923pt too wide) in paragraph at lines 3789--3789
+\TU/SourceSerif4(0)/m/n/10 Воскресенское; 
+ []
+
+
+Overfull \hbox (4.13466pt too wide) in paragraph at lines 3804--3804
+\TU/SourceSerif4(0)/m/n/10 Nekrasovskoye|  
+ []
+
+
+Overfull \hbox (4.33923pt too wide) in paragraph at lines 3804--3804
+\TU/SourceSerif4(0)/m/n/10 Некрасовское; 
+ []
+
+
+Overfull \hbox (0.52922pt too wide) in paragraph at lines 3804--3804
+\TU/SourceSerif4(0)/m/n/10 Nekrasovskoje|  
+ []
+
+
+Overfull \hbox (16.65923pt too wide) in paragraph at lines 3819--3819
+\TU/SourceSerif4(0)/m/n/10 Борисоглебский; 
+ []
+
+
+Overfull \hbox (9.45923pt too wide) in paragraph at lines 3852--3852
+\TU/SourceSerif4(0)/m/n/10 Константиново|  
+ []
+
+
+Overfull \hbox (3.89467pt too wide) in paragraph at lines 3853--3853
+\TU/SourceSerif4(0)/m/n/10 Provolochnoye|  
+ []
+
+
+Overfull \hbox (1.61923pt too wide) in paragraph at lines 3853--3853
+\TU/SourceSerif4(0)/m/n/10 Проволочное; 
+ []
+
+
+Overfull \hbox (22.37923pt too wide) in paragraph at lines 3856--3856
+\TU/SourceSerif4(0)/m/n/10 Скоропусковский; 
+ []
+
+[146]
+Overfull \hbox (2.18922pt too wide) in paragraph at lines 3878--3878
+\TU/SourceSerif4(0)/m/n/10 Центральный|  
+ []
+
+
+Overfull \hbox (4.82922pt too wide) in paragraph at lines 3886--3886
+\TU/SourceSerif4(0)/m/n/10 Иваньковский|  
+ []
+
+
+Overfull \hbox (1.68922pt too wide) in paragraph at lines 3911--3911
+\TU/SourceSerif4(0)/m/n/10 Мугреевский; 
+ []
+
+[147] [148] [149] [150] [151] [152] [153] [154] [155] [156] [157] [158] [159] [160]
+Overfull \hbox (7.73503pt too wide) in paragraph at lines 3941--3941
+\TU/SourceSerif4(0)/m/n/10 Новомосковск; 
+ []
+
+
+Overfull \hbox (6.52504pt too wide) in paragraph at lines 3969--3969
+\TU/SourceSerif4(0)/m/n/10 Новоугольный|  
+ []
+
+
+Overfull \hbox (4.06503pt too wide) in paragraph at lines 3994--3994
+\TU/SourceSerif4(0)/m/n/10 Бородинский; 
+ []
+
+
+Overfull \hbox (10.84503pt too wide) in paragraph at lines 3998--3998
+\TU/SourceSerif4(0)/m/n/10 Поплевинский; 
+ []
+
+
+Overfull \hbox (0.58728pt too wide) in paragraph at lines 4016--4016
+\TU/SourceSerif4(0)/m/n/10 Gavrilovskoye|  
+ []
+
+
+Overfull \hbox (1.52504pt too wide) in paragraph at lines 4016--4016
+\TU/SourceSerif4(0)/m/n/10 Гавриловское|  
+ []
+
+
+Overfull \hbox (10.81729pt too wide) in paragraph at lines 4023--4023
+\TU/SourceSerif4(0)/m/n/10 Maloarhangel’sk|  
+ []
+
+
+Overfull \hbox (19.49504pt too wide) in paragraph at lines 4023--4023
+\TU/SourceSerif4(0)/m/n/10 Малоархангельск|  
+ []
+
+
+Overfull \hbox (11.93504pt too wide) in paragraph at lines 4028--4028
+\TU/SourceSerif4(0)/m/n/10 Ломинцевский; 
+ []
+
+
+Overfull \hbox (12.22504pt too wide) in paragraph at lines 4033--4033
+\TU/SourceSerif4(0)/m/n/10 Старохоперская|  
+ []
+
+
+Overfull \hbox (9.43729pt too wide) in paragraph at lines 4035--4035
+\TU/SourceSerif4(0)/m/n/10 Mendeleyevskiy|  
+ []
+
+
+Overfull \hbox (14.78503pt too wide) in paragraph at lines 4035--4035
+\TU/SourceSerif4(0)/m/n/10 Менделеевский; 
+ []
+
+
+Overfull \hbox (6.7573pt too wide) in paragraph at lines 4037--4037
+\TU/SourceSerif4(0)/m/n/10 Kaznacheyevka|  
+ []
+
+
+Overfull \hbox (2.75504pt too wide) in paragraph at lines 4041--4041
+\TU/SourceSerif4(0)/m/n/10 Старожилово; 
+ []
+
+
+Overfull \hbox (6.01503pt too wide) in paragraph at lines 4056--4056
+\TU/SourceSerif4(0)/m/n/10 Алексеевский; 
+ []
+
+
+Overfull \hbox (3.68504pt too wide) in paragraph at lines 4057--4057
+\TU/SourceSerif4(0)/m/n/10 Суходольский|  
+ []
+
+
+Overfull \hbox (5.83504pt too wide) in paragraph at lines 4061--4061
+\TU/SourceSerif4(0)/m/n/10 Шварцевский; 
+ []
+
+
+Overfull \hbox (12.96504pt too wide) in paragraph at lines 4070--4070
+\TU/SourceSerif4(0)/m/n/10 Комсомольский|  
+ []
+
+
+Overfull \hbox (13.95729pt too wide) in paragraph at lines 4077--4077
+\TU/SourceSerif4(0)/m/n/10 Kaznacheyevskiy|  
+ []
+
+
+Overfull \hbox (10.87503pt too wide) in paragraph at lines 4077--4077
+\TU/SourceSerif4(0)/m/n/10 Казначеевский; 
+ []
+
+
+Overfull \hbox (4.56503pt too wide) in paragraph at lines 4093--4093
+\TU/SourceSerif4(0)/m/n/10 Мичуринский|  
+ []
+
+
+Overfull \hbox (0.62729pt too wide) in paragraph at lines 4110--4110
+\TU/SourceSerif4(0)/m/n/10 Miloslavskoye|  
+ []
+
+
+Overfull \hbox (7.90503pt too wide) in paragraph at lines 4110--4110
+\TU/SourceSerif4(0)/m/n/10 Милославское; 
+ []
+
+
+Overfull \hbox (19.11504pt too wide) in paragraph at lines 4114--4114
+\TU/SourceSerif4(0)/m/n/10 Великодворский; 
+ []
+
+[161] [162] [163] [164] [165] [166] [167] [168]
+Overfull \hbox (4.81738pt too wide) in paragraph at lines 4140--4140
+\TU/SourceSerif4(0)/m/n/10 Бутурлиновка|  
+ []
+
+
+Overfull \hbox (1.98973pt too wide) in paragraph at lines 4160--4160
+\TU/SourceSerif4(0)/m/n/10 Petropavlovka|  
+ []
+
+
+Overfull \hbox (10.42738pt too wide) in paragraph at lines 4160--4160
+\TU/SourceSerif4(0)/m/n/10 Петропавловка|  
+ []
+
+
+Overfull \hbox (22.02739pt too wide) in paragraph at lines 4167--4167
+\TU/SourceSerif4(0)/m/n/10 Беднодемьяновск|  
+ []
+
+
+Overfull \hbox (14.56738pt too wide) in paragraph at lines 4182--4182
+\TU/SourceSerif4(0)/m/n/10 Рождественская 
+ []
+
+
+Overfull \hbox (3.71739pt too wide) in paragraph at lines 4183--4183
+\TU/SourceSerif4(0)/m/n/10 Пересыпкино|  
+ []
+
+
+Overfull \hbox (8.23738pt too wide) in paragraph at lines 4188--4188
+\TU/SourceSerif4(0)/m/n/10 Красноселовка|  
+ []
+
+
+Overfull \hbox (9.6274pt too wide) in paragraph at lines 4204--4204
+\TU/SourceSerif4(0)/m/n/10 Митрофановка|  
+ []
+
+
+Overfull \hbox (10.02739pt too wide) in paragraph at lines 4207--4207
+\TU/SourceSerif4(0)/m/n/10 Семидесятское|  
+ []
+
+
+Overfull \hbox (6.08739pt too wide) in paragraph at lines 4232--4232
+\TU/SourceSerif4(0)/m/n/10 Кривополянье|  
+ []
+
+
+Overfull \hbox (10.27739pt too wide) in paragraph at lines 4245--4245
+\TU/SourceSerif4(0)/m/n/10 Краснолесный; 
+ []
+
+
+Overfull \hbox (9.3274pt too wide) in paragraph at lines 4246--4246
+\TU/SourceSerif4(0)/m/n/10 Александровка|  
+ []
+
+
+Overfull \hbox (8.16974pt too wide) in paragraph at lines 4247--4247
+\TU/SourceSerif4(0)/m/n/10 Dmitriyevskoye|  
+ []
+
+
+Overfull \hbox (7.10739pt too wide) in paragraph at lines 4247--4247
+\TU/SourceSerif4(0)/m/n/10 Дмитриевское|  
+ []
+
+
+Overfull \hbox (8.61739pt too wide) in paragraph at lines 4261--4261
+\TU/SourceSerif4(0)/m/n/10 Старокленское|  
+ []
+
+
+Overfull \hbox (1.97739pt too wide) in paragraph at lines 4264--4264
+\TU/SourceSerif4(0)/m/n/10 Новосадовый|  
+ []
+
+
+Overfull \hbox (4.21739pt too wide) in paragraph at lines 4265--4265
+\TU/SourceSerif4(0)/m/n/10 Дмитряшевка|  
+ []
+
+
+Overfull \hbox (22.94739pt too wide) in paragraph at lines 4283--4283
+\TU/SourceSerif4(0)/m/n/10 Краснореченс.кое|  
+ []
+
+
+Overfull \hbox (14.6874pt too wide) in paragraph at lines 4298--4298
+\TU/SourceSerif4(0)/m/n/10 Рождественское|  
+ []
+
+
+Overfull \hbox (7.60739pt too wide) in paragraph at lines 4317--4317
+\TU/SourceSerif4(0)/m/n/10 Твердохлебова|  
+ []
+
+
+Overfull \hbox (8.0774pt too wide) in paragraph at lines 4325--4325
+\TU/SourceSerif4(0)/m/n/10 Нижнедевицк; 
+ []
+
+
+Overfull \hbox (2.89973pt too wide) in paragraph at lines 4332--4332
+\TU/SourceSerif4(0)/m/n/10 Shevchenkovo|  
+ []
+
+
+Overfull \hbox (9.8274pt too wide) in paragraph at lines 4337--4337
+\TU/SourceSerif4(0)/m/n/10 Заворонежское|  
+ []
+
+
+Overfull \hbox (9.63739pt too wide) in paragraph at lines 4339--4339
+\TU/SourceSerif4(0)/m/n/10 Подгоренский; 
+ []
+
+
+Overfull \hbox (10.46739pt too wide) in paragraph at lines 4346--4346
+\TU/SourceSerif4(0)/m/n/10 Загребайловка; 
+ []
+
+
+Overfull \hbox (13.4074pt too wide) in paragraph at lines 4349--4349
+\TU/SourceSerif4(0)/m/n/10 Новокасторное; 
+ []
+
+
+Overfull \hbox (4.55739pt too wide) in paragraph at lines 4358--4358
+\TU/SourceSerif4(0)/m/n/10 Пригородный|  
+ []
+
+
+Overfull \hbox (0.88739pt too wide) in paragraph at lines 4375--4375
+\TU/SourceSerif4(0)/m/n/10 Ширингуши; 
+ []
+
+
+Overfull \hbox (9.44739pt too wide) in paragraph at lines 4396--4396
+\TU/SourceSerif4(0)/m/n/10 Пролетарский; 
+ []
+
+[169] [170] [171] [172] [173] [174] [175] [176] [177] [178] [179]
+Overfull \hbox (13.59175pt too wide) in paragraph at lines 4429--4429
+\TU/SourceSerif4(0)/m/n/10 Краснослободск|  
+ []
+
+
+Overfull \hbox (2.87175pt too wide) in paragraph at lines 4431--4431
+\TU/SourceSerif4(0)/m/n/10 Симоновский|  
+ []
+
+
+Overfull \hbox (15.76756pt too wide) in paragraph at lines 4433--4433
+\TU/SourceSerif4(0)/m/n/10 Koz’modem’jansk|  
+ []
+
+
+Overfull \hbox (15.98175pt too wide) in paragraph at lines 4433--4433
+\TU/SourceSerif4(0)/m/n/10 Козьмодемьянск|  
+ []
+
+
+Overfull \hbox (7.43756pt too wide) in paragraph at lines 4455--4455
+\TU/SourceSerif4(0)/m/n/10 Chemodanovka|  
+ []
+
+
+Overfull \hbox (0.84175pt too wide) in paragraph at lines 4484--4484
+\TU/SourceSerif4(0)/m/n/10 Шемышейка; 
+ []
+
+
+Overfull \hbox (5.20757pt too wide) in paragraph at lines 4485--4485
+\TU/SourceSerif4(0)/m/n/10 Smyshlyayevka|  
+ []
+
+
+Overfull \hbox (3.89175pt too wide) in paragraph at lines 4501--4501
+\TU/SourceSerif4(0)/m/n/10 Алексеевское; 
+ []
+
+
+Overfull \hbox (2.85175pt too wide) in paragraph at lines 4518--4518
+\TU/SourceSerif4(0)/m/n/10 Головинщина|  
+ []
+
+
+Overfull \hbox (15.66174pt too wide) in paragraph at lines 4524--4524
+\TU/SourceSerif4(0)/m/n/10 Екатерининская|  
+ []
+
+
+Overfull \hbox (5.42757pt too wide) in paragraph at lines 4538--4538
+\TU/SourceSerif4(0)/m/n/10 Novospasskoye|  
+ []
+
+
+Overfull \hbox (5.84175pt too wide) in paragraph at lines 4538--4538
+\TU/SourceSerif4(0)/m/n/10 Новоспасское; 
+ []
+
+
+Overfull \hbox (2.53175pt too wide) in paragraph at lines 4538--4538
+\TU/SourceSerif4(0)/m/n/10 Novospasskoje|  
+ []
+
+
+Overfull \hbox (24.57175pt too wide) in paragraph at lines 4539--4539
+\TU/SourceSerif4(0)/m/n/10 Новокашпирский; 
+ []
+
+
+Overfull \hbox (3.26175pt too wide) in paragraph at lines 4539--4539
+\TU/SourceSerif4(0)/m/n/10 Novokašpirskij|  
+ []
+
+
+Overfull \hbox (3.43175pt too wide) in paragraph at lines 4560--4560
+\TU/SourceSerif4(0)/m/n/10 Возрождение; 
+ []
+
+
+Overfull \hbox (12.75175pt too wide) in paragraph at lines 4573--4573
+\TU/SourceSerif4(0)/m/n/10 Красногорский; 
+ []
+
+
+Overfull \hbox (6.43175pt too wide) in paragraph at lines 4577--4577
+\TU/SourceSerif4(0)/m/n/10 Архангельская|  
+ []
+
+
+Overfull \hbox (13.56175pt too wide) in paragraph at lines 4582--4582
+\TU/SourceSerif4(0)/m/n/10 Новошешминск|  
+ []
+
+
+Overfull \hbox (12.16756pt too wide) in paragraph at lines 4589--4589
+\TU/SourceSerif4(0)/m/n/10 Komsomol’skoye|  
+ []
+
+
+Overfull \hbox (10.74174pt too wide) in paragraph at lines 4589--4589
+\TU/SourceSerif4(0)/m/n/10 Комсомольское|  
+ []
+
+
+Overfull \hbox (2.71756pt too wide) in paragraph at lines 4594--4594
+\TU/SourceSerif4(0)/m/n/10 noarmeyskoye|  
+ []
+
+
+Overfull \hbox (21.14175pt too wide) in paragraph at lines 4594--4594
+\TU/SourceSerif4(0)/m/n/10 Красноармейское|  
+ []
+
+
+Overfull \hbox (24.29175pt too wide) in paragraph at lines 4606--4606
+\TU/SourceSerif4(0)/m/n/10 Старотимошкино; 
+ []
+
+[180] [181] [182] [183] [184] [185] [186] [187] [188] [189] [190] [191]
+Overfull \hbox (10.21466pt too wide) in paragraph at lines 4666--4666
+\TU/SourceSerif4(0)/m/n/10 Krasnoarmeysk- 
+ []
+
+
+Overfull \hbox (8.84923pt too wide) in paragraph at lines 4668--4668
+\TU/SourceSerif4(0)/m/n/10 Воздвиженское|  
+ []
+
+
+Overfull \hbox (1.14923pt too wide) in paragraph at lines 4670--4670
+\TU/SourceSerif4(0)/m/n/10 Промысловка|  
+ []
+
+
+Overfull \hbox (1.10922pt too wide) in paragraph at lines 4681--4681
+\TU/SourceSerif4(0)/m/n/10 Володарский; 
+ []
+
+
+Overfull \hbox (5.89923pt too wide) in paragraph at lines 4687--4687
+\TU/SourceSerif4(0)/m/n/10 Воскресенское|  
+ []
+
+
+Overfull \hbox (28.54466pt too wide) in paragraph at lines 4719--4719
+\TU/SourceSerif4(0)/m/n/10 Starokucherganovka|  
+ []
+
+
+Overfull \hbox (27.25923pt too wide) in paragraph at lines 4719--4719
+\TU/SourceSerif4(0)/m/n/10 Старокучергановка|  
+ []
+
+
+Overfull \hbox (4.07466pt too wide) in paragraph at lines 4754--4754
+\TU/SourceSerif4(0)/m/n/10 Khvorostyanka|  
+ []
+
+
+Overfull \hbox (12.61923pt too wide) in paragraph at lines 4758--4758
+\TU/SourceSerif4(0)/m/n/10 Красноармейск; 
+ []
+
+
+Overfull \hbox (5.51923pt too wide) in paragraph at lines 4761--4761
+\TU/SourceSerif4(0)/m/n/10 Приволжский; 
+ []
+
+
+Overfull \hbox (30.64923pt too wide) in paragraph at lines 4768--4768
+\TU/SourceSerif4(0)/m/n/10 Краснооктябрьский|  
+ []
+
+
+Overfull \hbox (2.28467pt too wide) in paragraph at lines 4779--4779
+\TU/SourceSerif4(0)/m/n/10 Komsomol’skij|  
+ []
+
+
+Overfull \hbox (12.11923pt too wide) in paragraph at lines 4779--4779
+\TU/SourceSerif4(0)/m/n/10 Комсомольский|  
+ []
+
+
+Overfull \hbox (4.47466pt too wide) in paragraph at lines 4784--4784
+\TU/SourceSerif4(0)/m/n/10 Kurmanayevka|  
+ []
+
+
+Overfull \hbox (1.63922pt too wide) in paragraph at lines 4790--4790
+\TU/SourceSerif4(0)/m/n/10 Духовницкое; 
+ []
+
+
+Overfull \hbox (2.29466pt too wide) in paragraph at lines 4793--4793
+\TU/SourceSerif4(0)/m/n/10 noarmeyskoye|  
+ []
+
+
+Overfull \hbox (20.00923pt too wide) in paragraph at lines 4793--4793
+\TU/SourceSerif4(0)/m/n/10 Красноармейское|  
+ []
+
+
+Overfull \hbox (5.09923pt too wide) in paragraph at lines 4794--4794
+\TU/SourceSerif4(0)/m/n/10 Медведицкий; 
+ []
+
+[192] [193] [194] [195] [196] [197] [198] [199] [200] [201]
+Overfull \hbox (5.0513pt too wide) in paragraph at lines 4832--4832
 \TU/SourceSerif4(0)/m/n/10 Novocherkassk|  
  []
 
-[18] [19] [20] [21] [22] [23] [24] [25]
+
+Overfull \hbox (2.98694pt too wide) in paragraph at lines 4832--4832
+\TU/SourceSerif4(0)/m/n/10 Novocherkassk 
+ []
+
+
+Overfull \hbox (17.81694pt too wide) in paragraph at lines 4844--4844
+\TU/SourceSerif4(0)/m/n/10 Старочеркасская; 
+ []
+
+
+Overfull \hbox (16.72694pt too wide) in paragraph at lines 4848--4848
+\TU/SourceSerif4(0)/m/n/10 Константиновск; 
+ []
+
+
+Overfull \hbox (23.99695pt too wide) in paragraph at lines 4848--4848
+\TU/SourceSerif4(0)/m/n/10 Константиновская|  
+ []
+
+
+Overfull \hbox (6.26694pt too wide) in paragraph at lines 4850--4850
+\TU/SourceSerif4(0)/m/n/10 Грибановский; 
+ []
+
+
+Overfull \hbox (19.88695pt too wide) in paragraph at lines 4852--4852
+\TU/SourceSerif4(0)/m/n/10 Великокняжеская|  
+ []
+
+
+Overfull \hbox (6.74695pt too wide) in paragraph at lines 4856--4856
+\TU/SourceSerif4(0)/m/n/10 Александровка|  
+ []
+
+
+Overfull \hbox (40.56131pt too wide) in paragraph at lines 4862--4862
+\TU/SourceSerif4(0)/m/n/10 Staroshcherbinovskaya|  
+ []
+
+
+Overfull \hbox (31.56694pt too wide) in paragraph at lines 4862--4862
+\TU/SourceSerif4(0)/m/n/10 Старощербиновская|  
+ []
+
+
+Overfull \hbox (12.5413pt too wide) in paragraph at lines 4873--4873
+\TU/SourceSerif4(0)/m/n/10 Kuteynikovskaya|  
+ []
+
+
+Overfull \hbox (12.74695pt too wide) in paragraph at lines 4873--4873
+\TU/SourceSerif4(0)/m/n/10 Кутейниковская|  
+ []
+
+
+Overfull \hbox (4.21695pt too wide) in paragraph at lines 4878--4878
+\TU/SourceSerif4(0)/m/n/10 Серафимович; 
+ []
+
+
+Overfull \hbox (1.50694pt too wide) in paragraph at lines 4887--4887
+\TU/SourceSerif4(0)/m/n/10 Мариновский|  
+ []
+
+
+Overfull \hbox (8.26694pt too wide) in paragraph at lines 4893--4893
+\TU/SourceSerif4(0)/m/n/10 Лакедемоновка|  
+ []
+
+
+Overfull \hbox (4.65694pt too wide) in paragraph at lines 4897--4897
+\TU/SourceSerif4(0)/m/n/10 Шапошникова|  
+ []
+
+
+Overfull \hbox (5.67131pt too wide) in paragraph at lines 4898--4898
+\TU/SourceSerif4(0)/m/n/10 Aleksandrovsk- 
+ []
+
+
+Overfull \hbox (10.26694pt too wide) in paragraph at lines 4903--4903
+\TU/SourceSerif4(0)/m/n/10 Персиановский|  
+ []
+
+
+Overfull \hbox (16.1813pt too wide) in paragraph at lines 4905--4905
+\TU/SourceSerif4(0)/m/n/10 Kundryuchenskiy|  
+ []
+
+
+Overfull \hbox (14.97694pt too wide) in paragraph at lines 4905--4905
+\TU/SourceSerif4(0)/m/n/10 Кундрюченский; 
+ []
+
+
+Overfull \hbox (3.56694pt too wide) in paragraph at lines 4905--4905
+\TU/SourceSerif4(0)/m/n/10 Kundrjučenskij|  
+ []
+
+
+Overfull \hbox (1.88695pt too wide) in paragraph at lines 4906--4906
+\TU/SourceSerif4(0)/m/n/10 Алексеевская; 
+ []
+
+
+Overfull \hbox (9.54695pt too wide) in paragraph at lines 4913--4913
+\TU/SourceSerif4(0)/m/n/10 Евстратовский; 
+ []
+
+
+Overfull \hbox (13.4313pt too wide) in paragraph at lines 4914--4914
+\TU/SourceSerif4(0)/m/n/10 Chernyshkovskiy|  
+ []
+
+
+Overfull \hbox (17.54695pt too wide) in paragraph at lines 4914--4914
+\TU/SourceSerif4(0)/m/n/10 Чернышковский; 
+ []
+
+
+Overfull \hbox (4.26694pt too wide) in paragraph at lines 4923--4923
+\TU/SourceSerif4(0)/m/n/10 (Свердловськ); 
+ []
+
+
+Overfull \hbox (3.9113pt too wide) in paragraph at lines 4925--4925
+\TU/SourceSerif4(0)/m/n/10 Semikarakorsk|  
+ []
+
+
+Overfull \hbox (8.70694pt too wide) in paragraph at lines 4925--4925
+\TU/SourceSerif4(0)/m/n/10 Семикаракорск|  
+ []
+
+
+Overfull \hbox (7.48694pt too wide) in paragraph at lines 4932--4932
+\TU/SourceSerif4(0)/m/n/10 (Войковський); 
+ []
+
+
+Overfull \hbox (0.7913pt too wide) in paragraph at lines 4933--4933
+\TU/SourceSerif4(0)/m/n/10 Uglerodovskiy|  
+ []
+
+
+Overfull \hbox (9.90694pt too wide) in paragraph at lines 4933--4933
+\TU/SourceSerif4(0)/m/n/10 Углеродовский; 
+ []
+
+
+Overfull \hbox (4.5813pt too wide) in paragraph at lines 4938--4938
+\TU/SourceSerif4(0)/m/n/10 Romanovskaya|  
+ []
+
+
+Overfull \hbox (5.61694pt too wide) in paragraph at lines 4940--4940
+\TU/SourceSerif4(0)/m/n/10 Гундоровский; 
+ []
+
+
+Overfull \hbox (14.42694pt too wide) in paragraph at lines 4941--4941
+\TU/SourceSerif4(0)/m/n/10 Первомайський; 
+ []
+
+
+Overfull \hbox (34.78694pt too wide) in paragraph at lines 4942--4942
+\TU/SourceSerif4(0)/m/n/10 Верхнетемерницкий|  
+ []
+
+
+Overfull \hbox (2.0113pt too wide) in paragraph at lines 4943--4943
+\TU/SourceSerif4(0)/m/n/10 Nesvetayskaya|  
+ []
+
+
+Overfull \hbox (0.59694pt too wide) in paragraph at lines 4943--4943
+\TU/SourceSerif4(0)/m/n/10 Несветайская|  
+ []
+
+
+Overfull \hbox (9.17694pt too wide) in paragraph at lines 4950--4950
+\TU/SourceSerif4(0)/m/n/10 (Калінінський); 
+ []
+
+
+Overfull \hbox (1.30695pt too wide) in paragraph at lines 4951--4951
+\TU/SourceSerif4(0)/m/n/10 Синегорский; 
+ []
+
+
+Overfull \hbox (29.71695pt too wide) in paragraph at lines 4954--4954
+\TU/SourceSerif4(0)/m/n/10 Новоолександрівка; 
+ []
+
+
+Overfull \hbox (30.18695pt too wide) in paragraph at lines 4954--4954
+\TU/SourceSerif4(0)/m/n/10 Новоолександривка|  
+ []
+
+
+Overfull \hbox (9.0113pt too wide) in paragraph at lines 4968--4968
+\TU/SourceSerif4(0)/m/n/10 Krasyukovskaya|  
+ []
+
+
+Overfull \hbox (2.01694pt too wide) in paragraph at lines 4968--4968
+\TU/SourceSerif4(0)/m/n/10 Красюковская|  
+ []
+
+
+Overfull \hbox (1.63695pt too wide) in paragraph at lines 4972--4972
+\TU/SourceSerif4(0)/m/n/10 Калитвенское|  
+ []
+
+
+Overfull \hbox (0.79695pt too wide) in paragraph at lines 4976--4976
+\TU/SourceSerif4(0)/m/n/10 Красноярская|  
+ []
+
+
+Overfull \hbox (26.10695pt too wide) in paragraph at lines 4982--4982
+\TU/SourceSerif4(0)/m/n/10 (Комсомольський); 
+ []
+
+
+Overfull \hbox (9.34694pt too wide) in paragraph at lines 4987--4987
+\TU/SourceSerif4(0)/m/n/10 Кумылженская; 
+ []
+
+
+Overfull \hbox (1.8513pt too wide) in paragraph at lines 4989--4989
+\TU/SourceSerif4(0)/m/n/10 Mikhaylovskiy|  
+ []
+
+
+Overfull \hbox (8.15694pt too wide) in paragraph at lines 4991--4991
+\TU/SourceSerif4(0)/m/n/10 Гундорівський; 
+ []
+
+
+Overfull \hbox (18.60695pt too wide) in paragraph at lines 4992--4992
+\TU/SourceSerif4(0)/m/n/10 (Пролетарський); 
+ []
+
+
+Overfull \hbox (17.24695pt too wide) in paragraph at lines 4994--4994
+\TU/SourceSerif4(0)/m/n/10 Олександрівське; 
+ []
+
+
+Overfull \hbox (2.06694pt too wide) in paragraph at lines 4996--4996
+\TU/SourceSerif4(0)/m/n/10 Кагальницкая|  
+ []
+
+
+Overfull \hbox (4.2213pt too wide) in paragraph at lines 4997--4997
+\TU/SourceSerif4(0)/m/n/10 Mechetinskaya|  
+ []
+
+
+Overfull \hbox (5.70131pt too wide) in paragraph at lines 5003--5003
+\TU/SourceSerif4(0)/m/n/10 Nekhayevskaya|  
+ []
+
+
+Overfull \hbox (14.54695pt too wide) in paragraph at lines 5006--5006
+\TU/SourceSerif4(0)/m/n/10 Великокам’янка; 
+ []
+
+
+Overfull \hbox (10.37694pt too wide) in paragraph at lines 5006--5006
+\TU/SourceSerif4(0)/m/n/10 Velykokam’janka|  
+ []
+
+
+Overfull \hbox (23.20694pt too wide) in paragraph at lines 5012--5012
+\TU/SourceSerif4(0)/m/n/10 (Краснодарський); 
+ []
+
+
+Overfull \hbox (6.20694pt too wide) in paragraph at lines 5012--5012
+\TU/SourceSerif4(0)/m/n/10 (Krasnodarśkyj)|  
+ []
+
+[202] [203] [204] [205] [206] [207] [208] [209] [210] [211]
+Overfull \hbox (5.37576pt too wide) in paragraph at lines 5041--5041
+\TU/SourceSerif4(0)/m/n/10 Georgiyevskaya|  
+ []
+
+
+Overfull \hbox (12.57013pt too wide) in paragraph at lines 5043--5043
+\TU/SourceSerif4(0)/m/n/10 Новозаведенное|  
+ []
+
+
+Overfull \hbox (3.01013pt too wide) in paragraph at lines 5056--5056
+\TU/SourceSerif4(0)/m/n/10 noarmeyskaya; 
+ []
+
+
+Overfull \hbox (3.38013pt too wide) in paragraph at lines 5057--5057
+\TU/SourceSerif4(0)/m/n/10 Новоселицкое|  
+ []
+
+
+Overfull \hbox (4.31013pt too wide) in paragraph at lines 5062--5062
+\TU/SourceSerif4(0)/m/n/10 Новотроицкая|  
+ []
+
+
+Overfull \hbox (14.49013pt too wide) in paragraph at lines 5065--5065
+\TU/SourceSerif4(0)/m/n/10 Прочноокопская|  
+ []
+
+
+Overfull \hbox (10.99013pt too wide) in paragraph at lines 5067--5067
+\TU/SourceSerif4(0)/m/n/10 Ленинградская; 
+ []
+
+
+Overfull \hbox (16.79576pt too wide) in paragraph at lines 5068--5068
+\TU/SourceSerif4(0)/m/n/10 Aleksandrovskoye|  
+ []
+
+
+Overfull \hbox (17.16013pt too wide) in paragraph at lines 5068--5068
+\TU/SourceSerif4(0)/m/n/10 Александровское|  
+ []
+
+
+Overfull \hbox (29.31013pt too wide) in paragraph at lines 5071--5071
+\TU/SourceSerif4(0)/m/n/10 Новомышастовская|  
+ []
+
+
+Overfull \hbox (4.06013pt too wide) in paragraph at lines 5073--5073
+\TU/SourceSerif4(0)/m/n/10 Круглолесское|  
+ []
+
+
+Overfull \hbox (19.18013pt too wide) in paragraph at lines 5074--5074
+\TU/SourceSerif4(0)/m/n/10 Александрийская|  
+ []
+
+
+Overfull \hbox (0.85013pt too wide) in paragraph at lines 5076--5076
+\TU/SourceSerif4(0)/m/n/10 Расшеватская|  
+ []
+
+
+Overfull \hbox (6.59013pt too wide) in paragraph at lines 5080--5080
+\TU/SourceSerif4(0)/m/n/10 Павлодольская|  
+ []
+
+
+Overfull \hbox (23.20013pt too wide) in paragraph at lines 5082--5082
+\TU/SourceSerif4(0)/m/n/10 Григорополисская|  
+ []
+
+
+Overfull \hbox (4.86012pt too wide) in paragraph at lines 5084--5084
+\TU/SourceSerif4(0)/m/n/10 Архангельское|  
+ []
+
+
+Overfull \hbox (13.02013pt too wide) in paragraph at lines 5087--5087
+\TU/SourceSerif4(0)/m/n/10 Песчанокопское|  
+ []
+
+
+Overfull \hbox (27.24013pt too wide) in paragraph at lines 5089--5089
+\TU/SourceSerif4(0)/m/n/10 Красногвардейское|  
+ []
+
+
+Overfull \hbox (5.45013pt too wide) in paragraph at lines 5093--5093
+\TU/SourceSerif4(0)/m/n/10 Новопавловск; 
+ []
+
+
+Overfull \hbox (12.72012pt too wide) in paragraph at lines 5093--5093
+\TU/SourceSerif4(0)/m/n/10 Новопавловская|  
+ []
+
+
+Overfull \hbox (7.93013pt too wide) in paragraph at lines 5098--5098
+\TU/SourceSerif4(0)/m/n/10 Краснокумское|  
+ []
+
+
+Overfull \hbox (1.63013pt too wide) in paragraph at lines 5101--5101
+\TU/SourceSerif4(0)/m/n/10 Благодарный; 
+ []
+
+
+Overfull \hbox (20.16013pt too wide) in paragraph at lines 5104--5104
+\TU/SourceSerif4(0)/m/n/10 Александровское; 
+ []
+
+
+Overfull \hbox (24.21013pt too wide) in paragraph at lines 5106--5106
+\TU/SourceSerif4(0)/m/n/10 Константиновское|  
+ []
+
+
+Overfull \hbox (3.48576pt too wide) in paragraph at lines 5107--5107
+\TU/SourceSerif4(0)/m/n/10 Kislyakovskaya|  
+ []
+
+
+Overfull \hbox (0.83012pt too wide) in paragraph at lines 5107--5107
+\TU/SourceSerif4(0)/m/n/10 Кисляковская|  
+ []
+
+
+Overfull \hbox (1.02013pt too wide) in paragraph at lines 5109--5109
+\TU/SourceSerif4(0)/m/n/10 Чернолесское|  
+ []
+
+
+Overfull \hbox (1.88013pt too wide) in paragraph at lines 5110--5110
+\TU/SourceSerif4(0)/m/n/10 Медведовская|  
+ []
+
+
+Overfull \hbox (8.58577pt too wide) in paragraph at lines 5112--5112
+\TU/SourceSerif4(0)/m/n/10 Pereyaslovskaya|  
+ []
+
+
+Overfull \hbox (5.90013pt too wide) in paragraph at lines 5112--5112
+\TU/SourceSerif4(0)/m/n/10 Переясловская|  
+ []
+
+
+Overfull \hbox (32.05013pt too wide) in paragraph at lines 5115--5115
+\TU/SourceSerif4(0)/m/n/10 Новоалександровск; 
+ []
+
+
+Overfull \hbox (39.44012pt too wide) in paragraph at lines 5115--5115
+\TU/SourceSerif4(0)/m/n/10 Новоалександровское|  
+ []
+
+
+Overfull \hbox (15.17577pt too wide) in paragraph at lines 5117--5117
+\TU/SourceSerif4(0)/m/n/10 Novopokrovskaya|  
+ []
+
+
+Overfull \hbox (13.39014pt too wide) in paragraph at lines 5117--5117
+\TU/SourceSerif4(0)/m/n/10 Новопокровская|  
+ []
+
+
+Overfull \hbox (21.77013pt too wide) in paragraph at lines 5119--5119
+\TU/SourceSerif4(0)/m/n/10 Старотитаровская|  
+ []
+
+
+Overfull \hbox (13.32013pt too wide) in paragraph at lines 5120--5120
+\TU/SourceSerif4(0)/m/n/10 Калниболотская|  
+ []
+
+
+Overfull \hbox (1.35013pt too wide) in paragraph at lines 5124--5124
+\TU/SourceSerif4(0)/m/n/10 Каргалинская|  
+ []
+
+
+Overfull \hbox (51.62013pt too wide) in paragraph at lines 5125--5125
+\TU/SourceSerif4(0)/m/n/10 Старонижестеблиевская|  
+ []
+
+
+Overfull \hbox (27.30013pt too wide) in paragraph at lines 5127--5127
+\TU/SourceSerif4(0)/m/n/10 Старовеличковская|  
+ []
+
+
+Overfull \hbox (16.26013pt too wide) in paragraph at lines 5134--5134
+\TU/SourceSerif4(0)/m/n/10 Старокорсунская|  
+ []
+
+
+Overfull \hbox (6.97012pt too wide) in paragraph at lines 5137--5137
+\TU/SourceSerif4(0)/m/n/10 Пластуновская|  
+ []
+
+
+Overfull \hbox (32.87013pt too wide) in paragraph at lines 5138--5138
+\TU/SourceSerif4(0)/m/n/10 Старомышастовская|  
+ []
+
+
+Overfull \hbox (17.04576pt too wide) in paragraph at lines 5142--5142
+\TU/SourceSerif4(0)/m/n/10 Novorozhdestven- 
+ []
+
+
+Overfull \hbox (35.95013pt too wide) in paragraph at lines 5142--5142
+\TU/SourceSerif4(0)/m/n/10 Новорождественская|  
+ []
+
+
+Overfull \hbox (23.65576pt too wide) in paragraph at lines 5147--5147
+\TU/SourceSerif4(0)/m/n/10 Staroleushkovskaya|  
+ []
+
+
+Overfull \hbox (23.62013pt too wide) in paragraph at lines 5147--5147
+\TU/SourceSerif4(0)/m/n/10 Старолеушковская|  
+ []
+
+
+Overfull \hbox (17.76576pt too wide) in paragraph at lines 5150--5150
+\TU/SourceSerif4(0)/m/n/10 derevyankovskaya|  
+ []
+
+
+Overfull \hbox (37.69012pt too wide) in paragraph at lines 5150--5150
+\TU/SourceSerif4(0)/m/n/10 Стародеревянковская|  
+ []
+
+
+Overfull \hbox (12.70013pt too wide) in paragraph at lines 5154--5154
+\TU/SourceSerif4(0)/m/n/10 Новокорсунская|  
+ []
+
+
+Overfull \hbox (37.37013pt too wide) in paragraph at lines 5155--5155
+\TU/SourceSerif4(0)/m/n/10 Новомалороссийская|  
+ []
+
+
+Overfull \hbox (18.21013pt too wide) in paragraph at lines 5158--5158
+\TU/SourceSerif4(0)/m/n/10 Новотитаровская|  
+ []
+
+
+Overfull \hbox (8.95013pt too wide) in paragraph at lines 5160--5160
+\TU/SourceSerif4(0)/m/n/10 Платнировская|  
+ []
+
+
+Overfull \hbox (3.58012pt too wide) in paragraph at lines 5162--5162
+\TU/SourceSerif4(0)/m/n/10 Староминская|  
+ []
+
+
+Overfull \hbox (13.94012pt too wide) in paragraph at lines 5163--5163
+\TU/SourceSerif4(0)/m/n/10 Новоукраинское|  
+ []
+
+
+Overfull \hbox (30.89014pt too wide) in paragraph at lines 5164--5164
+\TU/SourceSerif4(0)/m/n/10 Новоджерелиевская|  
+ []
+
+
+Overfull \hbox (3.84013pt too wide) in paragraph at lines 5166--5166
+\TU/SourceSerif4(0)/m/n/10 Темижбекская|  
+ []
+
+
+Overfull \hbox (26.32013pt too wide) in paragraph at lines 5167--5167
+\TU/SourceSerif4(0)/m/n/10 Вышестеблиевская|  
+ []
+
+
+Overfull \hbox (10.56013pt too wide) in paragraph at lines 5176--5176
+\TU/SourceSerif4(0)/m/n/10 Красносельское|  
+ []
+
+
+Overfull \hbox (2.63577pt too wide) in paragraph at lines 5178--5178
+\TU/SourceSerif4(0)/m/n/10 Zheleznovodsk|  
+ []
+
+
+Overfull \hbox (5.52013pt too wide) in paragraph at lines 5178--5178
+\TU/SourceSerif4(0)/m/n/10 Железноводск; 
+ []
+
+
+Overfull \hbox (1.82013pt too wide) in paragraph at lines 5179--5179
+\TU/SourceSerif4(0)/m/n/10 Бриньковская|  
+ []
+
+[212] [213] [214] [215] [216] [217] [218] [219]
+Overfull \hbox (1.3055pt too wide) in paragraph at lines 5204--5204
+\TU/SourceSerif4(0)/m/n/10 noarmeyskoye|  
+ []
+
+
+Overfull \hbox (19.68668pt too wide) in paragraph at lines 5204--5204
+\TU/SourceSerif4(0)/m/n/10 Красноармейское|  
+ []
+
+
+Overfull \hbox (5.98666pt too wide) in paragraph at lines 5213--5213
+\TU/SourceSerif4(0)/m/n/10 Карабудахкент|  
+ []
+
+
+Overfull \hbox (8.40668pt too wide) in paragraph at lines 5227--5227
+\TU/SourceSerif4(0)/m/n/10 Воздвиженская|  
+ []
+
+
+Overfull \hbox (7.80667pt too wide) in paragraph at lines 5240--5240
+\TU/SourceSerif4(0)/m/n/10 Мефодиевский 
+ []
+
+
+Overfull \hbox (13.67549pt too wide) in paragraph at lines 5253--5253
+\TU/SourceSerif4(0)/m/n/10 Kambileyevskoye|  
+ []
+
+
+Overfull \hbox (8.15668pt too wide) in paragraph at lines 5253--5253
+\TU/SourceSerif4(0)/m/n/10 Камбилеевское|  
+ []
+
+
+Overfull \hbox (9.28667pt too wide) in paragraph at lines 5272--5272
+\TU/SourceSerif4(0)/m/n/10 Комсомольское|  
+ []
+
+
+Overfull \hbox (9.28667pt too wide) in paragraph at lines 5274--5274
+\TU/SourceSerif4(0)/m/n/10 Комсомольское|  
+ []
+
+
+Overfull \hbox (4.29668pt too wide) in paragraph at lines 5276--5276
+\TU/SourceSerif4(0)/m/n/10 Первомайское|  
+ []
+
+
+Overfull \hbox (21.45667pt too wide) in paragraph at lines 5311--5311
+\TU/SourceSerif4(0)/m/n/10 Каменномостское|  
+ []
+
+[220] [221] [222] [223] [224] [225] [226] [227]
+Overfull \hbox (1.73967pt too wide) in paragraph at lines 5374--5374
+\TU/SourceSerif4(0)/m/n/10 Богословский|  
+ []
+
+
+Overfull \hbox (2.64148pt too wide) in paragraph at lines 5387--5387
+\TU/SourceSerif4(0)/m/n/10 Nyazepetrovsk|  
+ []
+
+
+Overfull \hbox (4.72968pt too wide) in paragraph at lines 5387--5387
+\TU/SourceSerif4(0)/m/n/10 Нязепетровск; 
+ []
+
+
+Overfull \hbox (18.57967pt too wide) in paragraph at lines 5394--5394
+\TU/SourceSerif4(0)/m/n/10 Черноисточинск; 
+ []
+
+
+Overfull \hbox (4.89967pt too wide) in paragraph at lines 5397--5397
+\TU/SourceSerif4(0)/m/n/10 Первоуральск; 
+ []
+
+
+Overfull \hbox (16.90967pt too wide) in paragraph at lines 5399--5399
+\TU/SourceSerif4(0)/m/n/10 Краснотурьинск; 
+ []
+
+
+Overfull \hbox (5.78967pt too wide) in paragraph at lines 5416--5416
+\TU/SourceSerif4(0)/m/n/10 Красноуфимск|  
+ []
+
+
+Overfull \hbox (8.38966pt too wide) in paragraph at lines 5423--5423
+\TU/SourceSerif4(0)/m/n/10 Баранчинский; 
+ []
+
+
+Overfull \hbox (1.99966pt too wide) in paragraph at lines 5429--5429
+\TU/SourceSerif4(0)/m/n/10 Староуткинск|  
+ []
+
+
+Overfull \hbox (8.56148pt too wide) in paragraph at lines 5450--5450
+\TU/SourceSerif4(0)/m/n/10 Aleksandrovskij|  
+ []
+
+
+Overfull \hbox (19.94968pt too wide) in paragraph at lines 5450--5450
+\TU/SourceSerif4(0)/m/n/10 Александровский|  
+ []
+
+
+Overfull \hbox (16.74966pt too wide) in paragraph at lines 5456--5456
+\TU/SourceSerif4(0)/m/n/10 Нижнеисетский; 
+ []
+
+
+Overfull \hbox (12.67967pt too wide) in paragraph at lines 5459--5459
+\TU/SourceSerif4(0)/m/n/10 Новоильинский|  
+ []
+
+
+Overfull \hbox (18.90967pt too wide) in paragraph at lines 5467--5467
+\TU/SourceSerif4(0)/m/n/10 Старопышминск; 
+ []
+
+
+Overfull \hbox (32.92967pt too wide) in paragraph at lines 5469--5469
+\TU/SourceSerif4(0)/m/n/10 Красногвардейский; 
+ []
+
+
+Overfull \hbox (12.09967pt too wide) in paragraph at lines 5470--5470
+\TU/SourceSerif4(0)/m/n/10 Привокзальный|  
+ []
+
+
+Overfull \hbox (1.90147pt too wide) in paragraph at lines 5472--5472
+\TU/SourceSerif4(0)/m/n/10 Mikhaylovskiy 
+ []
+
+
+Overfull \hbox (7.30968pt too wide) in paragraph at lines 5472--5472
+\TU/SourceSerif4(0)/m/n/10 Михайловский 
+ []
+
+
+Overfull \hbox (8.75967pt too wide) in paragraph at lines 5473--5473
+\TU/SourceSerif4(0)/m/n/10 Североуральск; 
+ []
+
+
+Overfull \hbox (21.04967pt too wide) in paragraph at lines 5473--5473
+\TU/SourceSerif4(0)/m/n/10 Петропавловский|  
+ []
+
+
+Overfull \hbox (1.03967pt too wide) in paragraph at lines 5474--5474
+\TU/SourceSerif4(0)/m/n/10 Половинкина|  
+ []
+
+
+Overfull \hbox (7.04967pt too wide) in paragraph at lines 5475--5475
+\TU/SourceSerif4(0)/m/n/10 Александровск|  
+ []
+
+
+Overfull \hbox (29.22148pt too wide) in paragraph at lines 5485--5485
+\TU/SourceSerif4(0)/m/n/10 Verkhnechusovskiye 
+ []
+
+
+Overfull \hbox (16.75967pt too wide) in paragraph at lines 5485--5485
+\TU/SourceSerif4(0)/m/n/10 Верхнечусовские 
+ []
+
+
+Overfull \hbox (14.15967pt too wide) in paragraph at lines 5485--5485
+\TU/SourceSerif4(0)/m/n/10 Verhnečusovskije 
+ []
+
+
+Overfull \hbox (2.42967pt too wide) in paragraph at lines 5488--5488
+\TU/SourceSerif4(0)/m/n/10 Артёмовский; 
+ []
+
+
+Overfull \hbox (9.33968pt too wide) in paragraph at lines 5489--5489
+\TU/SourceSerif4(0)/m/n/10 Карпунинский; 
+ []
+
+
+Overfull \hbox (5.00148pt too wide) in paragraph at lines 5534--5534
+\TU/SourceSerif4(0)/m/n/10 Cheremshanka|  
+ []
+
+
+Overfull \hbox (9.74966pt too wide) in paragraph at lines 5560--5560
+\TU/SourceSerif4(0)/m/n/10 Первомайский; 
+ []
+
+
+Overfull \hbox (30.36967pt too wide) in paragraph at lines 5596--5596
+\TU/SourceSerif4(0)/m/n/10 Краснооктябрьский|  
+ []
+
+
+Overfull \hbox (1.47148pt too wide) in paragraph at lines 5602--5602
+\TU/SourceSerif4(0)/m/n/10 Bolsheustikin- 
+ []
+
+
+Overfull \hbox (37.02966pt too wide) in paragraph at lines 5602--5602
+\TU/SourceSerif4(0)/m/n/10 Большеустьикинское|  
+ []
+
+
+Overfull \hbox (7.24966pt too wide) in paragraph at lines 5620--5620
+\TU/SourceSerif4(0)/m/n/10 Нижнеивкино; 
+ []
+
+
+Overfull \hbox (6.84967pt too wide) in paragraph at lines 5627--5627
+\TU/SourceSerif4(0)/m/n/10 Первомайский|  
+ []
+
+
+Overfull \hbox (8.05968pt too wide) in paragraph at lines 5630--5630
+\TU/SourceSerif4(0)/m/n/10 Новобелокатай|  
+ []
+
+
+Overfull \hbox (8.21967pt too wide) in paragraph at lines 5635--5635
+\TU/SourceSerif4(0)/m/n/10 Верхошижемье|  
+ []
+
+[228] [229] [230] [231] [232] [233] [234] [235] [236] [237] [238] [239] [240] [241] [242] [243] [244]
+Overfull \hbox (0.53342pt too wide) in paragraph at lines 5670--5670
+\TU/SourceSerif4(0)/m/n/10 Октябрьский; 
+ []
+
+
+Overfull \hbox (5.80342pt too wide) in paragraph at lines 5684--5684
+\TU/SourceSerif4(0)/m/n/10 Верхнеуральск|  
+ []
+
+
+Overfull \hbox (13.10867pt too wide) in paragraph at lines 5687--5687
+\TU/SourceSerif4(0)/m/n/10 Blagoveshchensk|  
+ []
+
+
+Overfull \hbox (5.56342pt too wide) in paragraph at lines 5687--5687
+\TU/SourceSerif4(0)/m/n/10 Благовещенск; 
+ []
+
+
+Overfull \hbox (4.54341pt too wide) in paragraph at lines 5699--5699
+\TU/SourceSerif4(0)/m/n/10 Южноуральск; 
+ []
+
+
+Overfull \hbox (14.44342pt too wide) in paragraph at lines 5699--5699
+\TU/SourceSerif4(0)/m/n/10 Южноуральский|  
+ []
+
+
+Overfull \hbox (8.53342pt too wide) in paragraph at lines 5709--5709
+\TU/SourceSerif4(0)/m/n/10 Альмухаметова|  
+ []
+
+
+Overfull \hbox (5.12866pt too wide) in paragraph at lines 5729--5729
+\TU/SourceSerif4(0)/m/n/10 Khryashchevka|  
+ []
+
+
+Overfull \hbox (4.34341pt too wide) in paragraph at lines 5739--5739
+\TU/SourceSerif4(0)/m/n/10 Новоключевка|  
+ []
+
+
+Overfull \hbox (24.86867pt too wide) in paragraph at lines 5746--5746
+\TU/SourceSerif4(0)/m/n/10 Novocheremshansk|  
+ []
+
+
+Overfull \hbox (20.88342pt too wide) in paragraph at lines 5746--5746
+\TU/SourceSerif4(0)/m/n/10 Новочеремшанск; 
+ []
+
+
+Overfull \hbox (11.55342pt too wide) in paragraph at lines 5746--5746
+\TU/SourceSerif4(0)/m/n/10 Novočeremšansk|  
+ []
+
+
+Overfull \hbox (20.89342pt too wide) in paragraph at lines 5747--5747
+\TU/SourceSerif4(0)/m/n/10 Красноусольский; 
+ []
+
+
+Overfull \hbox (17.99342pt too wide) in paragraph at lines 5747--5747
+\TU/SourceSerif4(0)/m/n/10 Красноусольский 
+ []
+
+
+Overfull \hbox (4.18866pt too wide) in paragraph at lines 5758--5758
+\TU/SourceSerif4(0)/m/n/10 Timiryazevskiy|  
+ []
+
+
+Overfull \hbox (10.60342pt too wide) in paragraph at lines 5758--5758
+\TU/SourceSerif4(0)/m/n/10 Тимирязевское; 
+ []
+
+
+Overfull \hbox (25.43341pt too wide) in paragraph at lines 5759--5759
+\TU/SourceSerif4(0)/m/n/10 Старосубхангулово|  
+ []
+
+
+Overfull \hbox (1.77342pt too wide) in paragraph at lines 5761--5761
+\TU/SourceSerif4(0)/m/n/10 Пономарёвка; 
+ []
+
+
+Overfull \hbox (3.88867pt too wide) in paragraph at lines 5762--5762
+\TU/SourceSerif4(0)/m/n/10 Smyshlyayevka|  
+ []
+
+
+Overfull \hbox (3.74342pt too wide) in paragraph at lines 5771--5771
+\TU/SourceSerif4(0)/m/n/10 Стерлибашево|  
+ []
+
+
+Overfull \hbox (9.18341pt too wide) in paragraph at lines 5773--5773
+\TU/SourceSerif4(0)/m/n/10 Первомайский; 
+ []
+
+
+Overfull \hbox (15.34341pt too wide) in paragraph at lines 5774--5774
+\TU/SourceSerif4(0)/m/n/10 Серафимовский; 
+ []
+
+
+Overfull \hbox (1.85342pt too wide) in paragraph at lines 5776--5776
+\TU/SourceSerif4(0)/m/n/10 Комаровский; 
+ []
+
+
+Overfull \hbox (6.13342pt too wide) in paragraph at lines 5778--5778
+\TU/SourceSerif4(0)/m/n/10 Красноярский; 
+ []
+
+
+Overfull \hbox (8.08342pt too wide) in paragraph at lines 5789--5789
+\TU/SourceSerif4(0)/m/n/10 Димитровград; 
+ []
+
+
+Overfull \hbox (5.87341pt too wide) in paragraph at lines 5790--5790
+\TU/SourceSerif4(0)/m/n/10 Верхнеяркеево|  
+ []
+
+
+Overfull \hbox (21.65341pt too wide) in paragraph at lines 5792--5792
+\TU/SourceSerif4(0)/m/n/10 Долгодеревенское|  
+ []
+
+
+Overfull \hbox (6.65866pt too wide) in paragraph at lines 5795--5795
+\TU/SourceSerif4(0)/m/n/10 Kushnarenkovo|  
+ []
+
+
+Overfull \hbox (4.79341pt too wide) in paragraph at lines 5795--5795
+\TU/SourceSerif4(0)/m/n/10 Кушнаренково|  
+ []
+
+
+Overfull \hbox (4.75342pt too wide) in paragraph at lines 5801--5801
+\TU/SourceSerif4(0)/m/n/10 Спиридоновка|  
+ []
+
+
+Overfull \hbox (9.75342pt too wide) in paragraph at lines 5804--5804
+\TU/SourceSerif4(0)/m/n/10 Мелентьевский|  
+ []
+
+
+Overfull \hbox (8.05342pt too wide) in paragraph at lines 5807--5807
+\TU/SourceSerif4(0)/m/n/10 Воскресенское; 
+ []
+
+
+Overfull \hbox (6.59866pt too wide) in paragraph at lines 5818--5818
+\TU/SourceSerif4(0)/m/n/10 Novosergiyevka|  
+ []
+
+
+Overfull \hbox (9.23341pt too wide) in paragraph at lines 5818--5818
+\TU/SourceSerif4(0)/m/n/10 Новосергиевка; 
+ []
+
+
+Overfull \hbox (9.97342pt too wide) in paragraph at lines 5831--5831
+\TU/SourceSerif4(0)/m/n/10 Старобалтачево|  
+ []
+
+
+Overfull \hbox (4.57341pt too wide) in paragraph at lines 5833--5833
+\TU/SourceSerif4(0)/m/n/10 Архангельское|  
+ []
+
+
+Overfull \hbox (5.26341pt too wide) in paragraph at lines 5835--5835
+\TU/SourceSerif4(0)/m/n/10 Ириклинский; 
+ []
+
+
+Overfull \hbox (18.96341pt too wide) in paragraph at lines 5841--5841
+\TU/SourceSerif4(0)/m/n/10 Нижнетроицкий; 
+ []
+
+
+Overfull \hbox (6.55342pt too wide) in paragraph at lines 5849--5849
+\TU/SourceSerif4(0)/m/n/10 Александровка|  
+ []
+
+
+Overfull \hbox (3.28342pt too wide) in paragraph at lines 5853--5853
+\TU/SourceSerif4(0)/m/n/10 Аккермановка|  
+ []
+
+
+Overfull \hbox (31.87341pt too wide) in paragraph at lines 5864--5864
+\TU/SourceSerif4(0)/m/n/10 Новомихайловский; 
+ []
+
+
+Overfull \hbox (28.43341pt too wide) in paragraph at lines 5868--5868
+\TU/SourceSerif4(0)/m/n/10 Железнодорожный; 
+ []
+
+
+Overfull \hbox (7.77342pt too wide) in paragraph at lines 5873--5873
+\TU/SourceSerif4(0)/m/n/10 Переволоцкий; 
+ []
+
+
+Overfull \hbox (11.47342pt too wide) in paragraph at lines 5876--5876
+\TU/SourceSerif4(0)/m/n/10 Айдырлинский; 
+ []
+
+
+Overfull \hbox (9.55342pt too wide) in paragraph at lines 5885--5885
+\TU/SourceSerif4(0)/m/n/10 Новотроицкий; 
+ []
+
+
+Overfull \hbox (1.78342pt too wide) in paragraph at lines 5890--5890
+\TU/SourceSerif4(0)/m/n/10 Пригородный|  
+ []
+
+
+Overfull \hbox (6.00867pt too wide) in paragraph at lines 5894--5894
+\TU/SourceSerif4(0)/m/n/10 Kananikol’skoje|  
+ []
+
+
+Overfull \hbox (13.08342pt too wide) in paragraph at lines 5894--5894
+\TU/SourceSerif4(0)/m/n/10 Кананикольское|  
+ []
+
+
+Overfull \hbox (9.18341pt too wide) in paragraph at lines 5903--5903
+\TU/SourceSerif4(0)/m/n/10 Первомайский; 
+ []
+
+
+Overfull \hbox (8.10342pt too wide) in paragraph at lines 5905--5905
+\TU/SourceSerif4(0)/m/n/10 Мурсалимкино|  
+ []
+
+
+Overfull \hbox (8.46341pt too wide) in paragraph at lines 5916--5916
+\TU/SourceSerif4(0)/m/n/10 Караидельский|  
+ []
+
+
+Overfull \hbox (26.70341pt too wide) in paragraph at lines 5920--5920
+\TU/SourceSerif4(0)/m/n/10 Верхнеаршинский; 
+ []
+
+[245] [246] [247] [248] [249] [250] [251] [252] [253] [254] [255] [256] [257] [258] [259]
+Overfull \hbox (22.39304pt too wide) in paragraph at lines 5946--5946
+\TU/SourceSerif4(0)/m/n/10 Звериноголовское|  
+ []
+
+
+Overfull \hbox (0.61766pt too wide) in paragraph at lines 5965--5965
+\TU/SourceSerif4(0)/m/n/10 Zavodoukovsk|  
+ []
+
+
+Overfull \hbox (2.41304pt too wide) in paragraph at lines 5965--5965
+\TU/SourceSerif4(0)/m/n/10 Заводоуковск; 
+ []
+
+
+Overfull \hbox (12.31305pt too wide) in paragraph at lines 5965--5965
+\TU/SourceSerif4(0)/m/n/10 Заводоуковский|  
+ []
+
+
+Overfull \hbox (24.82304pt too wide) in paragraph at lines 5967--5967
+\TU/SourceSerif4(0)/m/n/10 Заводопетровское; 
+ []
+
+
+Overfull \hbox (20.21304pt too wide) in paragraph at lines 5974--5974
+\TU/SourceSerif4(0)/m/n/10 Чернолучинский; 
+ []
+
+
+Overfull \hbox (2.84766pt too wide) in paragraph at lines 5986--5986
+\TU/SourceSerif4(0)/m/n/10 Bol’šegrivskoje|  
+ []
+
+
+Overfull \hbox (14.40305pt too wide) in paragraph at lines 5986--5986
+\TU/SourceSerif4(0)/m/n/10 Большегривское|  
+ []
+
+
+Overfull \hbox (10.87305pt too wide) in paragraph at lines 6004--6004
+\TU/SourceSerif4(0)/m/n/10 Оконешниково; 
+ []
+
+
+Overfull \hbox (2.69304pt too wide) in paragraph at lines 6008--6008
+\TU/SourceSerif4(0)/m/n/10 Седельниково|  
+ []
+
+[260] [261] [262] [263] [264]
+Overfull \hbox (0.85722pt too wide) in paragraph at lines 6046--6046
+\TU/SourceSerif4(0)/m/n/10 Фёдоровский; 
+ []
+
+
+Overfull \hbox (18.13722pt too wide) in paragraph at lines 6051--6051
+\TU/SourceSerif4(0)/m/n/10 Заводоуспенское; 
+ []
+
+
+Overfull \hbox (9.9042pt too wide) in paragraph at lines 6059--6059
+\TU/SourceSerif4(0)/m/n/10 Gornopravdinsk|  
+ []
+
+
+Overfull \hbox (13.78722pt too wide) in paragraph at lines 6059--6059
+\TU/SourceSerif4(0)/m/n/10 Горноправдинск|  
+ []
+
+[265] [266]
+Overfull \hbox (1.06604pt too wide) in paragraph at lines 6092--6092
+\TU/SourceSerif4(0)/m/n/10 Змеиногорск; 
+ []
+
+
+Overfull \hbox (1.81604pt too wide) in paragraph at lines 6096--6096
+\TU/SourceSerif4(0)/m/n/10 Novokuznetsk; 
+ []
+
+
+Overfull \hbox (0.54604pt too wide) in paragraph at lines 6106--6106
+\TU/SourceSerif4(0)/m/n/10 Новоалтайск; 
+ []
+
+
+Overfull \hbox (4.52605pt too wide) in paragraph at lines 6125--6125
+\TU/SourceSerif4(0)/m/n/10 Первомайское|  
+ []
+
+
+Overfull \hbox (4.78604pt too wide) in paragraph at lines 6134--6134
+\TU/SourceSerif4(0)/m/n/10 Краснощёково|  
+ []
+
+
+Overfull \hbox (8.55605pt too wide) in paragraph at lines 6148--6148
+\TU/SourceSerif4(0)/m/n/10 Краснозёрское; 
+ []
+
+
+Overfull \hbox (5.55605pt too wide) in paragraph at lines 6148--6148
+\TU/SourceSerif4(0)/m/n/10 Краснозерское|  
+ []
+
+
+Overfull \hbox (38.22604pt too wide) in paragraph at lines 6151--6151
+\TU/SourceSerif4(0)/m/n/10 Промышленновский; 
+ []
+
+
+Overfull \hbox (6.27605pt too wide) in paragraph at lines 6157--6157
+\TU/SourceSerif4(0)/m/n/10 Староалейское|  
+ []
+
+
+Overfull \hbox (2.92604pt too wide) in paragraph at lines 6164--6164
+\TU/SourceSerif4(0)/m/n/10 Криводановка|  
+ []
+
+
+Overfull \hbox (4.52605pt too wide) in paragraph at lines 6166--6166
+\TU/SourceSerif4(0)/m/n/10 Первомайское|  
+ []
+
+
+Overfull \hbox (18.68604pt too wide) in paragraph at lines 6171--6171
+\TU/SourceSerif4(0)/m/n/10 Карагайлинский; 
+ []
+
+
+Overfull \hbox (9.74605pt too wide) in paragraph at lines 6179--6179
+\TU/SourceSerif4(0)/m/n/10 Крапивинский; 
+ []
+
+
+Overfull \hbox (14.76604pt too wide) in paragraph at lines 6188--6188
+\TU/SourceSerif4(0)/m/n/10 Промышленная; 
+ []
+
+
+Overfull \hbox (16.61604pt too wide) in paragraph at lines 6191--6191
+\TU/SourceSerif4(0)/m/n/10 Новоегорьевское|  
+ []
+
+
+Overfull \hbox (6.25604pt too wide) in paragraph at lines 6200--6200
+\TU/SourceSerif4(0)/m/n/10 Никитинский; 
+ []
+
+
+Overfull \hbox (6.11604pt too wide) in paragraph at lines 6201--6201
+\TU/SourceSerif4(0)/m/n/10 Красногорское|  
+ []
+
+
+Overfull \hbox (2.09604pt too wide) in paragraph at lines 6203--6203
+\TU/SourceSerif4(0)/m/n/10 Центральный|  
+ []
+
+[267] [268] [269] [270] [271] [272] [273]
+Overfull \hbox (0.56656pt too wide) in paragraph at lines 6231--6231
+\TU/SourceSerif4(0)/m/n/10 Kamenogorsk|  
+ []
+
+
+Overfull \hbox (2.06784pt too wide) in paragraph at lines 6233--6233
+\TU/SourceSerif4(0)/m/n/10 Барнаульское|  
+ []
+
+
+Overfull \hbox (8.37656pt too wide) in paragraph at lines 6245--6245
+\TU/SourceSerif4(0)/m/n/10 Yermakovskoye|  
+ []
+
+
+Overfull \hbox (12.37785pt too wide) in paragraph at lines 6248--6248
+\TU/SourceSerif4(0)/m/n/10 Краснотуранск; 
+ []
+
+
+Overfull \hbox (1.67784pt too wide) in paragraph at lines 6259--6259
+\TU/SourceSerif4(0)/m/n/10 Цветногорск; 
+ []
+
+[274] [275]
+Overfull \hbox (8.58113pt too wide) in paragraph at lines 6291--6291
+\TU/SourceSerif4(0)/m/n/10 Новомаклаково|  
+ []
+
+
+Overfull \hbox (5.82114pt too wide) in paragraph at lines 6293--6293
+\TU/SourceSerif4(0)/m/n/10 Новоенисейск; 
+ []
+
+
+Overfull \hbox (5.87114pt too wide) in paragraph at lines 6311--6311
+\TU/SourceSerif4(0)/m/n/10 Сухобузимское|  
+ []
+
+
+Overfull \hbox (18.20114pt too wide) in paragraph at lines 6319--6319
+\TU/SourceSerif4(0)/m/n/10 Новоерудинский; 
+ []
+
+
+Overfull \hbox (13.29114pt too wide) in paragraph at lines 6326--6326
+\TU/SourceSerif4(0)/m/n/10 Новобирилюссы|  
+ []
+
+[276] [277] [278]
+Overfull \hbox (1.99086pt too wide) in paragraph at lines 6360--6360
+\TU/SourceSerif4(0)/m/n/10 Гусиноозёрск; 
+ []
+
+
+Overfull \hbox (7.33086pt too wide) in paragraph at lines 6363--6363
+\TU/SourceSerif4(0)/m/n/10 Петропавловка|  
+ []
+
+
+Overfull \hbox (7.91086pt too wide) in paragraph at lines 6365--6365
+\TU/SourceSerif4(0)/m/n/10 Нижнеангарск; 
+ []
+
+
+Overfull \hbox (2.49086pt too wide) in paragraph at lines 6374--6374
+\TU/SourceSerif4(0)/m/n/10 Мухоршибирь|  
+ []
+
+
+Overfull \hbox (16.07086pt too wide) in paragraph at lines 6384--6384
+\TU/SourceSerif4(0)/m/n/10 Новоселенгинск; 
+ []
+
+
+Overfull \hbox (32.12086pt too wide) in paragraph at lines 6404--6404
+\TU/SourceSerif4(0)/m/n/10 Новокручининский; 
+ []
+
+
+Overfull \hbox (9.82086pt too wide) in paragraph at lines 6409--6409
+\TU/SourceSerif4(0)/m/n/10 Забайкальский; 
+ []
+
+
+Overfull \hbox (19.06087pt too wide) in paragraph at lines 6422--6422
+\TU/SourceSerif4(0)/m/n/10 Александровский 
+ []
+
+
+Overfull \hbox (4.26866pt too wide) in paragraph at lines 6443--6443
+\TU/SourceSerif4(0)/m/n/10 Granovshchina|  
+ []
+
+
+Overfull \hbox (10.75085pt too wide) in paragraph at lines 6446--6446
+\TU/SourceSerif4(0)/m/n/10 Белореченский; 
+ []
+
+
+Overfull \hbox (8.43086pt too wide) in paragraph at lines 6447--6447
+\TU/SourceSerif4(0)/m/n/10 Золотореченск; 
+ []
+
+
+Overfull \hbox (28.01086pt too wide) in paragraph at lines 6484--6484
+\TU/SourceSerif4(0)/m/n/10 Новобирюсинский; 
+ []
+
+
+Overfull \hbox (5.02086pt too wide) in paragraph at lines 6498--6498
+\TU/SourceSerif4(0)/m/n/10 Запокровский; 
+ []
+
+
+Overfull \hbox (4.65866pt too wide) in paragraph at lines 6499--6499
+\TU/SourceSerif4(0)/m/n/10 Zheleznogorsk- 
+ []
+
+
+Overfull \hbox (4.38086pt too wide) in paragraph at lines 6499--6499
+\TU/SourceSerif4(0)/m/n/10 Железногорск- 
+ []
+
+[279] [280] [281] [282] [283] [284] [285] [286] [287]
+Overfull \hbox (10.97012pt too wide) in paragraph at lines 6535--6535
+\TU/SourceSerif4(0)/m/n/10 Среднеколымск|  
+ []
+
+
+Overfull \hbox (11.04521pt too wide) in paragraph at lines 6558--6558
+\TU/SourceSerif4(0)/m/n/10 Verkhnevilyuysk|  
+ []
+
+
+Overfull \hbox (10.97012pt too wide) in paragraph at lines 6558--6558
+\TU/SourceSerif4(0)/m/n/10 Верхневилюйск|  
+ []
+
+
+Overfull \hbox (12.69012pt too wide) in paragraph at lines 6570--6570
+\TU/SourceSerif4(0)/m/n/10 Предпорожный; 
+ []
+
+
+Overfull \hbox (0.74013pt too wide) in paragraph at lines 6588--6588
+\TU/SourceSerif4(0)/m/n/10 Безымянный; 
+ []
+
+[288] [289] [290] [291] [292]
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 1355.
+(hyperref)                be the same. Added a new anchor on input line 6597.
 
-[26] [27] [28] [29] [30] [31] [32] [33] (./imperial_russia_pre_1815_settlements.aux)
+[293] [294] [295] [296] [297] [298] [299] [300] (./imperial_russia_pre_1815_settlements.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
@@ -1049,15 +4444,15 @@ LaTeX Font Warning: Size substitutions with differences
 (Font)              up to 0.5pt have occurred.
 
 Package rerunfilecheck Info: File `imperial_russia_pre_1815_settlements.out' has not changed.
-(rerunfilecheck)             Checksum: 700244028CFC1AFFFD22EE163AD240FC;9757.
+(rerunfilecheck)             Checksum: E3F5FC7B865E682B3953D0006EAA9334;9763.
  ) 
 Here is how much of TeX's memory you used:
- 28528 strings out of 469594
- 587047 string characters out of 5460474
- 1093806 words of memory out of 5000000
- 57161 multiletter control sequences out of 15000+600000
+ 28597 strings out of 469594
+ 588026 string characters out of 5460473
+ 1411951 words of memory out of 5000000
+ 57230 multiletter control sequences out of 15000+600000
  634849 words of font info for 121 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  117i,10n,121p,1128b,673s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on imperial_russia_pre_1815_settlements.pdf (33 pages).
+Output written on imperial_russia_pre_1815_settlements.pdf (300 pages).

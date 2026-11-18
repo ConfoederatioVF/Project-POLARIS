@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.8)  11 NOV 2026 13:59
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.17)  18 NOV 2026 02:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -39,7 +39,7 @@ LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/10/29 v26.15 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count281
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
@@ -55,7 +55,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) o
 \bbl@dirlevel=\count282
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing font and identification data for 'english'
-(babel)             from babel-en.ini. Reported on input line 4478.
+(babel)             from babel-en.ini. Reported on input line 4485.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel-english/english.ldf
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
@@ -648,7 +648,7 @@ Package: placeins 2005/04/18  v 2.2
 Package: ulem 2019/11/18
 \ULdepth=\dimen312
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/geometry/geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/03 v6.1 Page Geometry
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
@@ -675,7 +675,7 @@ Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
@@ -781,7 +781,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count373
 \calc@Cskip=\skip67
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/ifmtarg/ifmtarg.sty
-Package: ifmtarg 2018/04/16 v1.2b check for an empty argument
+Package: ifmtarg 2026/10/09 v1.2c check for an empty argument
 )) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty
@@ -804,7 +804,7 @@ Package caption Info: changepage package is loaded.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 )
-Package caption Info: Option `figurename' requires the `newfloat' package on input line 264.
+Package caption Info: Option `figurename' requires the `newfloat' package on input line 272.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/newfloat/newfloat.sty
 Package: newfloat 2023/10/01 v1.2 Defining new floating environments (AR)
 Package newfloat Info: Unsupported document class, or \@chapter 
@@ -813,10 +813,10 @@ Package newfloat Info: \@chapter = macro:->\def \Hy@next {\Hy@MakeCurrentHrefAut
 Package newfloat Info: \Hy@org@chapter = macro:[#1]#2->\NR@gettitle {#1}\NR@chapter [{#1}]{#2}.
 Package newfloat Info: \algocf@original@chapter = undefined.
 )
-Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 269.
+Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 277.
 \c@crdimage=\count376
-Package newfloat Info: float type `crdimage'=8 on input line 269.
-Package newfloat Info: \crdimageautorefname is already defined on input line 269.
+Package newfloat Info: float type `crdimage'=8 on input line 277.
+Package newfloat Info: \crdimageautorefname is already defined on input line 277.
 \c@crddefinition=\count377
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
@@ -1029,48 +1029,57 @@ File: figures/circassia_map_subregions_sites.png Graphic file (type bmp)
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
 (hyperref)                be the same. Added a new anchor on input line 163.
 
-Missing character: There is no ῆ (U+1FC6) in font [../../_shared/fonts/SourceSerif4-Regular.otf]/OT:script=latn;language=dflt;mapping=tex-text;!
 
-Overfull \hbox (7.9999pt too wide) in paragraph at lines 308--308
+Overfull \hbox (8.47296pt too wide) in paragraph at lines 225--225
 \TU/SourceSerif4(0)/m/n/10 Каменномостское, 
  []
 
 
-Overfull \hbox (0.7899pt too wide) in paragraph at lines 324--324
-\TU/SourceSerif4(0)/m/n/10 Вельяминовский 
+Overfull \hbox (1.50105pt too wide) in paragraph at lines 242--242
+\TU/SourceSerif4(0)/m/n/10 Khristianovskoye- 
  []
 
 
-Overfull \hbox (5.2199pt too wide) in paragraph at lines 353--353
+Overfull \hbox (5.69296pt too wide) in paragraph at lines 278--278
 \TU/SourceSerif4(0)/m/n/10 Невинномысская, 
  []
 
 
-Overfull \hbox (21.58989pt too wide) in paragraph at lines 356--356
+Overfull \hbox (22.06296pt too wide) in paragraph at lines 307--307
 \TU/SourceSerif4(0)/m/n/10 Константиногорская, 
  []
 
 
-Overfull \hbox (11.7199pt too wide) in paragraph at lines 362--362
-\TU/SourceSerif4(0)/m/n/10 Екатериноградская|  
+Overfull \hbox (0.83296pt too wide) in paragraph at lines 334--334
+\TU/SourceSerif4(0)/m/n/10 Старокорсунское 
  []
 
 
-Overfull \hbox (2.63358pt too wide) in paragraph at lines 379--379
-\TU/SourceSerif4(0)/m/n/10 Khristianovskoye- 
+Overfull \hbox (0.71297pt too wide) in paragraph at lines 334--334
+\TU/SourceSerif4(0)/m/n/10 Старокорсунская|  
+ []
+
+
+Overfull \hbox (1.26297pt too wide) in paragraph at lines 355--355
+\TU/SourceSerif4(0)/m/n/10 Вельяминовский 
+ []
+
+
+Overfull \hbox (12.19296pt too wide) in paragraph at lines 376--376
+\TU/SourceSerif4(0)/m/n/10 Екатериноградская|  
  []
 
 [2] [3] [4] [5] [6] [7] [8] [9] [10] [11]
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 388.
+(hyperref)                be the same. Added a new anchor on input line 397.
 
-[12] [13] [14] [15] [16] [17]
-Overfull \hbox (6.60182pt too wide) in paragraph at lines 688--688
+[12] [13] [14] [15] [16] [17] [18]
+Overfull \hbox (7.92072pt too wide) in paragraph at lines 677--677
 \TU/SourceSerif4(0)/m/n/10 Константиногорская, 
  []
 
-[18] [19] [20] [21] [22] [23] [24] (./circassia_settlements.aux)
+[19] [20] [21] [22] [23] [24] [25] (./circassia_settlements.aux)
  ***********
 LaTeX2e <2026-11-01>
 L3 programming layer <2026-09-09>
@@ -1083,12 +1092,12 @@ Package rerunfilecheck Info: File `circassia_settlements.out' has not changed.
 (rerunfilecheck)             Checksum: BB5A3E0D7D51CB754CAD7D86E3261542;1618.
  ) 
 Here is how much of TeX's memory you used:
- 28418 strings out of 469594
- 584897 string characters out of 5460474
- 1318415 words of memory out of 5000000
- 57052 multiletter control sequences out of 15000+600000
+ 28487 strings out of 469594
+ 585876 string characters out of 5460473
+ 1322563 words of memory out of 5000000
+ 57121 multiletter control sequences out of 15000+600000
  634849 words of font info for 121 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  117i,10n,121p,1001b,673s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on circassia_settlements.pdf (24 pages).
+Output written on circassia_settlements.pdf (25 pages).

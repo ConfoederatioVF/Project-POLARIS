@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.8)  11 NOV 2026 14:00
+This is XeTeX, Version 3.141592653-2.6-0.999998 (TeX Live 2026) (preloaded format=xelatex 2026.11.17)  18 NOV 2026 02:24
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -39,7 +39,7 @@ LaTeX Font Info:    Overwriting symbol font `largesymbols' in version `bold'
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/iftex.sty
 Package: iftex 2024/12/12 v1.0g TeX engine tests
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/babel.sty
-Package: babel 2026/10/29 v26.15 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
+Package: babel 2026/11/10 v26.16 The multilingual framework for LuaLaTeX, pdfLaTeX and XeLaTeX
 \babel@savecnt=\count281
 LaTeX Encoding Info:    Redeclaring text command \ij (encoding OT1) on input line 2100.
 LaTeX Encoding Info:    Redeclaring text command \IJ (encoding OT1) on input line 2102.
@@ -55,7 +55,7 @@ LaTeX Encoding Info:    Ignoring declaration for text command \SS (encoding ?) o
 \bbl@dirlevel=\count282
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel/locale/en/babel-english.tex)
 Package babel Info: Importing font and identification data for 'english'
-(babel)             from babel-en.ini. Reported on input line 4478.
+(babel)             from babel-en.ini. Reported on input line 4485.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/babel-english/english.ldf
 Language: english 2017/06/06 v3.3r English support from the babel system
 Package babel Info: Hyphen rules for 'canadian' set to \l@english
@@ -648,7 +648,7 @@ Package: placeins 2005/04/18  v 2.2
 Package: ulem 2019/11/18
 \ULdepth=\dimen312
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/geometry/geometry.sty
-Package: geometry 2026/03/07 v6.0 Page Geometry
+Package: geometry 2026/11/03 v6.1 Page Geometry
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/iftex/ifvtex.sty
 Package: ifvtex 2019/10/25 v1.7 ifvtex legacy package. Use iftex instead.
 )
@@ -675,7 +675,7 @@ Package: pdfescape 2019/12/09 v1.15 Implements pdfTeX's escape features (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/ltxcmds/ltxcmds.sty
 Package: ltxcmds 2023-12-04 v1.26 LaTeX kernel commands for general use (HO)
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/pdftexcmds/pdftexcmds.sty
-Package: pdftexcmds 2020-06-27 v0.33 Utility functions of pdfTeX for LuaTeX (HO)
+Package: pdftexcmds 2026-10-28 v0.34 Utility functions of pdfTeX for LuaTeX (HO)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/generic/infwarerr/infwarerr.sty
 Package: infwarerr 2019/12/03 v1.5 Providing info/warning/error messages (HO)
 )
@@ -781,7 +781,7 @@ LaTeX Info: Redefining \addtolength on input line 87.
 \calc@Ccount=\count373
 \calc@Cskip=\skip67
 ) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/ifmtarg/ifmtarg.sty
-Package: ifmtarg 2018/04/16 v1.2b check for an empty argument
+Package: ifmtarg 2026/10/09 v1.2c check for an empty argument
 )) (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption.sty
 Package: caption 2023/08/05 v3.6o Customizing captions (AR)
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/caption/caption3.sty
@@ -804,7 +804,7 @@ Package caption Info: changepage package is loaded.
 Package caption Info: float package is loaded.
 Package caption Info: hyperref package is loaded.
 )
-Package caption Info: Option `figurename' requires the `newfloat' package on input line 264.
+Package caption Info: Option `figurename' requires the `newfloat' package on input line 272.
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/newfloat/newfloat.sty
 Package: newfloat 2023/10/01 v1.2 Defining new floating environments (AR)
 Package newfloat Info: Unsupported document class, or \@chapter 
@@ -813,10 +813,10 @@ Package newfloat Info: \@chapter = macro:->\def \Hy@next {\Hy@MakeCurrentHrefAut
 Package newfloat Info: \Hy@org@chapter = macro:[#1]#2->\NR@gettitle {#1}\NR@chapter [{#1}]{#2}.
 Package newfloat Info: \algocf@original@chapter = undefined.
 )
-Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 269.
+Package newfloat Info: New float `crdimage' with options `fileext=loi,placement={!htbp},within=none' on input line 277.
 \c@crdimage=\count376
-Package newfloat Info: float type `crdimage'=8 on input line 269.
-Package newfloat Info: \crdimageautorefname is already defined on input line 269.
+Package newfloat Info: float type `crdimage'=8 on input line 277.
+Package newfloat Info: \crdimageautorefname is already defined on input line 277.
 \c@crddefinition=\count377
 (c:/Users/htmlp/AppData/Roaming/TinyTeX/texmf-dist/tex/latex/titlesec/titlesec.sty
 Package: titlesec 2025/01/04 v2.17 Sectioning titles
@@ -1030,17 +1030,17 @@ Package hyperref Warning: The anchor of a bookmark and its parent's must not
 (hyperref)                be the same. Added a new anchor on input line 160.
 
 
-Overfull \hbox (3.48961pt too wide) in paragraph at lines 375--375
+Overfull \hbox (4.57196pt too wide) in paragraph at lines 180--180
 \TU/SourceSerif4(0)/m/n/10 Александрийская|  
  []
 
-[2] [3] [4] [5] [6] [7] [8] [9] [10]
+[2] [3] [4] [5] [6] [7] [8] [9] [10] [11]
 
 Package hyperref Warning: The anchor of a bookmark and its parent's must not
-(hyperref)                be the same. Added a new anchor on input line 395.
+(hyperref)                be the same. Added a new anchor on input line 400.
 
-[11] [12] [13] [14] [15] [16] [17] [18] [19] [20]
-Overfull \hbox (6.82268pt too wide) in paragraph at lines 758--758
+[12] [13] [14] [15] [16] [17] [18] [19] [20]
+Overfull \hbox (5.93387pt too wide) in paragraph at lines 664--664
 \TU/SourceSerif4(0)/m/n/10 Александрийская|  
  []
 
@@ -1057,10 +1057,10 @@ Package rerunfilecheck Info: File `dagestan_settlements.out' has not changed.
 (rerunfilecheck)             Checksum: 6B2526E633F2DC0FFD2300A675DF8B2D;1570.
  ) 
 Here is how much of TeX's memory you used:
- 28418 strings out of 469594
- 584868 string characters out of 5460474
- 1315425 words of memory out of 5000000
- 57052 multiletter control sequences out of 15000+600000
+ 28487 strings out of 469594
+ 585847 string characters out of 5460473
+ 1333565 words of memory out of 5000000
+ 57121 multiletter control sequences out of 15000+600000
  634849 words of font info for 121 fonts, out of 8000000 for 9000
  36 hyphenation exceptions out of 8191
  117i,10n,121p,1112b,673s stack positions out of 10000i,1000n,20000p,200000b,200000s

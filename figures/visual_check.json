@@ -1,0 +1,32 @@
+{
+  "approved": true,
+  "inspector": "visual_qa",
+  "project": "POLARIS",
+  "figures": [
+    {
+      "file": "polaris_areal_coverage_hero.png",
+      "status": "approved",
+      "notes": "Six regional coverage maps render cleanly with crisp typography, clear legend, and zero label overlap."
+    },
+    {
+      "file": "polaris_kriging_mosaic.png",
+      "status": "approved",
+      "notes": "All four kriging and semivariogram panels display legible annotations, colorbars, and inset chart without clipping."
+    },
+    {
+      "file": "polaris_holocene_trajectories.png",
+      "status": "approved",
+      "notes": "All four panels render cleanly; Panel D displays updated 64.103 settlement entries across 14.844 geo-referenced historical centres."
+    },
+    {
+      "file": "polaris_premodern_choropleths.png",
+      "status": "approved",
+      "notes": "All four premodern density maps and logarithmic colour scale render cleanly with zero overlapping callouts."
+    },
+    {
+      "file": "polaris_modern_choropleths.png",
+      "status": "approved",
+      "notes": "All four modern density maps and city labels render cleanly with zero overlapping callouts or legend clipping."
+    }
+  ]
+}

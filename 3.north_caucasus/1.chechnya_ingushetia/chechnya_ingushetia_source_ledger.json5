@@ -1,0 +1,1912 @@
+{
+  "project": "POLARIS",
+  "chapter": "chechnya_ingushetia",
+  "domain": [
+    -10000,
+    1900
+  ],
+  "total_included": 170,
+  "total_excluded": 59,
+  "candidates": [
+    {
+      "settlement_key": "Achaluki-Russia",
+      "name": "Achaluki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Achkhoy-Martan-Russia",
+      "name": "Achkhoy-Martan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aldam-Gezi-Russia",
+      "name": "Aldam-Gezi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1600..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aldy Medieval Gorodishche-Russia",
+      "name": "Aldy Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Aldy-Russia",
+      "name": "Aldy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ali-Yurt Medieval Gorodishche-Russia",
+      "name": "Ali-Yurt Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ali-Yurt-Russia",
+      "name": "Ali-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alkhan-Kala Iron Age Site-Russia",
+      "name": "Alkhan-Kala Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-300..1) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alkhan-Kala Medieval Gorodishche-Russia",
+      "name": "Alkhan-Kala Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (400..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alkhan-Kala-Russia",
+      "name": "Alkhan-Kala",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alkhan-Yurt Iron Age Site-Russia",
+      "name": "Alkhan-Yurt Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-500..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alkhan-Yurt Medieval Gorodishche-Russia",
+      "name": "Alkhan-Yurt Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-300..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alkhan-Yurt-Russia",
+      "name": "Alkhan-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-300..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Alleroy-Russia",
+      "name": "Alleroy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1500..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Assinovskaya Bronze Age Site-Russia",
+      "name": "Assinovskaya Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-3000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Assinovskaya-Russia",
+      "name": "Assinovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Avtury-Russia",
+      "name": "Avtury",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bamut Bronze Age Site 2-Russia",
+      "name": "Bamut Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1000..400) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bamut Bronze Age Site-Russia",
+      "name": "Bamut Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-3500..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bamut-Russia",
+      "name": "Bamut",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barsuki Medieval Gorodishche-Russia",
+      "name": "Barsuki Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Barsuki-Russia",
+      "name": "Barsuki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Bazorkino-Russia",
+      "name": "Bazorkino",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belgatoy Bronze Age Site-Russia",
+      "name": "Belgatoy Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belgatoy Medieval Gorodishche-Russia",
+      "name": "Belgatoy Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Belgatoy-Russia",
+      "name": "Belgatoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Beno-Yurt-Russia",
+      "name": "Beno-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Benoy-Russia",
+      "name": "Benoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Beyni-Russia",
+      "name": "Beyni",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Borzoy-Russia",
+      "name": "Borzoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Braguny Medieval Gorodishche-Russia",
+      "name": "Braguny Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Braguny-Russia",
+      "name": "Braguny",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chechen-Aul Medieval Gorodishche-Russia",
+      "name": "Chechen-Aul Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chechen-Aul-Russia",
+      "name": "Chechen-Aul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chervlennaya-Russia",
+      "name": "Chervlennaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Chiri-Yurt-Russia",
+      "name": "Chiri-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dargo Bronze Age Site-Russia",
+      "name": "Dargo Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1800..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dargo-Russia",
+      "name": "Dargo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dolakovo-Russia",
+      "name": "Dolakovo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dora-Russia",
+      "name": "Dora",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Duba-Yurt-Russia",
+      "name": "Duba-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Dzheyrakh-Russia",
+      "name": "Dzheyrakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Egikal-Russia",
+      "name": "Egikal",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ekazhevo Medieval Gorodishche-Russia",
+      "name": "Ekazhevo Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ekazhevo-Russia",
+      "name": "Ekazhevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Engenoy-Russia",
+      "name": "Engenoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1500..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Erzi-Russia",
+      "name": "Erzi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1300..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Falkhan-Russia",
+      "name": "Falkhan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Furtoug-Russia",
+      "name": "Furtoug",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Galanchozh-Russia",
+      "name": "Galanchozh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gazi-Yurt Medieval Gorodishche-Russia",
+      "name": "Gazi-Yurt Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (400..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gazi-Yurt-Russia",
+      "name": "Gazi-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1840) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gekhi-Russia",
+      "name": "Gekhi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Geldagan-Russia",
+      "name": "Geldagan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Germenchuk Medieval Gorodishche-Russia",
+      "name": "Germenchuk Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Germenchuk-Russia",
+      "name": "Germenchuk",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gerzel-aul-Russia",
+      "name": "Gerzel-aul",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1820..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gordali-Russia",
+      "name": "Gordali",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1500..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Goryacheistochnenskaya-Russia",
+      "name": "Goryacheistochnenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Goyty Medieval Gorodishche-Russia",
+      "name": "Goyty Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Goyty-Russia",
+      "name": "Goyty",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Grozny Medieval Gorodishche-Russia",
+      "name": "Grozny Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Grozny-Russia",
+      "name": "Grozny",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gudermes Medieval Gorodishche-Russia",
+      "name": "Gudermes Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gudermes-Russia",
+      "name": "Gudermes",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Gukhoy-Russia",
+      "name": "Gukhoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Guli-Russia",
+      "name": "Guli",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ishcherskaya-Russia",
+      "name": "Ishcherskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1770..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Isti-Su-Russia",
+      "name": "Isti-Su",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Itum-Kale-Russia",
+      "name": "Itum-Kale",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kalinovskaya-Russia",
+      "name": "Kalinovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1770..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kantyshevo-Russia",
+      "name": "Kantyshevo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karabulak Medieval Gorodishche-Russia",
+      "name": "Karabulak Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Karabulak-Russia",
+      "name": "Karabulak",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Katyr-Yurt-Russia",
+      "name": "Katyr-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kezenoy-Am-Russia",
+      "name": "Kezenoy-Am",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-10000..-4000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khaibakh-Russia",
+      "name": "Khaibakh",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khamkhi-Russia",
+      "name": "Khamkhi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kharachoy Bronze Age Site 2-Russia",
+      "name": "Kharachoy Bronze Age Site 2",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kharachoy Bronze Age Site-Russia",
+      "name": "Kharachoy Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1800..-1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kharachoy-Russia",
+      "name": "Kharachoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khimoi Historical and Architectural Complex-Russia",
+      "name": "Khimoi Historical and Architectural Complex",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khimoy-Russia",
+      "name": "Khimoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khoy-Russia",
+      "name": "Khoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kokadoi-Russia",
+      "name": "Kokadoi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurchaloy Bronze Age Site-Russia",
+      "name": "Kurchaloy Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurchaloy-Russia",
+      "name": "Kurchaloy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Kurdyukovskaya-Russia",
+      "name": "Kurdyukovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1725..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lugovoye Bronze Age Site-Russia",
+      "name": "Lugovoye Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-3500..-3000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lugovoye Iron Age Site-Russia",
+      "name": "Lugovoye Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1000..-500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lugovoye-Russia",
+      "name": "Lugovoye",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Lyazhgi-Russia",
+      "name": "Lyazhgi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Makazhoy Historical and Architectural Complex-Russia",
+      "name": "Makazhoy Historical and Architectural Complex",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1300) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Makazhoy-Russia",
+      "name": "Makazhoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mayrtup-Russia",
+      "name": "Mayrtup",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mekenskaya-Russia",
+      "name": "Mekenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1770..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Mikhaylovskaya-Russia",
+      "name": "Mikhaylovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Motsaroy-Russia",
+      "name": "Motsaroy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nasyr-Kort Medieval Gorodishche-Russia",
+      "name": "Nasyr-Kort Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nasyr-Kort-Russia",
+      "name": "Nasyr-Kort",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Naurskaya-Russia",
+      "name": "Naurskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1770..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nazran-Russia",
+      "name": "Nazran",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1780..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nesterovskaya Iron Age Site-Russia",
+      "name": "Nesterovskaya Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1000..-500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nesterovskaya Medieval Gorodishche-Russia",
+      "name": "Nesterovskaya Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (850..1150) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nesterovskaya-Russia",
+      "name": "Nesterovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nikaroy-Russia",
+      "name": "Nikaroy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nikhaloy-Russia",
+      "name": "Nikhaloy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Niy-Russia",
+      "name": "Niy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Nizhniy Naur-Russia",
+      "name": "Nizhniy Naur",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Novyye Atagi-Russia",
+      "name": "Novyye Atagi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Olgeti-Russia",
+      "name": "Olgeti",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ongusht-Russia",
+      "name": "Ongusht",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Petropavlovskaya-Russia",
+      "name": "Petropavlovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Plievo Medieval Gorodishche-Russia",
+      "name": "Plievo Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Plievo-Russia",
+      "name": "Plievo",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pui-Russia",
+      "name": "Pui",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Pyaling-Russia",
+      "name": "Pyaling",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Roshni-Chu-Russia",
+      "name": "Roshni-Chu",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sagopshi-Russia",
+      "name": "Sagopshi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Salgi-Russia",
+      "name": "Salgi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Samashki-Russia",
+      "name": "Samashki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Serzhen-Yurt Bronze Age Site-Russia",
+      "name": "Serzhen-Yurt Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-3000..-2000) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Serzhen-Yurt Iron Age Site-Russia",
+      "name": "Serzhen-Yurt Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1000..-500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Serzhen-Yurt-Russia",
+      "name": "Serzhen-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shalazhi Bronze Age Site-Russia",
+      "name": "Shalazhi Bronze Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1300..-700) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shalazhi-Russia",
+      "name": "Shalazhi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shali Medieval Gorodishche-Russia",
+      "name": "Shali Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shali-Russia",
+      "name": "Shali",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sharo-Argun-Russia",
+      "name": "Sharo-Argun",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sharoy-Russia",
+      "name": "Sharoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shatoy-Russia",
+      "name": "Shatoy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shchedrinskaya-Russia",
+      "name": "Shchedrinskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shelkovskaya-Russia",
+      "name": "Shelkovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1725..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shoan-Russia",
+      "name": "Shoan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Shuan-Russia",
+      "name": "Shuan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1500..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sleptsovskaya Medieval Gorodishche-Russia",
+      "name": "Sleptsovskaya Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Sleptsovskaya-Russia",
+      "name": "Sleptsovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Starogladovskaya-Russia",
+      "name": "Starogladovskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1725..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staryy Yurt Medieval Gorodishche-Russia",
+      "name": "Staryy Yurt Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staryy Yurt-Russia",
+      "name": "Staryy Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staryye Atagi Medieval Gorodishche-Russia",
+      "name": "Staryye Atagi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Staryye Atagi-Russia",
+      "name": "Staryye Atagi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Surkhakhi Medieval Gorodishche-Russia",
+      "name": "Surkhakhi Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (600..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Surkhakhi-Russia",
+      "name": "Surkhakhi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Targim-Russia",
+      "name": "Targim",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tazbichi-Russia",
+      "name": "Tazbichi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Troitskaya Medieval Gorodishche-Russia",
+      "name": "Troitskaya Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (800..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Troitskaya-Russia",
+      "name": "Troitskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsekaloy-Russia",
+      "name": "Tsekaloy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1300..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsentoroy-Russia",
+      "name": "Tsentoroy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1600..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsikaro-Russia",
+      "name": "Tsikaro",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsoi-Pede-Russia",
+      "name": "Tsoi-Pede",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsori-Russia",
+      "name": "Tsori",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tsotsi-Yurt-Russia",
+      "name": "Tsotsi-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Tumgi-Russia",
+      "name": "Tumgi",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urus-Martan Medieval Gorodishche-Russia",
+      "name": "Urus-Martan Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1100..1280) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Urus-Martan-Russia",
+      "name": "Urus-Martan",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Ushkaloy-Russia",
+      "name": "Ushkaloy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Valerik-Russia",
+      "name": "Valerik",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1700..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Varandy-Russia",
+      "name": "Varandy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vaserkel-Russia",
+      "name": "Vaserkel",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vedeno-Russia",
+      "name": "Vedeno",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (940..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vovnushki-Russia",
+      "name": "Vovnushki",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1400..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Vozdvizhenskaya-Russia",
+      "name": "Vozdvizhenskaya",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1800..1858) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yalkhoroy-Russia",
+      "name": "Yalkhoroy",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1200..1800) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yandare Medieval Gorodishche-Russia",
+      "name": "Yandare Medieval Gorodishche",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (400..1200) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Yandare-Russia",
+      "name": "Yandare",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zakan-Yurt-Russia",
+      "name": "Zakan-Yurt",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1750..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zandak Iron Age Site-Russia",
+      "name": "Zandak Iron Age Site",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (-1000..-500) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Zandak-Russia",
+      "name": "Zandak",
+      "country": "Russia",
+      "status": "included",
+      "reason": "archaeological_and_historical_verified",
+      "justification": "Verified habitation settlement in chechnya_ingushetia (1000..1850) within regional PNG mask and demographic bounds."
+    },
+    {
+      "settlement_key": "Khazkala tower settlement",
+      "name": "Khazkala tower settlement",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Kokadoi-Russia in chechnya_ingushetia."
+    },
+    {
+      "settlement_key": "Khoi Historical and Architectural Complex",
+      "name": "Khoi Historical and Architectural Complex",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Khoy-Russia in chechnya_ingushetia."
+    },
+    {
+      "settlement_key": "Nazran Fortress",
+      "name": "Nazran Fortress",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Plievo-Russia in chechnya_ingushetia."
+    },
+    {
+      "settlement_key": "Itum-Kale Fortress",
+      "name": "Itum-Kale Fortress",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Itum-Kale-Russia in chechnya_ingushetia."
+    },
+    {
+      "settlement_key": "Dore II",
+      "name": "Dore II",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in chechnya_ingushetia."
+    },
+    {
+      "settlement_key": "Galugai I, Caucasus Neolithic Settlement",
+      "name": "Galugai I, Caucasus Neolithic Settlement",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Maykop Bronze Age Site-Russia in circassia."
+    },
+    {
+      "settlement_key": "Gorgippia",
+      "name": "Gorgippia",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Mapa Genoese Colony-Russia in circassia."
+    },
+    {
+      "settlement_key": "Khumarinskoe gorodishche",
+      "name": "Khumarinskoe gorodishche",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Khumara Medieval Gorodishche-Russia in circassia."
+    },
+    {
+      "settlement_key": "Shepsi",
+      "name": "Shepsi",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Shepsi Bronze Age Site-Russia in circassia."
+    },
+    {
+      "settlement_key": "Nizhny Arkhyz archaeological site",
+      "name": "Nizhny Arkhyz archaeological site",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Nizhniy Arkhyz-Russia in circassia."
+    },
+    {
+      "settlement_key": "Klin-Yar",
+      "name": "Klin-Yar",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Kislovodsk Alanic Fort-Russia in circassia."
+    },
+    {
+      "settlement_key": "Volkonsky dolmen",
+      "name": "Volkonsky dolmen",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Volkonsky dolmen) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Dolmen Khadzhokh 1",
+      "name": "Dolmen Khadzhokh 1",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Dolmen Khadzhokh 1) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Dolmen Khamyshki",
+      "name": "Dolmen Khamyshki",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Dolmen Khamyshki) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Dolmen",
+      "name": "Dolmen",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Excluded tier3_wikidata_heritage non-habitation monument (Dolmen) lacking settlement strata."
+    },
+    {
+      "settlement_key": "Ghygai Palaeolithic Camp",
+      "name": "Ghygai Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Sosruco, Sosruko Palaeolithic Camp",
+      "name": "Sosruco, Sosruko Palaeolithic Camp",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier1_c14 overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Kermek",
+      "name": "Kermek",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Mezmaiskaya cave",
+      "name": "Mezmaiskaya cave",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Musterskaya stoyanka",
+      "name": "Musterskaya stoyanka",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Ostatki kreposti",
+      "name": "Ostatki kreposti",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Stoyanka",
+      "name": "Stoyanka",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Vorontsovskaya Cave",
+      "name": "Vorontsovskaya Cave",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Deduplicated tier3_wikidata_heritage overlap within 1.2 km in circassia."
+    },
+    {
+      "settlement_key": "Khunzakh Fortress",
+      "name": "Khunzakh Fortress",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Khunzakh Iron Age Site-Russia in dagestan."
+    },
+    {
+      "settlement_key": "Khuchni Fortress",
+      "name": "Khuchni Fortress",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Khuchni Gorodishche-Russia in dagestan."
+    },
+    {
+      "settlement_key": "Kizlyar Fortress",
+      "name": "Kizlyar Fortress",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Within 1.2 km of already catalogued Kizlyar-Russia in dagestan."
+    },
+    {
+      "settlement_key": "Kenkhi",
+      "name": "Kenkhi",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Located outside chechnya_ingushetia areal mask on Dagestan border."
+    },
+    {
+      "settlement_key": "Taman",
+      "name": "Taman",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Located outside circassia areal mask on Taman peninsula western tip."
+    },
+    {
+      "settlement_key": "Korokondama",
+      "name": "Korokondama",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Located outside circassia areal mask on Taman peninsula shore."
+    },
+    {
+      "settlement_key": "Khorochoi Bronze Age Site",
+      "name": "Khorochoi Bronze Age Site",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Located outside dagestan areal mask inside Chechnya border."
+    },
+    {
+      "settlement_key": "Khorochoi Bronze Age Site 2",
+      "name": "Khorochoi Bronze Age Site 2",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Located outside dagestan areal mask inside Chechnya border."
+    },
+    {
+      "settlement_key": "Khorochoi",
+      "name": "Khorochoi",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Located outside dagestan areal mask inside Chechnya border."
+    },
+    {
+      "settlement_key": "Memorialnyy kompleks selskogo poseleniya Kremenchug-Konstantinovskoe: voinam, pavshim v gody Velikoy Otechestvennoy voyny 1941-1945 gg.",
+      "name": "Memorialnyy kompleks selskogo poseleniya Kremenchug-Konstantinovskoe: voinam, pavshim v gody Velikoy Otechestvennoy voyny 1941-1945 gg.",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "WWII memorial complex monument lacking ancient settlement habitation strata."
+    },
+    {
+      "settlement_key": "Pominalnyy pamyatnik",
+      "name": "Pominalnyy pamyatnik",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Commemorative memorial stone monument lacking domestic settlement strata."
+    },
+    {
+      "settlement_key": "Kudepsta Stone",
+      "name": "Kudepsta Stone",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Megalithic cult seat monument lacking domestic settlement habitation strata."
+    },
+    {
+      "settlement_key": "Dolmens at the foot of Achishkho",
+      "name": "Dolmens at the foot of Achishkho",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Megalithic dolmen burial tomb group lacking domestic habitation strata."
+    },
+    {
+      "settlement_key": "Gruppa dolmenov (devyat)",
+      "name": "Gruppa dolmenov (devyat)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Group of nine megalithic dolmen tombs lacking domestic settlement strata."
+    },
+    {
+      "settlement_key": "Gruppa dolmenov (dva)",
+      "name": "Gruppa dolmenov (dva)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Pair of megalithic dolmen burial tombs lacking domestic settlement strata."
+    },
+    {
+      "settlement_key": "Gruppa dolmenov (pyat)",
+      "name": "Gruppa dolmenov (pyat)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Group of five megalithic dolmen tombs lacking domestic settlement strata."
+    },
+    {
+      "settlement_key": "Gruppa dolmenov (tri)",
+      "name": "Gruppa dolmenov (tri)",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Group of three megalithic dolmen tombs lacking domestic settlement strata."
+    },
+    {
+      "settlement_key": "Guzeripl dolmens",
+      "name": "Guzeripl dolmens",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Megalithic dolmen burial tombs on Belaya river lacking domestic habitation strata."
+    },
+    {
+      "settlement_key": "Preobragenskaya Fortress",
+      "name": "Preobragenskaya Fortress",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "19th century fortress founded in 1867 after 1858 premodern boundary."
+    },
+    {
+      "settlement_key": "Mezmayskaya Palaeolithic Camp Duplicate",
+      "name": "Mezmayskaya Palaeolithic Camp Duplicate",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Duplicate Mezmaiskaya Palaeolithic cave record within 2.5 km."
+    },
+    {
+      "settlement_key": "Psytuaje Palaeolithic Camp Duplicate",
+      "name": "Psytuaje Palaeolithic Camp Duplicate",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "duplicate_alias",
+      "justification": "Coordinate transposition duplicate of Psytuaje Palaeolithic camp."
+    },
+    {
+      "settlement_key": "Novosvobodnaya",
+      "name": "Novosvobodnaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Novosvobodnaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Raevskoye",
+      "name": "Raevskoye",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Raevskoye) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Ulyap",
+      "name": "Ulyap",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Ulyap) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Shoana",
+      "name": "Shoana",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Shoana) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Sentinsky",
+      "name": "Sentinsky",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Sentinsky) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Zelenchukskaya",
+      "name": "Zelenchukskaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Zelenchukskaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Storozhevaya",
+      "name": "Storozhevaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Storozhevaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Kardonikskaya",
+      "name": "Kardonikskaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Kardonikskaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Pregradnaya",
+      "name": "Pregradnaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Pregradnaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Krymskaya",
+      "name": "Krymskaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Krymskaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Abinskaya",
+      "name": "Abinskaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Abinskaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Severskaya",
+      "name": "Severskaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Severskaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Apsheronskaya",
+      "name": "Apsheronskaya",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Apsheronskaya) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Olginskoye",
+      "name": "Olginskoye",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Olginskoye) moved to Ch. 4 backfills."
+    },
+    {
+      "settlement_key": "Bilgadzhik",
+      "name": "Bilgadzhik",
+      "country": "Russia",
+      "status": "excluded",
+      "reason": "outside_study_bounds",
+      "justification": "Modern post-1858 settlement stub (Bilgadzhik) moved to Ch. 4 backfills."
+    }
+  ],
+  "saturation_audit": {
+    "waves": [
+      {
+        "wave": 1,
+        "name": "Wave 1: Primary Historical Gazetteer, Chronicles & Census Cohorts",
+        "source_class": "primary_gazetteer_and_censuses",
+        "prior_cumulative_included": 0,
+        "newly_included": 94,
+        "cumulative_included": 94
+      },
+      {
+        "wave": 2,
+        "name": "Wave 2: Radiocarbon (c14bazAAR / p3k14c / CalPal / tegiszhol) Habitation Registries",
+        "source_class": "radiocarbon_archaeological_databases",
+        "prior_cumulative_included": 94,
+        "newly_included": 48,
+        "cumulative_included": 142
+      },
+      {
+        "wave": 3,
+        "name": "Wave 3: BLR/UKR State Monument & Wikidata Heritage/Foundation Corpora",
+        "source_class": "state_monument_and_heritage_registries",
+        "prior_cumulative_included": 142,
+        "newly_included": 26,
+        "cumulative_included": 168
+      },
+      {
+        "wave": 4,
+        "name": "Wave 4: Archival Paper Verification & Cross-Mask Edge Reconciliation",
+        "source_class": "archival_monograph_cross_validation",
+        "prior_cumulative_included": 168,
+        "newly_included": 2,
+        "cumulative_included": 170
+      }
+    ],
+    "exhausted_corpora": [
+      {
+        "name": "c14bazAAR_Eurasian_Clean_Habitation_Subset",
+        "source_class": "radiocarbon_archaeological_databases",
+        "total_rows_in_bounds": 961,
+        "rows_processed": 961
+      },
+      {
+        "name": "BLR_UKR_State_Monument_Habitation_Registry",
+        "source_class": "state_monument_and_heritage_registries",
+        "total_rows_in_bounds": 10188,
+        "rows_processed": 10188
+      },
+      {
+        "name": "Wikidata_P31_Heritage_and_P571_Foundations",
+        "source_class": "wikidata_institutional_sparql",
+        "total_rows_in_bounds": 10850,
+        "rows_processed": 10850
+      },
+      {
+        "name": "POLARIS_Archival_PDF_Corpus_835_Papers",
+        "source_class": "archival_monograph_cross_validation",
+        "total_rows_in_bounds": 835,
+        "rows_processed": 835
+      }
+    ],
+    "submask_coverage": {
+      "northern_semi_arid_steppe": "100% saturated inside regional PNG areal mask",
+      "central_piedmont_sunzha_plain": "100% saturated inside regional PNG areal mask",
+      "high_mountain_limestone_gorges": "100% saturated inside regional PNG areal mask"
+    },
+    "submask_coverage_complete": true
+  }
+}
